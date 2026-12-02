@@ -127,6 +127,8 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
 .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .span-2 { grid-column: span 2; }
+.kpi-likert-title { font-size: 0.6rem; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+.lk-chip { color: #fff; font-family: 'Syne', sans-serif; font-size: 0.58rem; font-weight: 600; padding: 1px 7px; border-radius: 20px; margin-right: 8px; vertical-align: 1px; }
 .comp-group { font-size: 0.62rem; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; padding: 10px 0 2px; border-bottom: 1px solid var(--border); margin-bottom: 4px; break-after: avoid; }
 .comp-group:first-child { padding-top: 0; }
 .comp-cols { columns: 2; column-gap: 28px; display: block !important; }
@@ -403,6 +405,8 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 <script src="kaika_data.js"></script>
 <!-- Datos de evaluación UNIGAS -->
 <script src="unigas_data.js"></script>
+<!-- Datos de evaluación LABORATORIOS EDO -->
+<script src="edo_data.js"></script>
 <!-- Logos de cada cliente para los PDF -->
 <script src="logos_data.js"></script>
 <!-- Datos reales de competencias individuales + tips de mejora -->
@@ -563,6 +567,18 @@ function renderKPIs(list) {
     </div>`;
   }).join("");
 
+  /* Distribución Likert de competencias (solo clientes con escala Likert) */
+  const LK = window.REGLAS && window.REGLAS.likert;
+  const likertBars = LK ? `<div class="kpi-likert-title">${LK.titulo} · competencias <span style="text-transform:none;letter-spacing:0">(${LK.niveles.map(x=>x.n+": "+x.rango).join(" · ")})</span></div>` + LK.niveles.slice().reverse().map(nv => {
+    const count = list.filter(e => likertDe(e.PUNTAJE_POTENCIAL).n === nv.n).length;
+    const pct = totalEval ? (count/totalEval*100) : 0;
+    return `<div class="kpi-bar-row">
+      <span class="kpi-bar-label" title="${nv.rango}">${nv.n} ${nv.nombre}</span>
+      <div class="kpi-bar-track"><div class="kpi-bar-fill fadein" style="width:${pct}%;background:${nv.color}"></div></div>
+      <span class="kpi-bar-val">${count}</span>
+    </div>`;
+  }).join("") : "";
+
   container.innerHTML = `
     <div class="card fadein">
       <div class="card-title"><div class="dot-accent"></div>Participación</div>
@@ -580,7 +596,7 @@ function renderKPIs(list) {
       <div class="card-title"><div class="dot-accent"></div>${potTit}</div>
       <div class="kpi-value" style="color:${barColor(avgPot)}">${potVal}</div>
       <div class="kpi-sub">${potSub}</div>
-      <div class="kpi-bars">${potBars}</div>
+      <div class="kpi-bars">${potBars}${likertBars}</div>
     </div>
   `;
 }
@@ -599,12 +615,14 @@ function renderNineBox(list) {
   const compFila = (c, i) => {
     const pct = (c.valor/escalaComp())*100;
     const val = enDashboardPct() ? `${pct.toFixed(1)}%` : `${c.valor.toFixed(2)} / ${escalaComp()}`;
+    const lk = likertDe(pct);
+    const chip = lk ? `<span class="lk-chip" style="background:${lk.color}">${lk.n} ${lk.nombre}</span>` : "";
     return `<div class="comp-row fadein" style="animation-delay:${0.03*i}s">
       <div class="comp-header">
         <span class="comp-name">${c.nombre}</span>
-        <span class="comp-val">${val}</span>
+        <span class="comp-val">${chip}${val}</span>
       </div>
-      <div class="comp-track"><div class="comp-fill" style="width:${pct}%;background:${COMP_COLORS[i % COMP_COLORS.length]}"></div></div>
+      <div class="comp-track"><div class="comp-fill" style="width:${pct}%;background:${lk ? lk.color : COMP_COLORS[i % COMP_COLORS.length]}"></div></div>
     </div>`;
   };
   const generales = competenciasGenerales(list);

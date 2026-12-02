@@ -1,16 +1,17 @@
-# 9-Box Affine — clientes KAIKA y UNIGAS
+# 9-Box Affine — clientes KAIKA, UNIGAS y LABORATORIOS EDO
 
 | Cliente | Usuario | Contraseña | Datos |
 |---|---|---|---|
 | KAIKA | kaika | kaika2026 | frontend/kaika_data.js |
 | UNIGAS | unigas | unigas2026 | frontend/unigas_data.js |
+| LABORATORIOS EDO | edo | edo2026 | frontend/edo_data.js |
 
 Cada usuario solo ve los datos de su empresa.
 
 ## Personalización por cliente
 - Logo de cada empresa en el 9-Box, el dashboard y los PDF (`frontend/assets/kaika-logo.png`,
   `frontend/assets/unigas-logo.png`; para los PDF van incrustados en `frontend/logos_data.js`).
-- Color principal: Kaika azul (#1226b5), Unigas naranja (#c95a14). Se cambia en `clients.js`.
+- Color principal: Kaika azul (#1226b5), Unigas naranja (#c95a14), EDO azul (#13489a). Se cambia en `clients.js`.
 
 ## Informe global de la compañía
 Botón "Descargar informe global" en el dashboard (`frontend/reporte_global.js`). Respeta los filtros
@@ -100,3 +101,27 @@ unigasfeecbak.xlsx y unigass_feedbac_actions.xlsx (retroalimentación y plan de 
   (Orientación a los procesos, Resiliencia), según la columna COMPETENCIA del archivo.
 - 8 personas no tienen calificación completa y no se ubican en el 9-Box.
 - David Jose Sierra Ariza no está en la matriz: se le asignó el área de su jefe (Gestión Humana).
+
+
+---
+
+# LABORATORIOS EDO
+Fuente: reporteedo.xlsx (competencias e indicadores), INDICADORES_LAB_EDO_2026.xlsx (indicadores
+complementarios), LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentación y plan de acción).
+
+## Cálculo
+- **Desempeño (eje X) = indicadores**, calificados por el jefe. Notas de 0 a 5 se leen sobre 5
+  (5 = 100%); el resto como % de cumplimiento (tope 100). Promedio simple de los indicadores.
+  Si el reporte no trae nota, se completa con INDICADORES_LAB_EDO_2026.xlsx cuando el bloque tiene
+  nombre (13 personas). Los bloques sin nombre (Representante de Ventas, Gerente de zona regional,
+  Director de mercadeo) no se asignan.
+- **Potencial (eje Y) = competencias**, escala 1 a 4 (en % = nota / 4 × 100). Auto 40% · Jefe 60%.
+- **Nota final** = 70% indicadores + 30% competencias.
+- **Escala Likert de competencias** (solo clasifica, no cambia el cálculo): sobre el resultado en %
+  (nota ÷ 4): 1 Crítico 0–59 · 2 Regular 60–79 · 3 Bueno 80–90 · 4 Sobresaliente 91–100.
+  Se muestra en el detalle del 9-Box, el dashboard, el PDF individual y el informe global.
+  En el PDF individual, "Fortalezas" son las competencias en Sobresaliente y el resto va a desarrollo.
+  Se configura en `reglas.likert` dentro de `edo_data.js` (sirve para cualquier cliente).
+- Áreas: EDO no envió matriz; se asignaron por cargo según el grupo de indicadores de cada uno.
+- 76 personas no tienen indicadores y no se ubican en el 9-Box (entre ellos 34 representantes de
+  ventas y 11 promotores).

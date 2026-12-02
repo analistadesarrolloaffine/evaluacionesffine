@@ -66,6 +66,20 @@ const ReporteGlobal = (() => {
     if (enPct() || !r || !r.nota_campo_escala) return pct.toFixed(1) + "%";
     return (pct / 100 * escalaComp()).toFixed(2) + " / " + escalaComp();
   }
+  /* Escala Likert del cliente (window.REGLAS.likert) */
+  function likert(pct) {
+    const r = reglas(), L = r && r.likert;
+    if (!L || pct == null || isNaN(pct)) return null;
+    return L.niveles.find(x => pct < x.hasta) || L.niveles[L.niveles.length - 1];
+  }
+  const hex = h => [0,2,4].map(i => parseInt(h.replace("#","").substr(i,2), 16));
+  function chip(d, texto, xRight, yBase, color) {
+    d.setFont("helvetica","bold"); d.setFontSize(5.6);
+    const w = d.getTextWidth(texto) + 4;
+    rr(d, xRight - w, yBase - 3.2, w, 4.2, 2, color, null);
+    tcol(d, C.white); d.text(texto, xRight - w + 2, yBase);
+    return w;
+  }
   function fmtComp(valor) {
     return enPct() ? (valor / escalaComp() * 100).toFixed(1) + "%" : valor.toFixed(2) + " / " + escalaComp();
   }
@@ -212,6 +226,21 @@ const ReporteGlobal = (() => {
     };
     bloque(rotulo("x"), "PUNTAJE_DESEMPENO");
     bloque(rotulo("y"), "PUNTAJE_POTENCIAL");
+    /* Distribución de personas en la escala Likert de competencias */
+    const L = r && r.likert;
+    if (L) {
+      d.setFont("helvetica","bold"); d.setFontSize(7); tcol(d, C.ink);
+      d.text(`${L.titulo} · competencias`, RX, ry + 3); ry += 7;
+      L.niveles.slice().reverse().forEach(nv => {
+        const k = lista.filter(e => (likert(e.PUNTAJE_POTENCIAL) || {}).n === nv.n).length;
+        d.setFont("helvetica","normal"); d.setFontSize(6.3); tcol(d, C.muted);
+        d.text(`${nv.n} ${nv.nombre} (${nv.rango})`, RX, ry + 2);
+        d.text(`${k} · ${n ? (k/n*100).toFixed(0) : 0}%`, RX + RW, ry + 2, { align:"right" });
+        bar(d, RX, ry + 3.5, RW, 1.8, n ? k/n : 0, hex(nv.color));
+        ry += 8;
+      });
+      ry += 3;
+    }
 
     /* Lectura ejecutiva generada a partir de los datos */
     d.setFont("helvetica","bold"); d.setFontSize(7); tcol(d, C.ink);
@@ -289,10 +318,13 @@ const ReporteGlobal = (() => {
       g.items.forEach(c => {
         const pct = c.valor / escalaComp();
         d.setFont("helvetica","normal"); d.setFontSize(6.8); tcol(d, C.text);
-        d.text(fit(d, c.nombre, colW - 24), x, cy);
+        d.text(fit(d, c.nombre, colW - (likert(pct*100) ? 52 : 24)), x, cy);
         d.setFont("helvetica","bold"); tcol(d, C.ink);
-        d.text(fmtComp(c.valor), x + colW, cy, { align:"right" });
-        bar(d, x, cy + 1.6, colW, 2, pct, nivel3(pct*100)===2 ? C.green : C.accent);
+        const vtxt = fmtComp(c.valor);
+        d.text(vtxt, x + colW, cy, { align:"right" });
+        const lk = likert(pct*100);
+        if (lk) chip(d, `${lk.n} ${lk.nombre}`, x + colW - d.getTextWidth(vtxt) - 2, cy, hex(lk.color));
+        bar(d, x, cy + 1.6, colW, 2, pct, lk ? hex(lk.color) : (nivel3(pct*100)===2 ? C.green : C.accent));
         cy += 8;
       });
       col[ci] = cy + 3;

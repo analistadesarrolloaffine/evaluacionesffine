@@ -42,6 +42,21 @@ const CLIENTS = [
     ]
   },
 
+  /* ─── LABORATORIOS EDO (datos locales de edo_data.js) ─── */
+  {
+    id:        "edo",
+    nombre:    "LABORATORIOS EDO",
+    logo:      "assets/edo-logo.png",
+    color:     "#13489a",            // azul del logo EDO
+    apiUrl:    "",
+    dataLocal: "EVAL_EDO",            // usa window.EVAL_EDO en vez de la API
+    medicion:  "Evaluación de Desempeño 2026",
+
+    usuarios: [
+      { username: "edo", password: "edo2026", nombre: "Gestión Humana EDO", rol: "admin" }
+    ]
+  },
+
   /* ─── CLIENTE NUEVO (copiar este bloque) ─── */
   /*
   {

@@ -292,8 +292,9 @@ const ReportePDF = (() => {
     const nivelD = nivelColor(des);
     const nivelP = nivelColor(pot);
     const comps  = emp.COMPETENCIAS || [];
-    const forts  = comps.filter(c=>c.nivel==="Fortaleza").sort((a,b)=>b.puntaje-a.puntaje);
-    const devs   = comps.filter(c=>c.nivel!=="Fortaleza").sort((a,b)=>a.puntaje-b.puntaje);
+    const fuerte = n => (typeof esFortaleza === "function" ? esFortaleza(n) : n === "Fortaleza");
+    const forts  = comps.filter(c=>fuerte(c.nivel)).sort((a,b)=>b.puntaje-a.puntaje);
+    const devs   = comps.filter(c=>!fuerte(c.nivel)).sort((a,b)=>a.puntaje-b.puntaje);
 
     /* ── FONDO ── */
     rect(doc, 0,0,W,H, C.bg, null);
@@ -367,6 +368,15 @@ const ReportePDF = (() => {
       };
       tarjeta(PX,         window.REGLAS.eje_y, pot, "POTENCIAL", C.accent);
       tarjeta(PX+KW2+gap, window.REGLAS.eje_x, des, "DESEMPENO", nivelD);
+      /* Nivel Likert de las competencias, en la esquina de su tarjeta */
+      const lk = typeof likertDe === "function" ? likertDe(pot) : null;
+      if (lk) {
+        const t = `${lk.n} · ${lk.nombre.toUpperCase()}`;
+        doc.setFont("helvetica","bold"); doc.setFontSize(6);
+        const tw = doc.getTextWidth(t) + 5;
+        roundRect(doc, PX+KW2-tw-3, curY+2.5, tw, 4.8, 2, hexRgb(lk.color), null);
+        textCol(doc, C.white); doc.text(t, PX+KW2-tw-0.5, curY+5.8);
+      }
     } else {
       kpiCard(PX,        KW2, "PROMEDIO COMPETENCIAS", pc.toFixed(2),  4, C.accent, "/4");
       kpiCard(PX+KW2+gap,KW2, "PUNTAJE POTENCIAL",     potEscala4,     4, nivelP,   "/4");
@@ -518,9 +528,14 @@ const ReportePDF = (() => {
     }
     let legX = PX+3;
     const legY = curY+9.5;
-    legX = legendChip(legX, legY, C.green, "Fortaleza (75% o mas)");
-    legX = legendChip(legX, legY, C.yellow, "En desarrollo (50 a 74%)");
-    legX = legendChip(legX, legY, C.red, "Prioritario (menos de 50%)");
+    const LK = window.REGLAS && window.REGLAS.likert;
+    if (LK) {
+      LK.niveles.forEach(nv => { legX = legendChip(legX, legY, hexRgb(nv.color), `${nv.n} ${nv.nombre} (${nv.rango})`); });
+    } else {
+      legX = legendChip(legX, legY, C.green, "Fortaleza (75% o mas)");
+      legX = legendChip(legX, legY, C.yellow, "En desarrollo (50 a 74%)");
+      legX = legendChip(legX, legY, C.red, "Prioritario (menos de 50%)");
+    }
 
     comps.forEach((comp,i)=>{
       const col=i%2, row=Math.floor(i/2);
@@ -588,7 +603,11 @@ const ReportePDF = (() => {
     if (typeof nivelCompetencia === "function") return nivelCompetencia(comp.puntaje);
     return comp.puntaje >= 3 ? "Fortaleza" : "En desarrollo";
   }
+  function hexRgb(h) { h = h.replace("#",""); return [0,2,4].map(i => parseInt(h.substr(i,2),16)); }
   function colorNivel(nivel) {
+    const LK = window.REGLAS && window.REGLAS.likert;
+    const nv = LK && LK.niveles.find(x => x.nombre === nivel);
+    if (nv) return hexRgb(nv.color);
     if (nivel === "Fortaleza") return C.green;
     if (nivel === "Prioritario") return C.red;
     return C.yellow;

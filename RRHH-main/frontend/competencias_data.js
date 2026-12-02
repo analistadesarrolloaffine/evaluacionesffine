@@ -12,7 +12,23 @@ const COMPETENCIAS_DATA = {};  /* las competencias de KAIKA vienen en kaika_data
 /* La escala se puede cambiar por cliente con window.COMP_ESCALA_MAX (Kaika usa 1 a 6) */
 function compEscalaMax() { return (typeof window !== "undefined" && window.COMP_ESCALA_MAX) || 4; }
 
+/* Escala Likert del cliente (window.REGLAS.likert), si la tiene.
+   Devuelve el nivel { n, nombre, rango, color, tip } para un porcentaje 0–100. */
+function likertDe(pct) {
+  const L = typeof window !== "undefined" && window.REGLAS && window.REGLAS.likert;
+  if (!L || pct == null || isNaN(pct)) return null;
+  return L.niveles.find(x => pct < x.hasta) || L.niveles[L.niveles.length - 1];
+}
+/* Una competencia cuenta como fortaleza si es "Fortaleza" o el nivel Likert más alto */
+function esFortaleza(nivel) {
+  const L = typeof window !== "undefined" && window.REGLAS && window.REGLAS.likert;
+  if (L) return nivel === L.niveles[L.niveles.length - 1].nombre;
+  return nivel === "Fortaleza";
+}
+
 function nivelCompetencia(puntaje) {
+  const lk = likertDe(puntaje / compEscalaMax() * 100);
+  if (lk) return lk.nombre;
   const pct = puntaje / compEscalaMax();
   if (pct >= 0.75) return "Fortaleza";
   if (pct >= 0.5)  return "En desarrollo";
@@ -85,7 +101,8 @@ const TIP_GENERICO = {
 
 function tipCompetencia(nombre, puntaje) {
   const key = (nombre || "").toUpperCase().trim();
-  const nivel = nivelCompetencia(puntaje);
+  const lk = likertDe(puntaje / compEscalaMax() * 100);
+  const nivel = lk ? lk.tip : nivelCompetencia(puntaje);   // los textos de mejora usan 3 niveles
   const dict = TIPS_COMPETENCIAS[key];
   if (!dict) return TIP_GENERICO[nivel] || TIP_GENERICO["En desarrollo"];
   return dict[nivel] || dict["En desarrollo"];

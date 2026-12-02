@@ -210,6 +210,8 @@ header {
 .tt-nota { display:flex; align-items:baseline; justify-content:space-between; padding:6px 8px; border-radius:8px; background:var(--surface2); border:1px solid var(--border); }
 .tt-nota-lbl { font-size:0.62rem; color:var(--muted); }
 .tt-nota-val { font-size:1rem; font-weight:700; color:var(--text); font-family:'JetBrains Mono',monospace; }
+.tt-likert { display:none; align-items:center; gap:6px; margin-top:2px; font-size:0.62rem; color:var(--muted); }
+.tt-likert b { color:#fff; font-size:0.62rem; padding:2px 8px; border-radius:20px; font-weight:600; }
 .tt-roles { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; }
 .tt-rol { text-align:center; padding:4px 2px; border-radius:6px; background:var(--surface2); border:1px solid var(--border); }
 .tt-rol b { display:block; font-size:0.72rem; color:var(--text); font-family:'JetBrains Mono',monospace; }
@@ -323,6 +325,7 @@ header {
     <div class="score-row">
       <div class="score-lbl"><span id="tt-pot-lbl">Potencial</span><span class="score-val" id="tt-pot"></span></div>
       <div class="score-bar"><div class="score-fill" id="tt-pot-bar" style="background:#1f6f8b"></div></div>
+      <div class="tt-likert" id="tt-likert"></div>
     </div>
     <div class="tt-roles" id="tt-roles"></div>
     <button class="tt-pdf-btn" id="tt-pdf-btn" onclick="descargarPDFIndividual()">
@@ -350,6 +353,8 @@ header {
 <script src="kaika_data.js"></script>
 <!-- Datos de evaluación UNIGAS -->
 <script src="unigas_data.js"></script>
+<!-- Datos de evaluación LABORATORIOS EDO -->
+<script src="edo_data.js"></script>
 <!-- Logos de cada cliente para los PDF -->
 <script src="logos_data.js"></script>
 <!-- Datos reales de competencias individuales + tips de mejora -->
@@ -450,7 +455,7 @@ function posNearDot(el, svgCX, svgCY, R, svgRect, svgW, svgH) {
   const dotR    = R * scaleX;
   const isStack = el === stackPopoverEl;
   const elW = isStack ? 280 : 246;
-  const elH = isStack ? 200 : 290;
+  const elH = isStack ? 200 : 310;
   const gap = 12;
   let x = screenX + dotR + gap;
   let y = screenY - elH / 2;
@@ -782,13 +787,22 @@ function fillTooltip(emp,color) {
   document.getElementById("tt-cargo").textContent=emp.CARGO||"—";
   const qq=document.getElementById("tt-quad"); qq.textContent=qm.nombre; qq.style.background=qm.color+"22"; qq.style.color=qm.color;
   document.getElementById("tt-des").textContent=desEscala4; document.getElementById("tt-pot").textContent=potEscala4;
+  /* Nivel Likert de las competencias (solo clientes con escala Likert) */
+  const lkEl=document.getElementById("tt-likert");
+  const lk = typeof likertDe === "function" ? likertDe(emp.PUNTAJE_POTENCIAL) : null;
+  if (lk) { lkEl.innerHTML = `Escala Likert <b style="background:${lk.color}">${lk.n} · ${lk.nombre}</b>`; lkEl.style.display="flex"; }
+  else lkEl.style.display="none";
   const notaWrap=document.getElementById("tt-nota-wrap");
   if (emp.NOTA_FINAL!=null) { notaWrap.style.display=""; document.getElementById("tt-nota").textContent=emp.NOTA_FINAL.toFixed(1)+"%"; }
   else notaWrap.style.display="none";
   const roles=document.getElementById("tt-roles");
   if (emp.PESOS_ROL) {
     const rol=(lbl,val,peso)=>`<div class="tt-rol ${val==null?'off':''}"><b>${val==null?'—':val.toFixed(2)}</b><span>${lbl}${peso?' · '+peso+'%':''}</span></div>`;
-    roles.innerHTML = rol("Auto",emp.COMP_AUTO,emp.PESOS_ROL.auto)+rol("Jefe",emp.COMP_JEFE,emp.PESOS_ROL.jefe)+rol(emp.ROL3||"Colab.",emp.COMP_COLAB,emp.PESOS_ROL.colab);
+    /* Solo los roles que el cliente evalúa (EDO: Auto y Jefe) */
+    const vis = (window.REGLAS && window.REGLAS.roles) || ["auto","jefe","colab"];
+    const def = { auto:["Auto",emp.COMP_AUTO], jefe:["Jefe",emp.COMP_JEFE], colab:[emp.ROL3||"Colab.",emp.COMP_COLAB] };
+    roles.innerHTML = vis.map(k => rol(def[k][0], def[k][1], emp.PESOS_ROL[k])).join("");
+    roles.style.gridTemplateColumns = `repeat(${vis.length},1fr)`;
     roles.style.display="";
   } else roles.style.display="none";
   document.getElementById("tt-des-bar").style.width=des+"%"; document.getElementById("tt-pot-bar").style.width=pot+"%";
