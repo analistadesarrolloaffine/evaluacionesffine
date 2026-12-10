@@ -136,7 +136,7 @@ LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentación y plan de acci
   Se muestra en el detalle del 9-Box, el dashboard, el PDF individual y el informe global.
   En el PDF individual, "Fortalezas" son las competencias en Sobresaliente y el resto va a desarrollo.
   Se configura en `reglas.likert` dentro de `edo_data.js` (sirve para cualquier cliente).
-- Informe global: incluye el análisis de "Informe_Laboratorios_EDO2026.docx" (10-12-2026, reemplaza al
+- Informe global: incluye el análisis de "Informe_Cliente_Laboratorios_EDO_2026_v2.docx" (10-12-2026, reemplaza al
   anterior): "Lo que debe saber en una página", resumen ejecutivo, 9 recomendaciones (corto, mediano
   y largo plazo, cada una con Acción / Por qué / Responsable / Resultado esperado) y conclusiones.
   Está en `analisis_data.js` bajo la clave `edo` (las tarjetas de acción aceptan `campos` propios).

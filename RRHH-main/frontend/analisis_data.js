@@ -396,7 +396,7 @@ window.ANALISIS_CLIENTES = {
   ]
  },
  "edo": {
-  "titulo": "Informe de evaluación de desempeño y potencial 2026 · Laboratorios EDO",
+  "titulo": "Informe de resultados 2026 · Laboratorios EDO",
   "intro": [],
   "secciones": [
    {
@@ -405,27 +405,27 @@ window.ANALISIS_CLIENTES = {
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "La compañía cumple en promedio el 89,8% de lo esperado. Es un resultado alto y refleja un equipo comprometido con sus metas."
+      "texto": "La compañía cumple en promedio el 89,7% de lo esperado. Es un resultado alto y refleja un equipo comprometido con sus metas."
      },
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "El resultado no es parejo. La fuerza comercial nacional está casi 10 puntos por debajo del resto de la compañía y concentra las personas que más necesitan acompañamiento."
+      "texto": "El resultado no es parejo. Mercadeo y Ventas - Nacional (47 personas) está 9 puntos por debajo del resto de la compañía y concentra a las personas que más necesitan acompañamiento."
      },
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "Los resultados de la mayoría de las áreas están muy cerca del tope. Esto limita la capacidad de distinguir quién sobresale de verdad: el 59% está en la casilla Estrella, cuando lo habitual es que sea una minoría."
+      "texto": "Los resultados de la mayoría de las áreas están muy cerca del tope. Esto limita la capacidad de distinguir quién sobresale de verdad: el 60% está en la casilla Estrella, cuando lo habitual es que sea una minoría."
      },
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "Las competencias que más se deben fortalecer son pensamiento analítico (73,6%), planificación y organización, y desarrollo y autodesarrollo (76,6% cada una)."
+      "texto": "Las competencias que más se deben fortalecer son pensamiento analítico (74,6%), planificación y organización (76,9%) y desarrollo y autodesarrollo (77,1%)."
      },
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "Faltan los indicadores de 23 personas (15% de los evaluados). Conviene completarlos antes de tomar decisiones de ascenso o sucesión con esta información."
+      "texto": "Faltan los indicadores de 15 personas (10% de los evaluados), entre ellas tres jefes y un supervisor. Conviene completarlos antes de tomar decisiones de ascenso o sucesión con esta información."
      }
     ]
    },
@@ -434,30 +434,26 @@ window.ANALISIS_CLIENTES = {
     "bloques": [
      {
       "tipo": "p",
-      "texto": "Evaluamos a 156 colaboradores de Laboratorios EDO. Para 133 de ellos (85%) contamos con resultados de indicadores y competencias, y por eso aparecen en el mapa de talento."
+      "texto": "Laboratorios EDO tiene una base sólida y comprometida, con tres frentes que este informe invita a atender: acompañar a la fuerza comercial, desarrollar competencias analíticas y de planeación, y afinar la forma de evaluar para que los resultados ayuden a decidir mejor."
      },
      {
       "tipo": "p",
-      "texto": "Laboratorios EDO tiene una base sólida y comprometida, con tres frentes que el informe invita a atender: acompañar a la fuerza comercial, desarrollar competencias analíticas y de planeación, y afinar la forma de evaluar para que los resultados ayuden a decidir mejor."
-     },
-     {
-      "tipo": "p",
-      "texto": "Las personas que mejor cumplen sus indicadores tienden a mostrar mejores competencias, con una relación moderada-alta (0,62 en una escala de 0 a 1). Es una buena señal de coherencia. También implica que el potencial, tal como se mide hoy, no aporta información muy distinta al desempeño: ambas medidas se parecen, por lo que conviene que a futuro el potencial se evalúe con criterios propios (agilidad para aprender, motivación y aspiración)."
+      "texto": "Las personas que mejor cumplen sus indicadores tienden a mostrar mejores competencias, con una relación moderada-alta (0,64 en una escala de 0 a 1). Es una buena señal de coherencia. También implica que el potencial, tal como se mide hoy, no aporta información muy distinta al desempeño: ambas medidas se parecen, por lo que conviene que a futuro el potencial se evalúe con criterios propios (agilidad para aprender, motivación y aspiración)."
      },
      {
       "tipo": "vineta",
       "lead": "Fuerza comercial",
-      "texto": "es el grupo con más oportunidad y el que más aporta a la lectura del mapa. Los 32 representantes de ventas promedian 82,1%, con 83,0% en indicadores y 79,8% en competencias. Es el único grupo donde el cumplimiento de metas y las competencias están por debajo de 85% al mismo tiempo. Esto sugiere que las metas comerciales están siendo exigentes o que falta acompañamiento en la gestión de venta; ambas cosas se pueden trabajar."
+      "texto": "es el grupo con más oportunidad y el que más aporta a la lectura del mapa. Los 34 representantes de ventas promedian 82,0% (83,0% en indicadores y 79,7% en competencias); los 11 promotores, 88,2% (90,5% en indicadores y 82,9% en competencias). Con las incorporaciones se ve que el reto está sobre todo en los representantes: sus metas y sus competencias están por debajo de 85% al mismo tiempo. Esto sugiere que las metas comerciales son exigentes o que falta acompañamiento en la gestión de venta; ambas cosas se pueden trabajar. En los promotores, el foco son las competencias."
      },
      {
       "tipo": "vineta",
       "lead": "Operarios de planta",
-      "texto": "cumplen sus indicadores de forma muy alta (93,7%), pero sus competencias están en 86,2%. Los 14 Pilar de Técnica y de Operaciones son principalmente operarios de acondicionamiento, procesos y mantenimiento, con competencias entre 74% y 84%. Son personas que cumplen su trabajo y que se beneficiarían de formación técnica y polivalencia, más que de cambios de cargo."
+      "texto": "cumplen sus indicadores de forma muy alta (93,7%), pero sus competencias están en 86,2%. Los 14 Pilar de Técnica y de Operaciones son principalmente operarios de acondicionamiento, con competencias entre 74% y 84%. Son personas que cumplen su trabajo y que se beneficiarían de formación técnica y polivalencia, más que de cambios de cargo."
      },
      {
       "tipo": "vineta",
       "lead": "Jefaturas y supervisión",
-      "texto": "es el grupo con la nota más alta de la compañía (94,6%), y 13 de 14 están en Estrella. Puede reflejar liderazgo sólido, pero también que quienes evalúan a los líderes tienden a calificar con indulgencia. Por eso conviene validar este resultado con otras fuentes, por ejemplo una evaluación de 180° o 360°."
+      "texto": "es el grupo con la nota más alta de la compañía (94,6%), y 13 de 14 están en Estrella. Puede reflejar liderazgo sólido, pero también que quienes evalúan a los líderes tienden a calificar con indulgencia. Por eso conviene validar este resultado con otras fuentes, por ejemplo una evaluación de 180° o 360°. Faltan además los indicadores de tres jefes y un supervisor."
      },
      {
       "tipo": "vineta",
@@ -468,6 +464,10 @@ window.ANALISIS_CLIENTES = {
       "tipo": "vineta",
       "lead": "Casos puntuales",
       "texto": "cinco personas tienen una nota inferior a 70%: dos representantes de ventas, un analista de nómina, un auxiliar de calidad y un auxiliar de crédito y cartera. Esta última combina competencias de 100% con indicadores de 48%, lo que invita a revisar si el indicador fue bien definido o registrado antes de concluir sobre su desempeño."
+     },
+     {
+      "tipo": "p",
+      "texto": "Los resultados son altos y se concentran cerca del tope: el 31% de las personas tiene una nota de 95% o más, y los cortes usados para clasificar (16% y 84%) no permiten identificar niveles bajos. Si los cortes se ajustaran a las bandas de la escala de competencias (menos de 80%, 80% a 90% y 91% o más), Estrella bajaría a 35% y aparecería un grupo de 34 personas con potencial bajo. Con cortes por terciles, Estrella bajaría a 23%. Esto no significa que la evaluación esté mal, sino que se puede afinar para que sirva mejor a la toma de decisiones."
      }
     ]
    },
@@ -487,16 +487,16 @@ window.ANALISIS_CLIENTES = {
       "plazo": "Corto plazo",
       "tiempo": "0 a 3 meses",
       "titulo": "Acción 1",
-      "accion": "Completar los indicadores de las 23 personas pendientes (8 de la fuerza comercial, 3 jefaturas y 12 de otros cargos) y actualizar el mapa.",
+      "accion": "Completar los indicadores de las 15 personas pendientes (3 jefes y 1 supervisor, 5 operarios, 2 de servicios generales y 4 de apoyo administrativo) y actualizar el mapa.",
       "evidencia": "",
       "campos": [
        [
         "Acción",
-        "Completar los indicadores de las 23 personas pendientes (8 de la fuerza comercial, 3 jefaturas y 12 de otros cargos) y actualizar el mapa."
+        "Completar los indicadores de las 15 personas pendientes (3 jefes y 1 supervisor, 5 operarios, 2 de servicios generales y 4 de apoyo administrativo) y actualizar el mapa."
        ],
        [
         "Por qué",
-        "Hoy el mapa describe al 85% de la compañía. Faltan áreas clave como producción, mantenimiento y compras."
+        "Hoy el mapa describe al 90% de la compañía. Faltan jefaturas de Producción, Mantenimiento y Compras."
        ],
        [
         "Responsable",
@@ -522,7 +522,7 @@ window.ANALISIS_CLIENTES = {
        ],
        [
         "Por qué",
-        "El 59% en Estrella y la ausencia de niveles bajos indican que el instrumento aún no diferencia."
+        "El 60% en Estrella y la ausencia de niveles bajos indican que el instrumento aún no diferencia."
        ],
        [
         "Responsable",
@@ -539,16 +539,16 @@ window.ANALISIS_CLIENTES = {
       "plazo": "Corto plazo",
       "tiempo": "0 a 3 meses",
       "titulo": "Acción 3",
-      "accion": "Plan de acompañamiento de 90 días para Mercadeo y Ventas - Nacional.",
+      "accion": "Plan de acompañamiento de 90 días para Mercadeo y Ventas - Nacional, con prioridad en los representantes.",
       "evidencia": "",
       "campos": [
        [
         "Acción",
-        "Plan de acompañamiento de 90 días para Mercadeo y Ventas - Nacional."
+        "Plan de acompañamiento de 90 días para Mercadeo y Ventas - Nacional, con prioridad en los representantes."
        ],
        [
         "Por qué",
-        "Las 39 personas del área promedian 83,0% frente a 92,7% del resto; 14 están en Core."
+        "Las 47 personas del área promedian 83,7% frente a 92,7% del resto; 16 están en Core y los 34 representantes promedian 82,0%."
        ],
        [
         "Responsable",
@@ -556,7 +556,7 @@ window.ANALISIS_CLIENTES = {
        ],
        [
         "Resultado esperado",
-        "Metas claras, seguimiento mensual y mejora medible en los 14 Core."
+        "Metas claras, seguimiento mensual y mejora medible en los 16 Core."
        ]
       ]
      },
@@ -578,7 +578,7 @@ window.ANALISIS_CLIENTES = {
        ],
        [
         "Por qué",
-        "Son las competencias más bajas (73,6% y 76,6%) y los 28 Pilar tienen competencias bajo 84%."
+        "Son las competencias más bajas (74,6% y 76,9%) y los 29 Pilar tienen competencias bajo 84%."
        ],
        [
         "Responsable",
@@ -604,7 +604,7 @@ window.ANALISIS_CLIENTES = {
        ],
        [
         "Por qué",
-        "Indicadores bajos y con rangos amplios (48% a 100%) dificultan comparar y pueden no reflejar el esfuerzo real."
+        "Los resultados van de 48% a 100% y dificultan comparar; pueden no reflejar el esfuerzo real."
        ],
        [
         "Responsable",
@@ -660,7 +660,7 @@ window.ANALISIS_CLIENTES = {
        ],
        [
         "Por qué",
-        "Hoy desempeño y potencial se parecen (0,62) y el potencial se mide con las competencias."
+        "Hoy desempeño y potencial se parecen (0,64) y el potencial se mide con las competencias."
        ],
        [
         "Responsable",
@@ -732,12 +732,12 @@ window.ANALISIS_CLIENTES = {
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "Laboratorios EDO tiene una base sólida: la compañía cumple en promedio 90,8% de sus indicadores y muestra con frecuencia las competencias esperadas. La iniciativa, el trabajo en equipo y la orientación al cliente son fortalezas visibles."
+      "texto": "Laboratorios EDO tiene una base sólida: la compañía cumple en promedio 90,7% de sus indicadores y muestra con frecuencia las competencias esperadas. La iniciativa, el trabajo en equipo y la orientación al cliente son fortalezas visibles."
      },
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "El mayor foco de acción está en la fuerza comercial nacional, que concentra las diferencias del mapa de talento. Una intervención enfocada, con metas claras y acompañamiento, puede mover el resultado global de forma visible."
+      "texto": "El mayor foco de acción está en Mercadeo y Ventas - Nacional, que concentra las diferencias del mapa de talento. Una intervención enfocada, con metas claras y acompañamiento a los representantes, puede mover el resultado global de forma visible."
      },
      {
       "tipo": "vineta",
@@ -747,7 +747,7 @@ window.ANALISIS_CLIENTES = {
      {
       "tipo": "vineta",
       "lead": null,
-      "texto": "Antes de usar el mapa de talento para ascensos o sucesión, es necesario completar la información de las 23 personas faltantes y calibrar la evaluación. Con eso, el mapa pasará de describir resultados altos a ayudar a decidir."
+      "texto": "Antes de usar el mapa de talento para ascensos o sucesión, es necesario completar la información de las 15 personas faltantes y calibrar la evaluación. Con eso, el mapa pasará de describir resultados altos a ayudar a decidir."
      },
      {
       "tipo": "vineta",
