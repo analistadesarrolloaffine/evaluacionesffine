@@ -9,7 +9,7 @@
 window.EVAL_EDO = {
  "empresa": "LABORATORIOS EDO",
  "medicion": "Evaluación de Desempeño 2026",
- "fuente": "Indicadores_Laboratorios_Edo_2026_con_cédula.xlsx · INDICADORES_EDO_GRUPO_3.xlsx · reporteedo.xlsx · Mercadeo y Ventas 2026 v2 · INDICADORES_LAB_EDO_2026.xlsx · LABEDOFEEDBACK / FEEDBACKACTIONSEDO",
+ "fuente": "Indicadores_Laboratorios_Edo_2026_con_cédula.xlsx · INDICADORES_EDO_GRUPO_3.xlsx · ULTIMODEOD.xlsx (reporte de la plataforma) · Mercadeo y Ventas 2026 v2 · INDICADORES_LAB_EDO_2026.xlsx · LABEDOFEEDBACK / FEEDBACKACTIONSEDO",
  "reglas": {
   "comp_escala_max": 4,
   "dashboard_pct": true,
@@ -161,28 +161,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.63,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 96.7,
    "PUNTAJE_POTENCIAL": 90.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 94.9,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 90.0,
+     "pct": 90.0
     }
    ],
    "COMPETENCIAS": [
@@ -205,7 +205,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
@@ -986,28 +986,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.82,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 80.0,
    "PUNTAJE_POTENCIAL": 70.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 77.1,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 80.0,
+     "pct": 80.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 80.0,
+     "pct": 80.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 80.0,
+     "pct": 80.0
     }
    ],
    "COMPETENCIAS": [
@@ -1030,7 +1030,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Andres Fernando Bohorquez Valencia",
@@ -1076,28 +1076,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.43,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 96.7,
    "PUNTAJE_POTENCIAL": 85.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 93.4,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 90.0,
+     "pct": 90.0
     }
    ],
    "COMPETENCIAS": [
@@ -1120,7 +1120,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Andres Fernando Bohorquez Valencia",
@@ -1246,28 +1246,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.6,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 90.0,
    "PUNTAJE_POTENCIAL": 90.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 90.0,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 90.0,
+     "pct": 90.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 90.0,
+     "pct": 90.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 90.0,
+     "pct": 90.0
     }
    ],
    "COMPETENCIAS": [
@@ -1290,7 +1290,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Andres Fernando Bohorquez Valencia",
@@ -1591,28 +1591,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.62,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 73.3,
    "PUNTAJE_POTENCIAL": 65.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 70.9,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 80.0,
+     "pct": 80.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 70.0,
+     "pct": 70.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 70.0,
+     "pct": 70.0
     }
    ],
    "COMPETENCIAS": [
@@ -1635,7 +1635,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Andres Fernando Bohorquez Valencia",
@@ -1895,28 +1895,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.75,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 96.7,
    "PUNTAJE_POTENCIAL": 93.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 95.8,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 90.0,
+     "pct": 90.0
     }
    ],
    "COMPETENCIAS": [
@@ -1939,7 +1939,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Andres Fernando Bohorquez Valencia",
@@ -4589,34 +4589,34 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.69,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 92.5,
    "PUNTAJE_POTENCIAL": 92.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 92.4,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 80.0,
+     "pct": 80.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 90.0,
+     "pct": 90.0
     }
    ],
    "COMPETENCIAS": [
@@ -4647,7 +4647,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Andres Fernando Bohorquez Valencia",
@@ -7374,28 +7374,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.17,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 86.7,
    "PUNTAJE_POTENCIAL": 79.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 84.4,
+   "FUENTE_INDICADORES": "reporte",
    "INDICADORES": [
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 100.0,
+     "pct": 100.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 80.0,
+     "pct": 80.0
     },
     {
      "grupo": "Mercadeo y Ventas",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 80.0,
+     "pct": 80.0
     }
    ],
    "COMPETENCIAS": [
@@ -7418,7 +7418,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Andres Fernando Bohorquez Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Andres Fernando Bohorquez Valencia",

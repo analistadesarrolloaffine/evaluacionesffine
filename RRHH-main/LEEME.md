@@ -117,8 +117,9 @@ LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentación y plan de acci
   personas; reemplaza al reporte cuando la persona aparece, p. ej. Daniela Valencia con 8 indicadores);
   INDICADORES_EDO_GRUPO_3.xlsx (área contable, columna TOTAL AÑO, por cédula, 9 personas) tiene la
   misma prioridad: 47 personas en total desde estos dos archivos (Lina Zuñiga reemplaza su nota del
-  reporte, 91,2% → 99,7%); 2) reporte de la plataforma (64); 3) archivo de Indicadores Mercadeo y
-  Ventas 2026 v2, por cédula, columna SEPT (21). 23 personas quedan sin indicadores.
+  reporte, 91,2% → 99,7%); 2) reporte de la plataforma (72; desde el 10-12-2026 se usa ULTIMODEOD.xlsx,
+  igual a reporteedo.xlsx más 25 notas de indicadores de 8 vendedores); 3) archivo de Indicadores Mercadeo y
+  Ventas 2026 v2, por cédula, columna SEPT (21). 15 personas quedan sin indicadores.
   Wilmer Noreña (1118289681, Analista de Metodologías): 6 indicadores enviados por Gestión Humana el
   09-12-2026 (92,5%); "Oportunidad revisión de reportes" no se realizó y no entra al promedio.
   **Todo indicador por encima de 100% cuenta como 100%.**
@@ -143,4 +144,4 @@ LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentación y plan de acci
   nombre (Julieth Meneses, cédula con sufijo) o, si no está en la matriz, por cargo (Neisy Carvajal y
   Naryelin Rengifo, operarias → Técnica y de Operaciones). "MERCADEO Y VENTAS - NACIO" se muestra como
   "Mercadeo y Ventas - Nacional".
-- 133 personas en el 9-Box; 23 sin indicadores quedan fuera (aparecen en "sin evaluación completa").
+- 141 personas en el 9-Box; 15 sin indicadores quedan fuera (aparecen en "sin evaluación completa").
