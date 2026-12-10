@@ -394,5 +394,368 @@ window.ANALISIS_CLIENTES = {
     ]
    }
   ]
+ },
+ "edo": {
+  "titulo": "Informe de evaluación de desempeño y potencial 2026 · Laboratorios EDO",
+  "intro": [],
+  "secciones": [
+   {
+    "titulo": "Lo que debe saber en una página",
+    "bloques": [
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La compañía cumple en promedio el 89,8% de lo esperado. Es un resultado alto y refleja un equipo comprometido con sus metas."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "El resultado no es parejo. La fuerza comercial nacional está casi 10 puntos por debajo del resto de la compañía y concentra las personas que más necesitan acompañamiento."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Los resultados de la mayoría de las áreas están muy cerca del tope. Esto limita la capacidad de distinguir quién sobresale de verdad: el 59% está en la casilla Estrella, cuando lo habitual es que sea una minoría."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Las competencias que más se deben fortalecer son pensamiento analítico (73,6%), planificación y organización, y desarrollo y autodesarrollo (76,6% cada una)."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Faltan los indicadores de 23 personas (15% de los evaluados). Conviene completarlos antes de tomar decisiones de ascenso o sucesión con esta información."
+     }
+    ]
+   },
+   {
+    "titulo": "Resumen ejecutivo",
+    "bloques": [
+     {
+      "tipo": "p",
+      "texto": "Evaluamos a 156 colaboradores de Laboratorios EDO. Para 133 de ellos (85%) contamos con resultados de indicadores y competencias, y por eso aparecen en el mapa de talento."
+     },
+     {
+      "tipo": "p",
+      "texto": "Laboratorios EDO tiene una base sólida y comprometida, con tres frentes que el informe invita a atender: acompañar a la fuerza comercial, desarrollar competencias analíticas y de planeación, y afinar la forma de evaluar para que los resultados ayuden a decidir mejor."
+     },
+     {
+      "tipo": "p",
+      "texto": "Las personas que mejor cumplen sus indicadores tienden a mostrar mejores competencias, con una relación moderada-alta (0,62 en una escala de 0 a 1). Es una buena señal de coherencia. También implica que el potencial, tal como se mide hoy, no aporta información muy distinta al desempeño: ambas medidas se parecen, por lo que conviene que a futuro el potencial se evalúe con criterios propios (agilidad para aprender, motivación y aspiración)."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Fuerza comercial",
+      "texto": "es el grupo con más oportunidad y el que más aporta a la lectura del mapa. Los 32 representantes de ventas promedian 82,1%, con 83,0% en indicadores y 79,8% en competencias. Es el único grupo donde el cumplimiento de metas y las competencias están por debajo de 85% al mismo tiempo. Esto sugiere que las metas comerciales están siendo exigentes o que falta acompañamiento en la gestión de venta; ambas cosas se pueden trabajar."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Operarios de planta",
+      "texto": "cumplen sus indicadores de forma muy alta (93,7%), pero sus competencias están en 86,2%. Los 14 Pilar de Técnica y de Operaciones son principalmente operarios de acondicionamiento, procesos y mantenimiento, con competencias entre 74% y 84%. Son personas que cumplen su trabajo y que se beneficiarían de formación técnica y polivalencia, más que de cambios de cargo."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Jefaturas y supervisión",
+      "texto": "es el grupo con la nota más alta de la compañía (94,6%), y 13 de 14 están en Estrella. Puede reflejar liderazgo sólido, pero también que quienes evalúan a los líderes tienden a calificar con indulgencia. Por eso conviene validar este resultado con otras fuentes, por ejemplo una evaluación de 180° o 360°."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Calidad y apoyo administrativo",
+      "texto": "tienen resultados altos y parejos (90% a 94%). Las áreas pequeñas, como Dirección Científica o Aseguramiento de Calidad, deben leerse con cuidado porque tienen una o dos personas."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Casos puntuales",
+      "texto": "cinco personas tienen una nota inferior a 70%: dos representantes de ventas, un analista de nómina, un auxiliar de calidad y un auxiliar de crédito y cartera. Esta última combina competencias de 100% con indicadores de 48%, lo que invita a revisar si el indicador fue bien definido o registrado antes de concluir sobre su desempeño."
+     }
+    ]
+   },
+   {
+    "titulo": "Recomendaciones",
+    "bloques": [
+     {
+      "tipo": "p",
+      "texto": "Proponemos nueve acciones, tres por horizonte. Están ordenadas para que cada una prepare a la siguiente."
+     },
+     {
+      "tipo": "sub",
+      "texto": "Corto plazo (0 a 3 meses)"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 1",
+      "accion": "Completar los indicadores de las 23 personas pendientes (8 de la fuerza comercial, 3 jefaturas y 12 de otros cargos) y actualizar el mapa.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Completar los indicadores de las 23 personas pendientes (8 de la fuerza comercial, 3 jefaturas y 12 de otros cargos) y actualizar el mapa."
+       ],
+       [
+        "Por qué",
+        "Hoy el mapa describe al 85% de la compañía. Faltan áreas clave como producción, mantenimiento y compras."
+       ],
+       [
+        "Responsable",
+        "Talento Humano y jefes de área"
+       ],
+       [
+        "Resultado esperado",
+        "100% de las personas evaluadas con indicadores."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 2",
+      "accion": "Calibrar a los evaluadores y ajustar los cortes del mapa de talento.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Calibrar a los evaluadores y ajustar los cortes del mapa de talento."
+       ],
+       [
+        "Por qué",
+        "El 59% en Estrella y la ausencia de niveles bajos indican que el instrumento aún no diferencia."
+       ],
+       [
+        "Responsable",
+        "Talento Humano, gerencia y jefes"
+       ],
+       [
+        "Resultado esperado",
+        "Mapa con casilla Estrella menor y con todos los niveles posibles."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 3",
+      "accion": "Plan de acompañamiento de 90 días para Mercadeo y Ventas - Nacional.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Plan de acompañamiento de 90 días para Mercadeo y Ventas - Nacional."
+       ],
+       [
+        "Por qué",
+        "Las 39 personas del área promedian 83,0% frente a 92,7% del resto; 14 están en Core."
+       ],
+       [
+        "Responsable",
+        "Gerencia comercial"
+       ],
+       [
+        "Resultado esperado",
+        "Metas claras, seguimiento mensual y mejora medible en los 14 Core."
+       ]
+      ]
+     },
+     {
+      "tipo": "sub",
+      "texto": "Mediano plazo (3 a 12 meses)"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 4",
+      "accion": "Programa de formación aplicada en pensamiento analítico y planificación, con mentoría de personas Estrella a Pilar.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Programa de formación aplicada en pensamiento analítico y planificación, con mentoría de personas Estrella a Pilar."
+       ],
+       [
+        "Por qué",
+        "Son las competencias más bajas (73,6% y 76,6%) y los 28 Pilar tienen competencias bajo 84%."
+       ],
+       [
+        "Responsable",
+        "Calidad, Producción y Talento Humano"
+       ],
+       [
+        "Resultado esperado",
+        "Mejora de las competencias en la siguiente medición."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 5",
+      "accion": "Revisar los indicadores: metas, pesos y fórmulas, especialmente en el área comercial.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Revisar los indicadores: metas, pesos y fórmulas, especialmente en el área comercial."
+       ],
+       [
+        "Por qué",
+        "Indicadores bajos y con rangos amplios (48% a 100%) dificultan comparar y pueden no reflejar el esfuerzo real."
+       ],
+       [
+        "Responsable",
+        "Gerencia, Planeación y Talento Humano"
+       ],
+       [
+        "Resultado esperado",
+        "Indicadores claros, medibles y comparables entre cargos."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 6",
+      "accion": "Escuela de liderazgo con retroalimentación y conversaciones de desempeño, y evaluación 180° para jefaturas.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Escuela de liderazgo con retroalimentación y conversaciones de desempeño, y evaluación 180° para jefaturas."
+       ],
+       [
+        "Por qué",
+        "Las jefaturas obtienen el resultado más alto; conviene contrastarlo y fortalecer el rol de quien califica."
+       ],
+       [
+        "Responsable",
+        "Talento Humano y alta dirección"
+       ],
+       [
+        "Resultado esperado",
+        "Jefes con criterios homogéneos y retroalimentación estructurada."
+       ]
+      ]
+     },
+     {
+      "tipo": "sub",
+      "texto": "Largo plazo (12 a 24 meses)"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 7",
+      "accion": "Rediseñar el modelo de potencial, con escalas por conducta y un indicador de potencial independiente del desempeño.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Rediseñar el modelo de potencial, con escalas por conducta y un indicador de potencial independiente del desempeño."
+       ],
+       [
+        "Por qué",
+        "Hoy desempeño y potencial se parecen (0,62) y el potencial se mide con las competencias."
+       ],
+       [
+        "Responsable",
+        "Talento Humano con Affine"
+       ],
+       [
+        "Resultado esperado",
+        "Un mapa de talento que distinga de verdad el potencial."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 8",
+      "accion": "Construir rutas de carrera técnica y comercial.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Construir rutas de carrera técnica y comercial."
+       ],
+       [
+        "Por qué",
+        "Muchos Pilar son operarios y representantes que aportan valor sin necesidad de pasar a jefaturas."
+       ],
+       [
+        "Responsable",
+        "Talento Humano y áreas"
+       ],
+       [
+        "Resultado esperado",
+        "Personas con un camino de crecimiento claro."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 9",
+      "accion": "Plan de sucesión para cargos críticos con 2 o 3 candidatos por cargo.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Plan de sucesión para cargos críticos con 2 o 3 candidatos por cargo."
+       ],
+       [
+        "Por qué",
+        "Se recomienda hacerlo solo después de calibrar, para no generar expectativas que no se puedan cumplir."
+       ],
+       [
+        "Responsable",
+        "Alta dirección y Talento Humano"
+       ],
+       [
+        "Resultado esperado",
+        "Continuidad del negocio y retención del talento clave."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Conclusiones",
+    "bloques": [
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Laboratorios EDO tiene una base sólida: la compañía cumple en promedio 90,8% de sus indicadores y muestra con frecuencia las competencias esperadas. La iniciativa, el trabajo en equipo y la orientación al cliente son fortalezas visibles."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "El mayor foco de acción está en la fuerza comercial nacional, que concentra las diferencias del mapa de talento. Una intervención enfocada, con metas claras y acompañamiento, puede mover el resultado global de forma visible."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Las competencias de pensamiento analítico, planificación y autodesarrollo son el frente de formación con mejor retorno, porque se alinean con lo que necesitan las áreas técnicas, de calidad y comercial."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Antes de usar el mapa de talento para ascensos o sucesión, es necesario completar la información de las 23 personas faltantes y calibrar la evaluación. Con eso, el mapa pasará de describir resultados altos a ayudar a decidir."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Esta evaluación es una línea base. Repetirla con las mismas reglas permitirá medir avances y priorizar con mayor precisión. Affine acompañará esa ruta."
+     }
+    ]
+   }
+  ]
  }
 };

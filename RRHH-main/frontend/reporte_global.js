@@ -366,7 +366,10 @@ const ReporteGlobal = (() => {
     if (y < H - 70) {
       y = seccion(d, "Distribución de competencias (%)", y);
       const scores = [];
-      lista.forEach(e => (e.COMPETENCIAS||[]).forEach(c => scores.push(c.puntaje / escalaComp() * 100)));
+      lista.forEach(e => {   /* un dato por persona: promedio de sus competencias */
+        const v = (e.COMPETENCIAS||[]).map(c => c.puntaje).filter(x => x != null && !isNaN(x));
+        if (v.length) scores.push(avg(v) / escalaComp() * 100);
+      });
       if (scores.length > 1) {
         const m = avg(scores), sd = Math.sqrt(avg(scores.map(v => (v-m)**2))) || 1;
         const pdf = x => Math.exp(-0.5*((x-m)/sd)**2);
@@ -387,7 +390,7 @@ const ReporteGlobal = (() => {
         const nB = scores.filter(v=>nivel3(v)===0).length, nM = scores.filter(v=>nivel3(v)===1).length, nA = scores.filter(v=>nivel3(v)===2).length;
         const p = k => (k/scores.length*100).toFixed(1) + "%";
         d.setFontSize(6.5); tcol(d, C.text);
-        d.text(`Media ${m.toFixed(1)}% · Desviación ${sd.toFixed(1)} pts · ${scores.length} evaluaciones · Bajo ${nB} (${p(nB)}) · Medio ${nM} (${p(nM)}) · Alto ${nA} (${p(nA)})`,
+        d.text(`Media ${m.toFixed(1)}% · Desviación ${sd.toFixed(1)} pts · ${scores.length} personas · Bajo ${nB} (${p(nB)}) · Medio ${nM} (${p(nM)}) · Alto ${nA} (${p(nA)})`,
                W/2, by + bh + 9, { align:"center" });
       }
     }
@@ -429,17 +432,56 @@ const ReporteGlobal = (() => {
       y = seccion(d, sec.titulo, y + 2);
       sec.bloques.forEach(b => {
         if (b.tipo === "sub") {
-          salto(10);
+          salto(34);   /* el subtítulo no queda solo al final de la página */
           d.setFont("helvetica","bold"); d.setFontSize(8.4); tcol(d, C.ink);
           d.text(b.texto, PX, y + 1); y += 5.5;
         } else if (b.tipo === "p") {
           parrafo(b.texto);
+        } else if (b.tipo === "vineta") {
+          /* Viñeta: frase inicial en negrita (antes de los dos puntos) y el resto del texto */
+          const ind = 5, LH2 = 3.6;
+          d.setFont("helvetica","bold"); d.setFontSize(7.6);
+          const lead = b.lead ? b.lead + ": " : "";
+          const lw = lead ? d.getTextWidth(lead) : 0;
+          d.setFont("helvetica","normal");
+          const primera = d.splitTextToSize(b.texto, TW - ind - lw)[0] || "";
+          const resto = b.texto.slice(primera.length).trim();
+          const otras = resto ? d.splitTextToSize(resto, TW - ind) : [];
+          salto(LH2 * Math.min(2, 1 + otras.length));
+          fill(d, C.accent); d.circle(PX + 1.4, y - 1.1, 0.7, "F");
+          if (lead) { d.setFont("helvetica","bold"); tcol(d, C.ink); d.text(lead, PX + ind, y); }
+          d.setFont("helvetica","normal"); tcol(d, C.text);
+          d.text(primera, PX + ind + lw, y); y += LH2;
+          otras.forEach(l => { if (salto(LH2)) { d.setFont("helvetica","normal"); d.setFontSize(7.6); tcol(d, C.text); } d.text(l, PX + ind, y); y += LH2; });
+          y += 1.6;
+        } else if (b.tipo === "tabla") {
+          /* Tabla de dos columnas: indicador | resultado */
+          const c1 = TW * 0.58, rh = 5.6;
+          salto(rh * (b.filas.length + 1) + 2);
+          fill(d, C.surf2); d.rect(PX, y - 1, TW, rh, "F");
+          d.setFont("helvetica","bold"); d.setFontSize(6.4); tcol(d, C.muted);
+          d.text((b.encabezado[0] || "").toUpperCase(), PX + 3, y + 2.8);
+          d.text((b.encabezado[1] || "").toUpperCase(), PX + TW - 3, y + 2.8, { align:"right" });
+          y += rh;
+          b.filas.forEach((f, i) => {
+            if (i % 2) { fill(d, C.surface); d.rect(PX, y - 1, TW, rh, "F"); }
+            d.setFont("helvetica","normal"); d.setFontSize(7.4); tcol(d, C.text);
+            d.text(fit(d, f[0], c1 - 6), PX + 3, y + 2.8);
+            d.setFont("helvetica","bold"); tcol(d, C.ink);
+            d.text(fit(d, f[1], TW - c1 - 6), PX + TW - 3, y + 2.8, { align:"right" });
+            y += rh;
+          });
+          d.setDrawColor(...C.border); d.setLineWidth(0.3); d.line(PX, y - 1, PX + TW, y - 1);
+          y += 4;
         } else if (b.tipo === "accion") {
-          /* Tarjeta de acción: plazo, título, acción y evidencia/meta */
+          /* Tarjeta de acción: plazo, título, acción y lo que la acompañe (evidencia/meta o equipo) */
           d.setFontSize(7.2); d.setFont("helvetica","normal");
-          const accL = d.splitTextToSize(b.accion || "", TW - 12);
-          const evL  = b.evidencia ? d.splitTextToSize(b.evidencia, TW - 12) : [];
-          const h = 12 + (accL.length + 1) * 3.4 + (evL.length ? (evL.length + 1) * 3.4 + 1 : 0) + 2;
+          /* b.campos = [[etiqueta, texto], ...] reemplaza ACCIÓN + extras cuando el informe trae sus propias columnas */
+          const accL = b.campos ? [] : d.splitTextToSize(b.accion || "", TW - 12);
+          const extras = (b.campos || [["EVIDENCIA Y META PROPUESTA", b.evidencia], ["EQUIPO", b.equipo]])
+            .filter(x => x[1]).map(([t, v]) => [t.toUpperCase(), d.splitTextToSize(v, TW - 12)]);
+          const evL = extras.flatMap(x => x[1]);
+          const h = 12 + (b.campos ? -1 : (accL.length + 1) * 3.4) + extras.reduce((t, x) => t + (x[1].length + 1) * 3.4 + 1, 0) - 0.5;
           salto(h + 3);
           const col = PLAZO_COLOR[b.plazo] || C.accent;
           rr(d, PX, y, TW, h, 2.5, C.surface, C.border);
@@ -453,17 +495,20 @@ const ReporteGlobal = (() => {
           d.setFontSize(8.2); tcol(d, C.ink);
           d.text(fit(d, b.titulo, TW - ew - 14), PX + ew + 8, y + 6.6);
           let cy = y + 12;
-          d.setFont("helvetica","bold"); d.setFontSize(6.4); tcol(d, C.muted);
-          d.text("ACCIÓN", PX + 5, cy); cy += 3.4;
-          d.setFont("helvetica","normal"); d.setFontSize(7.2); tcol(d, C.text);
-          accL.forEach(l => { d.text(l, PX + 5, cy); cy += 3.4; });
-          if (evL.length) {
-            cy += 1;
+          if (!b.campos) {
             d.setFont("helvetica","bold"); d.setFontSize(6.4); tcol(d, C.muted);
-            d.text("EVIDENCIA Y META PROPUESTA", PX + 5, cy); cy += 3.4;
+            d.text("ACCIÓN", PX + 5, cy); cy += 3.4;
             d.setFont("helvetica","normal"); d.setFontSize(7.2); tcol(d, C.text);
-            evL.forEach(l => { d.text(l, PX + 5, cy); cy += 3.4; });
+            accL.forEach(l => { d.text(l, PX + 5, cy); cy += 3.4; });
           }
+          extras.forEach(([titulo, lineas], k) => {
+            if (!b.campos || k) cy += 1;
+            d.setFont("helvetica","bold"); d.setFontSize(6.4); tcol(d, C.muted);
+            d.text(titulo, PX + 5, cy); cy += 3.4;
+            d.setFont("helvetica","normal"); d.setFontSize(7.2); tcol(d, C.text);
+            lineas.forEach(l => { d.text(l, PX + 5, cy); cy += 3.4; });
+          });
+          void evL;
           y += h + 3;
         }
       });

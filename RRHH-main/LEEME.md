@@ -106,15 +106,28 @@ unigasfeecbak.xlsx y unigass_feedbac_actions.xlsx (retroalimentación y plan de 
 ---
 
 # LABORATORIOS EDO
-Fuente: reporteedo.xlsx (competencias e indicadores), INDICADORES_LAB_EDO_2026.xlsx (indicadores
-complementarios), LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentación y plan de acción).
+Fuente: reporteedo.xlsx (competencias e indicadores), Indicadores Mercadeo y Ventas 2026 (versión 2,
+por cédula), INDICADORES_LAB_EDO_2026.xlsx (indicadores complementarios), matriz de usuarios (áreas),
+LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentación y plan de acción).
 
 ## Cálculo
 - **Desempeño (eje X) = indicadores**, calificados por el jefe. Notas de 0 a 5 se leen sobre 5
   (5 = 100%); el resto como % de cumplimiento (tope 100). Promedio simple de los indicadores.
-  Si el reporte no trae nota, se completa con INDICADORES_LAB_EDO_2026.xlsx cuando el bloque tiene
-  nombre (13 personas). Los bloques sin nombre (Representante de Ventas, Gerente de zona regional,
-  Director de mercadeo) no se asignan.
+  Orden de fuentes: 1) Indicadores_Laboratorios_Edo_2026_con_cédula.xlsx (ENE-OCT, por cédula, 38
+  personas; reemplaza al reporte cuando la persona aparece, p. ej. Daniela Valencia con 8 indicadores);
+  INDICADORES_EDO_GRUPO_3.xlsx (área contable, columna TOTAL AÑO, por cédula, 9 personas) tiene la
+  misma prioridad: 47 personas en total desde estos dos archivos (Lina Zuñiga reemplaza su nota del
+  reporte, 91,2% → 99,7%); 2) reporte de la plataforma (64); 3) archivo de Indicadores Mercadeo y
+  Ventas 2026 v2, por cédula, columna SEPT (21). 23 personas quedan sin indicadores.
+  Wilmer Noreña (1118289681, Analista de Metodologías): 6 indicadores enviados por Gestión Humana el
+  09-12-2026 (92,5%); "Oportunidad revisión de reportes" no se realizó y no entra al promedio.
+  **Todo indicador por encima de 100% cuenta como 100%.**
+  **"Gastos de Ventas / Valor Ventas" no entra al promedio**: es una razón de gasto (más bajo es mejor),
+  se muestra como dato. Correcciones tomadas de Mercadeo v2 donde el archivo con cédula traía el valor
+  dividido entre 10: Alberto Serpa (cartera 0,07 → 0,70) y Diego Losada (visitas 0,127 → 1,27).
+  A Julio Alfaro le faltaba Ventas/Presupuesto en el archivo con cédula; se tomó de Mercadeo (0,89).
+  No se usan: 1121916274 (Jairo Gutiérrez, retirado) y 16281083 (Juan Arango, Director, no está en la
+  evaluación).
 - **Potencial (eje Y) = competencias**, escala 1 a 4 (en % = nota / 4 × 100). Auto 40% · Jefe 60%.
 - **Nota final** = 70% indicadores + 30% competencias.
 - **Escala Likert de competencias** (solo clasifica, no cambia el cálculo): sobre el resultado en %
@@ -122,6 +135,12 @@ complementarios), LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentaci
   Se muestra en el detalle del 9-Box, el dashboard, el PDF individual y el informe global.
   En el PDF individual, "Fortalezas" son las competencias en Sobresaliente y el resto va a desarrollo.
   Se configura en `reglas.likert` dentro de `edo_data.js` (sirve para cualquier cliente).
-- Áreas: EDO no envió matriz; se asignaron por cargo según el grupo de indicadores de cada uno.
-- 76 personas no tienen indicadores y no se ubican en el 9-Box (entre ellos 34 representantes de
-  ventas y 11 promotores).
+- Informe global: incluye el análisis de "Informe_Laboratorios_EDO2026.docx" (10-12-2026, reemplaza al
+  anterior): "Lo que debe saber en una página", resumen ejecutivo, 9 recomendaciones (corto, mediano
+  y largo plazo, cada una con Acción / Por qué / Responsable / Resultado esperado) y conclusiones.
+  Está en `analisis_data.js` bajo la clave `edo` (las tarjetas de acción aceptan `campos` propios).
+- Áreas: de la matriz de usuarios, columna J "ÁREA O DEPARTAMENTO", cruzada por cédula (153), por
+  nombre (Julieth Meneses, cédula con sufijo) o, si no está en la matriz, por cargo (Neisy Carvajal y
+  Naryelin Rengifo, operarias → Técnica y de Operaciones). "MERCADEO Y VENTAS - NACIO" se muestra como
+  "Mercadeo y Ventas - Nacional".
+- 133 personas en el 9-Box; 23 sin indicadores quedan fuera (aparecen en "sin evaluación completa").

@@ -9,7 +9,7 @@
 window.EVAL_EDO = {
  "empresa": "LABORATORIOS EDO",
  "medicion": "Evaluación de Desempeño 2026",
- "fuente": "reporteedo.xlsx · INDICADORES_LAB_EDO_2026.xlsx · LABEDOFEEDBACK / FEEDBACKACTIONSEDO",
+ "fuente": "Indicadores_Laboratorios_Edo_2026_con_cédula.xlsx · INDICADORES_EDO_GRUPO_3.xlsx · reporteedo.xlsx · Mercadeo y Ventas 2026 v2 · INDICADORES_LAB_EDO_2026.xlsx · LABEDOFEEDBACK / FEEDBACKACTIONSEDO",
  "reglas": {
   "comp_escala_max": 4,
   "dashboard_pct": true,
@@ -29,10 +29,6 @@ window.EVAL_EDO = {
   },
   "nota_texto": "70% ind. + 30% comp.",
   "nota_campo_escala": null,
-  "roles": [
-   "auto",
-   "jefe"
-  ],
   "likert": {
    "titulo": "Escala Likert",
    "niveles": [
@@ -69,14 +65,18 @@ window.EVAL_EDO = {
      "tip": "Fortaleza"
     }
    ]
-  }
+  },
+  "roles": [
+   "auto",
+   "jefe"
+  ]
  },
  "empleados": [
   {
    "CC": "10001316",
    "NOMBRE": "Wilson Saldaña Suta",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.3,
@@ -86,33 +86,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.58,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 82.0,
    "PUNTAJE_POTENCIAL": 89.6,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 84.3,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.82,
+     "pct": 82.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.72,
+     "pct": 72.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.92,
+     "pct": 92.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.088,
      "pct": null
     }
    ],
@@ -144,14 +144,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "1001032401",
    "NOMBRE": "Fabian Andres Roldan Vargas",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 3.83,
    "COMP_JEFE": 3.5,
@@ -212,7 +212,7 @@ window.EVAL_EDO = {
    "CC": "1004711055",
    "NOMBRE": "Karol Elizabeth Velasco Alban",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.92,
@@ -271,7 +271,7 @@ window.EVAL_EDO = {
    "CC": "1005785023",
    "NOMBRE": "Andres Felipe Cifuentes Bejarano",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 3.0,
@@ -338,7 +338,7 @@ window.EVAL_EDO = {
    "CC": "1005870832",
    "NOMBRE": "Isabela Londoño Gonzalez",
    "CARGO": "ZOOTECNISTA CONSULTOR",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Admon",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 3.92,
@@ -348,52 +348,52 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.62,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 99.7,
    "PUNTAJE_POTENCIAL": 90.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 96.9,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Clientes en una base de datos",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Informes dron gestión zootecnistas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Parametros bromatologicos",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cantidad de informes recibidos vs informes entregados",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.98,
+     "pct": 98.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Num vendedores asignados",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Calificación de vendedores",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Reporte visita diario",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -416,7 +416,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -433,7 +433,7 @@ window.EVAL_EDO = {
    "CC": "1006009127",
    "NOMBRE": "Natalia Moreno Quejada",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.0,
@@ -500,7 +500,7 @@ window.EVAL_EDO = {
    "CC": "1006017712",
    "NOMBRE": "Dahian Natalia Orozco Osorio",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.75,
@@ -566,7 +566,7 @@ window.EVAL_EDO = {
    "CC": "1006053148",
    "NOMBRE": "Laura Sofia Mulato Cardenas",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.25,
@@ -632,7 +632,7 @@ window.EVAL_EDO = {
    "CC": "1006326498",
    "NOMBRE": "Juan David Payoma Alzate",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.92,
@@ -645,22 +645,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 96.2,
    "NOTA_FINAL": 98.0,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 0.9999,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -716,7 +716,7 @@ window.EVAL_EDO = {
    "CC": "1006359857",
    "NOMBRE": "Bryan Smith Morales Caballero",
    "CARGO": "ANALISTA DE DESARROLLO",
-   "AREA": "Dirección Científica",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": null,
@@ -757,7 +757,7 @@ window.EVAL_EDO = {
    "CC": "1006441983",
    "NOMBRE": "Michael Andres Rodriguez Diaz",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.09,
    "COMP_JEFE": 3.04,
@@ -767,33 +767,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.06,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 92.3,
    "PUNTAJE_POTENCIAL": 76.5,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 87.6,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.01,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.02,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.77,
+     "pct": 77.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.43,
      "pct": null
     }
    ],
@@ -825,7 +825,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -842,7 +842,7 @@ window.EVAL_EDO = {
    "CC": "1007468917",
    "NOMBRE": "Edinson David Omen Mayorga",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.42,
    "COMP_JEFE": 3.33,
@@ -909,7 +909,7 @@ window.EVAL_EDO = {
    "CC": "1010159900",
    "NOMBRE": "Luisa Fernanda Aguirre Murcia",
    "CARGO": "ANALISTA DE ASEGURAMIENTO",
-   "AREA": "Calidad",
+   "AREA": "Aseguramiento de Calidad",
    "JEFE": "Daniela Pelaez Velez",
    "COMP_AUTO": 3.5,
    "COMP_JEFE": 3.5,
@@ -922,28 +922,28 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 89.2,
    "PUNTAJE_POTENCIAL": 87.5,
    "NOTA_FINAL": 88.7,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del programa de auditorías",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento de liberación de lotes en tiempo",
      "calificacion": 0.87,
      "pct": 87.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento de revisión y gestión de artes",
      "calificacion": 0.9,
      "pct": 90.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento de actualización documental",
      "calificacion": 0.8,
      "pct": 80.0
@@ -976,7 +976,7 @@ window.EVAL_EDO = {
    "CC": "1032249345",
    "NOMBRE": "Daniel Alexander Valencia Herazo",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 2.58,
@@ -1066,7 +1066,7 @@ window.EVAL_EDO = {
    "CC": "1036598221",
    "NOMBRE": "Andres Felipe Londoño Londoño",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 3.08,
    "COMP_JEFE": 3.67,
@@ -1144,7 +1144,7 @@ window.EVAL_EDO = {
    "CC": "1039678760",
    "NOMBRE": "Maira Alejandra Lopez Florez",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.52,
    "COMP_JEFE": 3.17,
@@ -1154,33 +1154,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.31,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 87.3,
    "PUNTAJE_POTENCIAL": 82.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 85.9,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.39,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.72,
+     "pct": 72.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.9,
+     "pct": 90.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.78,
      "pct": null
     }
    ],
@@ -1212,7 +1212,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -1236,7 +1236,7 @@ window.EVAL_EDO = {
    "CC": "1040802647",
    "NOMBRE": "Juan Diego Perez Aguirre",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.33,
@@ -1307,7 +1307,7 @@ window.EVAL_EDO = {
    "CC": "1057304732",
    "NOMBRE": "Lenis Carolina Osorio Galeano",
    "CARGO": "SERVICIOS GENERALES",
-   "AREA": "Administración",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.25,
    "COMP_JEFE": 3.92,
@@ -1391,7 +1391,7 @@ window.EVAL_EDO = {
    "CC": "1059450481",
    "NOMBRE": "Diego Fernando Ortiz Ortiz",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 3.5,
    "COMP_JEFE": 4.0,
@@ -1404,22 +1404,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 95.0,
    "NOTA_FINAL": 97.6,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -1469,7 +1469,7 @@ window.EVAL_EDO = {
    "CC": "1062306099",
    "NOMBRE": "Jhonnatan Fernando Villada Caviche",
    "CARGO": "ANALISTA DE NOMINA",
-   "AREA": "Talento Humano",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Yuli Andrea Cardona Londoño",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 3.08,
@@ -1540,7 +1540,7 @@ window.EVAL_EDO = {
    "CC": "1067460840",
    "NOMBRE": "Jaqueline Aponza Sandoval",
    "CARGO": "SERVICIOS GENERALES Y LAVANDERIA",
-   "AREA": "Administración",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": null,
    "COMP_JEFE": 3.0,
@@ -1581,7 +1581,7 @@ window.EVAL_EDO = {
    "CC": "1067884896",
    "NOMBRE": "Carlos Alfonso Hernandez Montiel",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 1.75,
@@ -1652,7 +1652,7 @@ window.EVAL_EDO = {
    "CC": "1075213042",
    "NOMBRE": "Breynner Fabian Gomez Falla",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.42,
    "COMP_JEFE": 3.33,
@@ -1662,27 +1662,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.37,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 96.7,
    "PUNTAJE_POTENCIAL": 84.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 93.0,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "Ventas/Presupuesto",
+     "calificacion": 0.91,
+     "pct": 91.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.99,
+     "pct": 99.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
+     "calificacion": 1.05,
+     "pct": 100.0
+    },
+    {
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.088,
      "pct": null
     }
    ],
@@ -1706,7 +1712,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -1723,7 +1729,7 @@ window.EVAL_EDO = {
    "CC": "1075236222",
    "NOMBRE": "Jose Angel Lasso Ramos",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.0,
@@ -1733,33 +1739,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.4,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 79.3,
    "PUNTAJE_POTENCIAL": 85.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 81.0,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.88,
+     "pct": 88.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.658,
+     "pct": 65.8
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.84,
+     "pct": 84.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.101,
      "pct": null
     }
    ],
@@ -1791,7 +1797,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -1808,7 +1814,7 @@ window.EVAL_EDO = {
    "CC": "1075292285",
    "NOMBRE": "Jefferson Arturo Figueroa Herrera",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.0,
@@ -1818,27 +1824,27 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.3,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 82.2,
    "PUNTAJE_POTENCIAL": 82.5,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 82.3,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.643,
+     "pct": 64.3
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.13,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.91,
      "pct": null
     }
    ],
@@ -1862,7 +1868,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -1879,7 +1885,7 @@ window.EVAL_EDO = {
    "CC": "1081414388",
    "NOMBRE": "Victor Fernando Losada Alvira",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.58,
@@ -1957,7 +1963,7 @@ window.EVAL_EDO = {
    "CC": "1082692657",
    "NOMBRE": "Neisy Irene Carvajal Caicedo",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Edwar Andres Alzate Suarez, Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.0,
@@ -2024,7 +2030,7 @@ window.EVAL_EDO = {
    "CC": "1085279759",
    "NOMBRE": "Diana Alejandra Garcia Salazar",
    "CARGO": "AUXILIAR DE CRÉDITO Y CARTERA",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Luz Mariela Florez Idarraga",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -2097,7 +2103,7 @@ window.EVAL_EDO = {
    "CC": "1086298678",
    "NOMBRE": "Yohana Nodier Cando Guerrero",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.25,
@@ -2174,7 +2180,7 @@ window.EVAL_EDO = {
    "CC": "1089541831",
    "NOMBRE": "Jair Eliseo Sinisterra Cuero",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.92,
@@ -2187,22 +2193,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 98.8,
    "NOTA_FINAL": 98.7,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -2245,7 +2251,7 @@ window.EVAL_EDO = {
    "CC": "1092340180",
    "NOMBRE": "Edith Johanna Mora Contreras",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.13,
@@ -2255,33 +2261,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.08,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 79.2,
    "PUNTAJE_POTENCIAL": 77.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 78.5,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.95,
+     "pct": 95.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.635,
+     "pct": 63.5
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.79,
+     "pct": 79.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.68,
      "pct": null
     }
    ],
@@ -2313,7 +2319,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -2337,7 +2343,7 @@ window.EVAL_EDO = {
    "CC": "1098628868",
    "NOMBRE": "Jairo Rueda Perez",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 2.83,
    "COMP_JEFE": 2.65,
@@ -2347,33 +2353,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.72,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 57.6,
    "PUNTAJE_POTENCIAL": 68.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 60.7,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.8,
+     "pct": 80.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.358,
+     "pct": 35.8
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.57,
+     "pct": 57.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.15,
      "pct": null
     }
    ],
@@ -2405,7 +2411,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -2422,7 +2428,7 @@ window.EVAL_EDO = {
    "CC": "1100396694",
    "NOMBRE": "Camilo Andres Gale Pineda",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.52,
@@ -2432,33 +2438,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.31,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 87.3,
    "PUNTAJE_POTENCIAL": 82.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 85.9,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.03,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.69,
+     "pct": 69.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.93,
+     "pct": 93.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.11,
      "pct": null
     }
    ],
@@ -2490,7 +2496,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -2514,7 +2520,7 @@ window.EVAL_EDO = {
    "CC": "1106513086",
    "NOMBRE": "Juan Jose Gomez Bravo",
    "CARGO": "ASISTENTE DE TI",
-   "AREA": "Administración",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Andres Felipe Olave Arango",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 3.58,
@@ -2527,34 +2533,34 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 86.0,
    "PUNTAJE_POTENCIAL": 90.4,
    "NOTA_FINAL": 87.3,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Número de casos de soporte creados en el mes vs Número de casos cerrados en el mes de acuerdo con la prioridad",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Número de casos de soporte creados a outsourcings en el mes vs Número de casos cerrados en el mes de acuerdo con la prioridad",
      "calificacion": 0.9,
      "pct": 90.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de implementación de proyectos",
      "calificacion": 0.7,
      "pct": 70.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del programa de implementación de capacitaciónes",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Funcionamiento de los controles de seguridad de la información definidos",
      "calificacion": 0.7,
      "pct": 70.0
@@ -2604,7 +2610,7 @@ window.EVAL_EDO = {
    "CC": "1107512126",
    "NOMBRE": "Carlos Alberto Jimenez Ramos",
    "CARGO": "LÍDER DE LÍNEAS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.75,
@@ -2694,7 +2700,7 @@ window.EVAL_EDO = {
    "CC": "1107838086",
    "NOMBRE": "Sebastian Vargas Muñoz",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.92,
@@ -2753,7 +2759,7 @@ window.EVAL_EDO = {
    "CC": "1109187745",
    "NOMBRE": "Kevin Mauricio Osorio Blandon",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 3.83,
@@ -2812,7 +2818,7 @@ window.EVAL_EDO = {
    "CC": "1109541280",
    "NOMBRE": "Laura Serrano Arroyo",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 3.33,
    "COMP_JEFE": 3.42,
@@ -2871,7 +2877,7 @@ window.EVAL_EDO = {
    "CC": "1110176193",
    "NOMBRE": "Diego Fernando Culma Tique",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 3.33,
@@ -2930,7 +2936,7 @@ window.EVAL_EDO = {
    "CC": "1110585021",
    "NOMBRE": "Cristhian Mateo Torres Garcia",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.3,
    "COMP_JEFE": 3.09,
@@ -2940,33 +2946,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.17,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 88.3,
    "PUNTAJE_POTENCIAL": 79.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 85.6,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.75,
+     "pct": 75.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.9,
+     "pct": 90.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.118,
      "pct": null
     }
    ],
@@ -2998,7 +3004,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -3022,7 +3028,7 @@ window.EVAL_EDO = {
    "CC": "1111541353",
    "NOMBRE": "Kevin Stiven Martinez Zuluaga",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 3.58,
    "COMP_JEFE": 3.5,
@@ -3081,7 +3087,7 @@ window.EVAL_EDO = {
    "CC": "1112493761",
    "NOMBRE": "Kevin Angel Devia Astudillo",
    "CARGO": "OPERARIO DE REVISION OPTICA",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Edwar Andres Alzate Suarez, Margarita Sanchez Lopez",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 3.42,
@@ -3158,7 +3164,7 @@ window.EVAL_EDO = {
    "CC": "1113621645",
    "NOMBRE": "Julian Andres Rodas Ibarra",
    "CARGO": "COORDINADOR SST",
-   "AREA": "Talento Humano",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Yuli Andrea Cardona Londoño",
    "COMP_AUTO": 3.42,
    "COMP_JEFE": 3.5,
@@ -3168,11 +3174,18 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.47,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 85.0,
    "PUNTAJE_POTENCIAL": 86.7,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
-   "INDICADORES": [],
+   "NOTA_FINAL": 85.5,
+   "FUENTE_INDICADORES": "indicadores2026",
+   "INDICADORES": [
+    {
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Cumplimiento de plan de trabajo del sistema de seguridad y salud en el trabajo",
+     "calificacion": 0.85,
+     "pct": 85.0
+    }
+   ],
    "COMPETENCIAS": [
     {
      "nombre": "Trabajo en equipo",
@@ -3193,7 +3206,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Yuli Andrea Cardona Londoño",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Yuli Andrea Cardona Londoño",
@@ -3210,7 +3223,7 @@ window.EVAL_EDO = {
    "CC": "1113624061",
    "NOMBRE": "Diego Mauricio Ordoñez Salazar",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 4.0,
@@ -3223,22 +3236,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 99.2,
    "NOTA_FINAL": 98.8,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -3281,7 +3294,7 @@ window.EVAL_EDO = {
    "CC": "1113668371-1",
    "NOMBRE": "Julieth Alexandra Meneses Londono",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 3.42,
    "COMP_JEFE": 3.75,
@@ -3401,7 +3414,7 @@ window.EVAL_EDO = {
    "CC": "1114839030",
    "NOMBRE": "Adriana Marcela Naranjo Chamorro",
    "CARGO": "ASISTENTE DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.42,
@@ -3485,7 +3498,7 @@ window.EVAL_EDO = {
    "CC": "1116208144",
    "NOMBRE": "Dainer Alexis Perez Lopez",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 2.92,
@@ -3495,27 +3508,27 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.02,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 91.8,
    "PUNTAJE_POTENCIAL": 75.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 86.9,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.917,
+     "pct": 91.7
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.92,
+     "pct": 92.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.45,
      "pct": null
     }
    ],
@@ -3539,7 +3552,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -3556,7 +3569,7 @@ window.EVAL_EDO = {
    "CC": "1116920853",
    "NOMBRE": "Libardo Diaz Meneses",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.17,
@@ -3566,33 +3579,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.1,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 73.3,
    "PUNTAJE_POTENCIAL": 77.6,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 74.6,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.06,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.5,
+     "pct": 50.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.7,
+     "pct": 70.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.095,
      "pct": null
     }
    ],
@@ -3624,7 +3637,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -3641,7 +3654,7 @@ window.EVAL_EDO = {
    "CC": "1116922839",
    "NOMBRE": "Jeyson Andres Cuellar Acuña",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 2.75,
@@ -3651,27 +3664,27 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.25,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 88.5,
    "PUNTAJE_POTENCIAL": 81.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 86.3,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.198,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.769,
+     "pct": 76.9
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.0799999999999998,
      "pct": null
     }
    ],
@@ -3695,7 +3708,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -3712,7 +3725,7 @@ window.EVAL_EDO = {
    "CC": "1117497223",
    "NOMBRE": "Leidy Johanna Mavesoy Riaño",
    "CARGO": "AUXILIAR DE GESTION HUMANA",
-   "AREA": "Talento Humano",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Yuli Andrea Cardona Londoño",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 3.58,
@@ -3783,7 +3796,7 @@ window.EVAL_EDO = {
    "CC": "1117515546",
    "NOMBRE": "Ivan Dario Olmos Diaz",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.87,
    "COMP_JEFE": 3.52,
@@ -3793,33 +3806,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.66,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 79.6,
    "PUNTAJE_POTENCIAL": 91.5,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 83.2,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.05,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.647,
+     "pct": 64.7
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.74,
+     "pct": 74.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.092,
      "pct": null
     }
    ],
@@ -3851,7 +3864,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -3868,7 +3881,7 @@ window.EVAL_EDO = {
    "CC": "1118289681",
    "NOMBRE": "Wilmer Alberto Noreña Prado",
    "CARGO": "ANALISTA DE METODOLOGIAS",
-   "AREA": "Dirección Científica",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 3.75,
@@ -3878,11 +3891,54 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.82,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 92.5,
    "PUNTAJE_POTENCIAL": 95.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
-   "INDICADORES": [],
+   "NOTA_FINAL": 93.4,
+   "FUENTE_INDICADORES": "indicadores2026",
+   "INDICADORES": [
+    {
+     "grupo": "Indicadores 2026 (enviados por Gestión Humana)",
+     "objetivo": "% Cumplimiento del plan maestro de validaciones de metodologías",
+     "calificacion": 0.95,
+     "pct": 95.0
+    },
+    {
+     "grupo": "Indicadores 2026 (enviados por Gestión Humana)",
+     "objetivo": "Proyectos metodológicos",
+     "calificacion": 0.9,
+     "pct": 90.0
+    },
+    {
+     "grupo": "Indicadores 2026 (enviados por Gestión Humana)",
+     "objetivo": "Cumplimiento documentación técnica",
+     "calificacion": 0.9,
+     "pct": 90.0
+    },
+    {
+     "grupo": "Indicadores 2026 (enviados por Gestión Humana)",
+     "objetivo": "Calidad de documentación técnica",
+     "calificacion": 0.95,
+     "pct": 95.0
+    },
+    {
+     "grupo": "Indicadores 2026 (enviados por Gestión Humana)",
+     "objetivo": "% de mejoramiento en las metodologías actuales",
+     "calificacion": 0.95,
+     "pct": 95.0
+    },
+    {
+     "grupo": "Indicadores 2026 (enviados por Gestión Humana)",
+     "objetivo": "% Capacitaciones",
+     "calificacion": 0.9,
+     "pct": 90.0
+    },
+    {
+     "grupo": "Indicadores 2026 (enviados por Gestión Humana)",
+     "objetivo": "Oportunidad revisión de reportes (actividad no realizada)",
+     "calificacion": null,
+     "pct": null
+    }
+   ],
    "COMPETENCIAS": [
     {
      "nombre": "Orientación al cliente",
@@ -3903,7 +3959,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Victoria Eugenia Larrañaga Enriquez",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Victoria Eugenia Larrañaga Enriquez",
@@ -3920,7 +3976,7 @@ window.EVAL_EDO = {
    "CC": "1118291226",
    "NOMBRE": "Leidy Johanna Herrera Mendoza",
    "CARGO": "RECEPCION",
-   "AREA": "Administración",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Laura Camila Bejarano Valencia",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 2.17,
@@ -3930,34 +3986,34 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.57,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 81.2,
    "PUNTAJE_POTENCIAL": 64.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 76.1,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Recepcion",
-     "objetivo": "Garantizar la recepción y oportuna entrega de correspondencia a las diferentes áreas",
-     "calificacion": null,
-     "pct": null
-    },
-    {
-     "grupo": "Recepcion",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Mantener un excelente servicio a los clientes internos y externos.",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.25,
+     "pct": 25.0
     },
     {
-     "grupo": "Recepcion",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Mantener los insumos necesarios para el normal desarrollo de las actividades de las diferentes áreas administrativas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Recepcion",
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Garantizar la recepción y oportuna entrega de correspondencia a las diferentes áreas",
+     "calificacion": 1.0,
+     "pct": 100.0
+    },
+    {
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Los servicios de internet, telefonía, computadores e impresoras deben encontrarse en correcto funcionamiento diario, en caso de falla, se debe detectar y solución inmediata",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -3980,7 +4036,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Laura Camila Bejarano Valencia",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Laura Camila Bejarano Valencia",
@@ -3997,7 +4053,7 @@ window.EVAL_EDO = {
    "CC": "1118291475",
    "NOMBRE": "Jensy Cristina Muñoz Beltran",
    "CARGO": "AUXILIAR DE ARCHIVO",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Angelica Maria Velez Villegas",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 4.0,
@@ -4007,28 +4063,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.87,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 96.7,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 99.0,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Contabilidad",
-     "objetivo": "Cumplimiento programación de inspecciones archivo físico.",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Cumplimiento programación de inspecciones archivo físico",
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Cumplimiento programación de fumigaciones archivo físico",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Avance en los programas de archivo y gestion documental.",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -4051,14 +4107,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Angelica Maria Velez Villegas",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "1118292199",
    "NOMBRE": "Benjamin Oviedo Hurtado",
    "CARGO": "OPERARIO DE BODEGA DE MATERIALES Y MATERIAS PRIMAS",
-   "AREA": "Bodega y Compras",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Keler Stiven Rebolledo Villa",
    "COMP_AUTO": 3.58,
    "COMP_JEFE": 3.58,
@@ -4100,7 +4156,7 @@ window.EVAL_EDO = {
    "CC": "1118293368",
    "NOMBRE": "Jose Ricardo Daza Candamil",
    "CARGO": "LÍDER DE LÍNEAS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.67,
@@ -4167,7 +4223,7 @@ window.EVAL_EDO = {
    "CC": "1118296392",
    "NOMBRE": "Yodi Andrea Gomez Calapsu",
    "CARGO": "ASISTENTE DE COMPRAS",
-   "AREA": "Bodega y Compras",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.5,
@@ -4219,7 +4275,7 @@ window.EVAL_EDO = {
    "CC": "1118299228",
    "NOMBRE": "Dolly Vanessa Medina Castrillon",
    "CARGO": "OPERARIO DE BODEGA DE MATERIALES Y MATERIAS PRIMAS",
-   "AREA": "Bodega y Compras",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Keler Stiven Rebolledo Villa",
    "COMP_AUTO": 3.5,
    "COMP_JEFE": 3.08,
@@ -4261,7 +4317,7 @@ window.EVAL_EDO = {
    "CC": "1118300371",
    "NOMBRE": "Ingrid Johana Castillo Morales",
    "CARGO": "SUPERVISOR DE PROCESO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.83,
@@ -4326,7 +4382,7 @@ window.EVAL_EDO = {
    "CC": "1118306239",
    "NOMBRE": "Keler Stiven Rebolledo Villa",
    "CARGO": "ASISTENTE DE PRODUCCIÓN",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.58,
    "COMP_JEFE": 3.75,
@@ -4378,7 +4434,7 @@ window.EVAL_EDO = {
    "CC": "1118306960",
    "NOMBRE": "Edwar Andres Alzate Suarez",
    "CARGO": "SUPERVISOR DE PROCESO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.33,
    "COMP_JEFE": 3.33,
@@ -4456,7 +4512,7 @@ window.EVAL_EDO = {
    "CC": "1118311374",
    "NOMBRE": "Valentina Gutierrez Torres",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.25,
    "COMP_JEFE": 3.83,
@@ -4523,7 +4579,7 @@ window.EVAL_EDO = {
    "CC": "1118539374",
    "NOMBRE": "Karen Johana Fajardo Zarta",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.48,
@@ -4608,7 +4664,7 @@ window.EVAL_EDO = {
    "CC": "1119511222",
    "NOMBRE": "Andres Mauricio Albarracin Franco",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 2.87,
    "COMP_JEFE": 3.04,
@@ -4618,33 +4674,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.97,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 79.7,
    "PUNTAJE_POTENCIAL": 74.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 78.1,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.85,
+     "pct": 85.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.68,
+     "pct": 68.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.86,
+     "pct": 86.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.102,
      "pct": null
     }
    ],
@@ -4676,7 +4732,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -4700,7 +4756,7 @@ window.EVAL_EDO = {
    "CC": "1121826322",
    "NOMBRE": "Luz Mariela Florez Idarraga",
    "CARGO": "COORDINADOR DE CREDITO Y CARTERA",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Andres Felipe Olave Arango",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.92,
@@ -4771,7 +4827,7 @@ window.EVAL_EDO = {
    "CC": "1121943906",
    "NOMBRE": "Jerluan Reinaldo Gaviria Betancourt",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.58,
    "COMP_JEFE": 2.83,
@@ -4781,27 +4837,27 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.13,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 90.0,
    "PUNTAJE_POTENCIAL": 78.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 86.5,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.696,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.8,
+     "pct": 80.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.17,
      "pct": null
     }
    ],
@@ -4825,7 +4881,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -4842,7 +4898,7 @@ window.EVAL_EDO = {
    "CC": "1130630846",
    "NOMBRE": "Alejandra Maria Vargas Meneses",
    "CARGO": "ANALISTA DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Admon",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.5,
    "COMP_JEFE": 3.75,
@@ -4852,28 +4908,22 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.65,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 91.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 97.4,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Venta/ Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
+     "objetivo": "Llevar actualizado el archivo original clientes en una sola base de datos",
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
-    },
-    {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
+     "objetivo": "Llevar actualizado transferencias por referencia",
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -4896,7 +4946,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -4913,7 +4963,7 @@ window.EVAL_EDO = {
    "CC": "1130631413",
    "NOMBRE": "Maribel Zuñiga Florez",
    "CARGO": "ANALISTA DE CUENTAS POR PAGAR",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Angelica Maria Velez Villegas",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 4.0,
@@ -4986,7 +5036,7 @@ window.EVAL_EDO = {
    "CC": "1130673155",
    "NOMBRE": "Jhon Eduar Espinosa Olis",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 4.0,
@@ -5053,7 +5103,7 @@ window.EVAL_EDO = {
    "CC": "1130675662",
    "NOMBRE": "Nidiam Victoria Ramirez Ospina",
    "CARGO": "AUXILIAR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Admon",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.5,
    "COMP_JEFE": 3.67,
@@ -5063,16 +5113,16 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.6,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 90.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 97.0,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Llevar actualizado el archivo clientes en una sola base de datos",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -5095,7 +5145,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -5112,7 +5162,7 @@ window.EVAL_EDO = {
    "CC": "1130677224",
    "NOMBRE": "Jhovan Alexander Artunduaga Ramos",
    "CARGO": "OPERARIO DE BODEGA DE MATERIALES Y MATERIAS PRIMAS",
-   "AREA": "Bodega y Compras",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Keler Stiven Rebolledo Villa",
    "COMP_AUTO": 3.58,
    "COMP_JEFE": 3.67,
@@ -5154,7 +5204,7 @@ window.EVAL_EDO = {
    "CC": "1130678526",
    "NOMBRE": "Katerine Andrea Moreno Rojas",
    "CARGO": "ANALISTA DE FACTURACION",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Angelica Maria Velez Villegas",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -5164,28 +5214,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 4.0,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 100.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 99.1,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Eficiencia y confiabilidad en la generación de facturas y notas a clientes. No debe existir demoras a causa de facturación sobre pedidos ya autorizados y de los que haya existencia de producto, siempre y cuando se radiquen antes de 3pm.",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.9966666666666668,
+     "pct": 99.7
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Medir la oportunidad y cumplimiento en la fecha de cierre contable estipulada",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Desempeño del personal a Cargo",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.9634,
+     "pct": 96.3
     }
    ],
    "COMPETENCIAS": [
@@ -5208,14 +5258,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Angelica Maria Velez Villegas",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "1143329946",
    "NOMBRE": "Leidy Katherine Lopez Ortega",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.17,
    "COMP_JEFE": 2.87,
@@ -5225,33 +5275,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.99,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 64.7,
    "PUNTAJE_POTENCIAL": 74.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 67.7,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.91,
+     "pct": 91.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.37,
+     "pct": 37.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.66,
+     "pct": 66.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.04,
      "pct": null
     }
    ],
@@ -5283,7 +5333,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -5300,7 +5350,7 @@ window.EVAL_EDO = {
    "CC": "1143853682",
    "NOMBRE": "Jhon Henry Martinez Diaz",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.92,
@@ -5313,22 +5363,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 98.8,
    "NOTA_FINAL": 98.7,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -5384,7 +5434,7 @@ window.EVAL_EDO = {
    "CC": "1143866215",
    "NOMBRE": "Kelly Marcela Arcos Torres",
    "CARGO": "AUXILIAR CONTABLE",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Angelica Maria Velez Villegas",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 4.0,
@@ -5394,28 +5444,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.9,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 98.5,
    "PUNTAJE_POTENCIAL": 97.5,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 98.2,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Confiabilidad y oportunidad del procesamiento de información de recaudos y notas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.977777777777778,
+     "pct": 97.8
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Medir la oportunidad y cumplimiento en la fecha de cierre contable estipulada",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.977777777777778,
+     "pct": 97.8
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Obtencion oportuna de los certificados de retencion en la fuente, Ica (antes del 15 de marzo) e Iva",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -5438,7 +5488,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Angelica Maria Velez Villegas",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Angelica Maria Velez Villegas",
@@ -5455,7 +5505,7 @@ window.EVAL_EDO = {
    "CC": "1143928502",
    "NOMBRE": "Farid Olarte Pinchao",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.58,
@@ -5522,7 +5572,7 @@ window.EVAL_EDO = {
    "CC": "1143932769",
    "NOMBRE": "Johnathan Perdomo Ramos",
    "CARGO": "LÍDER DE LÍNEAS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -5589,7 +5639,7 @@ window.EVAL_EDO = {
    "CC": "1143934236",
    "NOMBRE": "Viviana Muñoz Florez",
    "CARGO": "OPERARIO DE REVISION OPTICA",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.58,
@@ -5656,7 +5706,7 @@ window.EVAL_EDO = {
    "CC": "1143950132",
    "NOMBRE": "Anderson Ussa Taborda",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -5723,7 +5773,7 @@ window.EVAL_EDO = {
    "CC": "1143953564",
    "NOMBRE": "Leidy Johana Restrepo Coral",
    "CARGO": "AUXILIAR DE FACTURACION",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Katerine Andrea Moreno Rojas",
    "COMP_AUTO": 3.5,
    "COMP_JEFE": 3.92,
@@ -5794,7 +5844,7 @@ window.EVAL_EDO = {
    "CC": "1143960868",
    "NOMBRE": "David Stiven Cortes Chamorro",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -5807,22 +5857,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 99.1,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -5865,7 +5915,7 @@ window.EVAL_EDO = {
    "CC": "1143965188",
    "NOMBRE": "Johan Steven Idrobo Beltran",
    "CARGO": "ANALISTA DE MATERIAS PRIMAS",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.92,
@@ -5942,7 +5992,7 @@ window.EVAL_EDO = {
    "CC": "1143971586",
    "NOMBRE": "Jonny Esteban Rengifo Marin",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.25,
@@ -6009,7 +6059,7 @@ window.EVAL_EDO = {
    "CC": "1143980076",
    "NOMBRE": "Anyela Ximena Corcino Carabali",
    "CARGO": "ANALISTA DE CUENTAS POR PAGAR",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Angelica Maria Velez Villegas",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 3.83,
@@ -6019,40 +6069,34 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.77,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 99.5,
    "PUNTAJE_POTENCIAL": 94.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 97.9,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Eficiencia y confiabilidad en el proceso de causación de facturas / documento equivalente / documento soporte y notas de proveedores",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.98,
+     "pct": 98.0
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Medir la oportunidad y cumplimiento en la fecha de cierre contable estipulada",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Contabilidad",
-     "objetivo": "Efectuar inventario de activos fijos durante el año (por lo menos 1 vez por area)",
-     "calificacion": null,
-     "pct": null
-    },
-    {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Sanciones o cobros por mora en extemporaneidad de pagos, causados por el ingreso tardio de pasivos",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Contabilidad",
-     "objetivo": "Desempeño general del area -personal a cargo",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Efectuar inventario de activos fijos durante el año (por lo menos 1 vez por area)",
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -6075,14 +6119,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Angelica Maria Velez Villegas",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "1143992907",
    "NOMBRE": "Jhon James Galindez Lopez",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -6095,22 +6139,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 99.1,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -6153,7 +6197,7 @@ window.EVAL_EDO = {
    "CC": "1144026720",
    "NOMBRE": "Claudia Marcela Hincapie Ospina",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Keler Stiven Rebolledo Villa",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.42,
@@ -6220,7 +6264,7 @@ window.EVAL_EDO = {
    "CC": "1144043091",
    "NOMBRE": "Angie Tatiana Rendon Benitez",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.08,
@@ -6287,7 +6331,7 @@ window.EVAL_EDO = {
    "CC": "1144071658",
    "NOMBRE": "Leidy Julieth Hernandez Torres",
    "CARGO": "SUPERNUMERARIA CONTABLE",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Angelica Maria Velez Villegas",
    "COMP_AUTO": 2.92,
    "COMP_JEFE": 3.67,
@@ -6297,28 +6341,28 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.37,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 96.7,
    "PUNTAJE_POTENCIAL": 84.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 93.0,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Eficiencia y confiabilidad en el proceso de causación de facturas / documento equivalente / documento soporte y notas de proveedores",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.951111111111111,
+     "pct": 95.1
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Medir la oportunidad y cumplimiento en la fecha de cierre contable estipulada",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.95,
+     "pct": 95.0
     },
     {
-     "grupo": "Contabilidad",
+     "grupo": "Indicadores área contable 2026 (total año)",
      "objetivo": "Sanciones o cobros por mora en extemporaneidad de pagos, causados por el ingreso tardio de pasivos",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -6341,14 +6385,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Angelica Maria Velez Villegas",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "1144079174",
    "NOMBRE": "Maira Alejandra Jaramillo Vallejo",
    "CARGO": "AUXILIAR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Admon",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.83,
@@ -6358,16 +6402,16 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.9,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 97.5,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 99.2,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Llevar actualizado el archivo clientes en una sola base de datos",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -6390,7 +6434,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -6407,7 +6451,7 @@ window.EVAL_EDO = {
    "CC": "1144127579",
    "NOMBRE": "Silvia Patricia Loaiza Muñoz",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.08,
    "COMP_JEFE": 3.0,
@@ -6474,7 +6518,7 @@ window.EVAL_EDO = {
    "CC": "1144146468",
    "NOMBRE": "Jury Esmeralda Londoño Cruz",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 3.17,
@@ -6541,7 +6585,7 @@ window.EVAL_EDO = {
    "CC": "1144158428",
    "NOMBRE": "Jesus David Albarracin Montenegro",
    "CARGO": "SUPERVISOR DE PROCESO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 3.33,
@@ -6596,7 +6640,7 @@ window.EVAL_EDO = {
    "CC": "1144175006",
    "NOMBRE": "Natalia Castrillon Castro",
    "CARGO": "PSICOLOGA ORGANIZACIONAL",
-   "AREA": "Talento Humano",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Yuli Andrea Cardona Londoño",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 4.0,
@@ -6606,11 +6650,24 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.87,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 82.2,
    "PUNTAJE_POTENCIAL": 96.7,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
-   "INDICADORES": [],
+   "NOTA_FINAL": 86.6,
+   "FUENTE_INDICADORES": "indicadores2026",
+   "INDICADORES": [
+    {
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Cumpliento de proceso de induccion",
+     "calificacion": 0.977,
+     "pct": 97.7
+    },
+    {
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Cumplimiento en los tiempos de selección",
+     "calificacion": 0.667,
+     "pct": 66.7
+    }
+   ],
    "COMPETENCIAS": [
     {
      "nombre": "Orientación a resultados con calidad",
@@ -6631,7 +6688,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Yuli Andrea Cardona Londoño",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Yuli Andrea Cardona Londoño",
@@ -6648,7 +6705,7 @@ window.EVAL_EDO = {
    "CC": "1144199348",
    "NOMBRE": "Daniela Valencia Rodriguez",
    "CARGO": "ASISTENTE DE DOCUMENTACION",
-   "AREA": "Calidad",
+   "AREA": "Aseguramiento de Calidad",
    "JEFE": "Daniela Pelaez Velez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.67,
@@ -6658,40 +6715,58 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.8,
-   "PUNTAJE_DESEMPENO": 97.3,
+   "PUNTAJE_DESEMPENO": 93.2,
    "PUNTAJE_POTENCIAL": 95.0,
-   "NOTA_FINAL": 96.6,
-   "FUENTE_INDICADORES": "reporte",
+   "NOTA_FINAL": 93.7,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Aseguramiento y control de calidad",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de capacitaciones del sistema de calidad - BPM",
-     "calificacion": 92.0,
-     "pct": 92.0
+     "calificacion": 0.984,
+     "pct": 98.4
     },
     {
-     "grupo": "Aseguramiento y control de calidad",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento de las Tablas de Retencion Documental",
-     "calificacion": 100.0,
+     "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Aseguramiento y control de calidad",
-     "objetivo": "Cumplimiento del cronograma de actividades de digitalización obsoletos de Batch Record",
-     "calificacion": null,
-     "pct": null
-    },
-    {
-     "grupo": "Aseguramiento y control de calidad",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento de la migracion de los documentos al Software Daruma",
-     "calificacion": 100.0,
+     "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Aseguramiento y control de calidad",
-     "objetivo": "Cumplimiento del cierre de batch records vigentes.",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "Divulgaciones",
+     "calificacion": 0.756,
+     "pct": 75.6
+    },
+    {
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "DOCUMENTACIÓN VIGENTE",
+     "calificacion": 0.7133333333333333,
+     "pct": 71.3
+    },
+    {
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "ESCANNER Y ALMACENAMIENTO DE COA",
+     "calificacion": 1.0,
+     "pct": 100.0
+    },
+    {
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "FACTURAS",
+     "calificacion": 1.0,
+     "pct": 100.0
+    },
+    {
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "ARCHIVO OFICINA",
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -6721,7 +6796,7 @@ window.EVAL_EDO = {
    "CC": "1144199909",
    "NOMBRE": "Diana Katerine Mejia Ramirez",
    "CARGO": "JEFE DE PRODUCCIÓN",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.33,
    "COMP_JEFE": 3.83,
@@ -6786,7 +6861,7 @@ window.EVAL_EDO = {
    "CC": "1144208833",
    "NOMBRE": "Laura Camila Bejarano Valencia",
    "CARGO": "ASISTENTE DE PRESIDENCIA",
-   "AREA": "Administración",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Andres Felipe Olave Arango",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 3.92,
@@ -6863,7 +6938,7 @@ window.EVAL_EDO = {
    "CC": "1144211542",
    "NOMBRE": "German David Umaña Cordoba",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.0,
@@ -6940,7 +7015,7 @@ window.EVAL_EDO = {
    "CC": "1151957527",
    "NOMBRE": "Juan Camilo Rua Obregon",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.25,
@@ -7007,7 +7082,7 @@ window.EVAL_EDO = {
    "CC": "1151958617",
    "NOMBRE": "Edwin Ramirez Pizzo",
    "CARGO": "AUXILIAR DE BODEGA DE PRODUCTO TERMINADO- BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Diego Fernando Trompeta Acosta",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -7020,22 +7095,22 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.7,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 99.1,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%. General del área.",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento del cronograma de aseo y rutinas de revisión de balanzas, trampas y temperatura y humedad",
      "calificacion": 1.0,
      "pct": 100.0
@@ -7078,7 +7153,7 @@ window.EVAL_EDO = {
    "CC": "1151967126",
    "NOMBRE": "Lina Maria Zuñiga Suarez",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 2.92,
    "COMP_JEFE": 3.0,
@@ -7088,34 +7163,34 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.97,
-   "PUNTAJE_DESEMPENO": 91.2,
+   "PUNTAJE_DESEMPENO": 99.7,
    "PUNTAJE_POTENCIAL": 74.2,
-   "NOTA_FINAL": 86.1,
-   "FUENTE_INDICADORES": "reporte",
+   "NOTA_FINAL": 92.0,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "INDICADORES PARA BPM",
-     "objetivo": "Comportamiento y aplicación de las BPM",
-     "calificacion": 90.0,
-     "pct": 90.0
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Eficiencia y confiabilidad en el proceso de causación de facturas / documento equivalente / documento soporte y notas de proveedores",
+     "calificacion": 0.9888888888888888,
+     "pct": 98.9
     },
     {
-     "grupo": "INDICADORES PARA BPM",
-     "objetivo": "Entrega a tiempo de las operaciones",
-     "calificacion": 90.0,
-     "pct": 90.0
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Medir la oportunidad y cumplimiento en la fecha de cierre contable estipulada",
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "INDICADORES PARA BPM",
-     "objetivo": "Asistencia a las capacitaciones",
-     "calificacion": 90.0,
-     "pct": 90.0
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Sanciones o cobros por mora en extemporaneidad de pagos, causados por el ingreso tardio de pasivos",
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "INDICADORES PARA BPM",
-     "objetivo": "Uso adecuado de los uniformes, equipos e implementos",
-     "calificacion": 95.0,
-     "pct": 95.0
+     "grupo": "Indicadores área contable 2026 (total año)",
+     "objetivo": "Desempeño general del area -personal a cargo",
+     "calificacion": 1.0,
+     "pct": 100.0
     }
    ],
    "COMPETENCIAS": [
@@ -7155,7 +7230,7 @@ window.EVAL_EDO = {
    "CC": "1151969794",
    "NOMBRE": "Nicolas Marin Urrea",
    "CARGO": "OPERARIO DE MANTENIMIENTO",
-   "AREA": "Mantenimiento",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "John Darwin Delgado Gomez",
    "COMP_AUTO": 3.5,
    "COMP_JEFE": 3.17,
@@ -7222,7 +7297,7 @@ window.EVAL_EDO = {
    "CC": "1151970696",
    "NOMBRE": "Naryelin Rengifo Ocampo",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.33,
    "COMP_JEFE": 3.0,
@@ -7289,7 +7364,7 @@ window.EVAL_EDO = {
    "CC": "1152188475",
    "NOMBRE": "David Rojo Arango",
    "CARGO": "PROMOTOR DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Andres Fernando Bohorquez Valencia",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 2.83,
@@ -7360,7 +7435,7 @@ window.EVAL_EDO = {
    "CC": "1193239813",
    "NOMBRE": "Juan Diego Rodriguez Anacoma",
    "CARGO": "OPERARIO DE BODEGA DE MATERIALES Y MATERIAS PRIMAS",
-   "AREA": "Bodega y Compras",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Keler Stiven Rebolledo Villa",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.33,
@@ -7402,7 +7477,7 @@ window.EVAL_EDO = {
    "CC": "1193402322",
    "NOMBRE": "Yeison Javier Velez Ceballos",
    "CARGO": "AUXILIAR DE CALIDAD",
-   "AREA": "Calidad",
+   "AREA": "Control de Calidad",
    "JEFE": "Victoria Eugenia Larrañaga Enriquez",
    "COMP_AUTO": 2.75,
    "COMP_JEFE": 2.83,
@@ -7461,7 +7536,7 @@ window.EVAL_EDO = {
    "CC": "1193409578",
    "NOMBRE": "Gerson David Correa Alzate",
    "CARGO": "DISEÑADOR MULTIMEDIA Y MARKETING DIGITAL",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Admon",
    "JEFE": "Juan Fernando Arango Cadena",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.92,
@@ -7471,11 +7546,30 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.85,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 96.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
-   "INDICADORES": [],
+   "NOTA_FINAL": 98.9,
+   "FUENTE_INDICADORES": "mercadeo",
+   "INDICADORES": [
+    {
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
+     "objetivo": "Pauta con anuncios en redes: Dependiendo del ciclo de ventas o objetivo de marketing (tráfico): alcance, impresiones, frecuencia, resultados (clics), costo promedio por resultado (CPL - Costo por Lead), costo por clic (CPL), porcentaje de clics (CTR), tráfico.",
+     "calificacion": 1.0,
+     "pct": 100.0
+    },
+    {
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
+     "objetivo": "CUMPLIMIENTO EN LA ATENCIÓN A LOS REQUERIMIENTOS DE DISEÑO / ARTES ICA FUENTE DE INFORMACIÓN: Cuadro historial de ajustes artes",
+     "calificacion": 1.0,
+     "pct": 100.0
+    },
+    {
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
+     "objetivo": "Archivo con registro de actividades, logros y tiempo de entrega",
+     "calificacion": 1.0,
+     "pct": 100.0
+    }
+   ],
    "COMPETENCIAS": [
     {
      "nombre": "Orientación a resultados con calidad",
@@ -7496,14 +7590,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Juan Fernando Arango Cadena",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "1234190314",
    "NOMBRE": "Andres Felipe Ortega Grisales",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.25,
    "COMP_JEFE": 4.0,
@@ -7570,7 +7664,7 @@ window.EVAL_EDO = {
    "CC": "1234197143",
    "NOMBRE": "Jank Carlos Rojas Granada",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.83,
@@ -7637,7 +7731,7 @@ window.EVAL_EDO = {
    "CC": "14650646",
    "NOMBRE": "Frank Dairo Castañeda Londoño",
    "CARGO": "MENSAJERO",
-   "AREA": "Administración",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Laura Camila Bejarano Valencia",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.5,
@@ -7692,7 +7786,7 @@ window.EVAL_EDO = {
    "CC": "14678517",
    "NOMBRE": "Mayco Delio Talaga Betancourt",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.75,
@@ -7769,7 +7863,7 @@ window.EVAL_EDO = {
    "CC": "15049263",
    "NOMBRE": "Alberto Antonio Serpa Arrieta",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.43,
    "COMP_JEFE": 2.43,
@@ -7779,33 +7873,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.83,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 84.0,
    "PUNTAJE_POTENCIAL": 70.9,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 80.1,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.82,
+     "pct": 82.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.7,
+     "pct": 70.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.136,
      "pct": null
     }
    ],
@@ -7837,7 +7931,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -7873,7 +7967,7 @@ window.EVAL_EDO = {
    "CC": "16844556",
    "NOMBRE": "Victor Anibal Prado Marin",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.91,
    "COMP_JEFE": 3.35,
@@ -7883,33 +7977,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.57,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 86.7,
    "PUNTAJE_POTENCIAL": 89.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 87.5,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.77,
+     "pct": 77.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.91,
+     "pct": 91.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.92,
+     "pct": 92.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.078,
      "pct": null
     }
    ],
@@ -7941,7 +8035,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -7958,7 +8052,7 @@ window.EVAL_EDO = {
    "CC": "16897298",
    "NOMBRE": "Euler Joel Velasco Chavez",
    "CARGO": "OPERARIO DE MANTENIMIENTO",
-   "AREA": "Mantenimiento",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "John Darwin Delgado Gomez",
    "COMP_AUTO": 3.33,
    "COMP_JEFE": 3.25,
@@ -8025,7 +8119,7 @@ window.EVAL_EDO = {
    "CC": "16929933",
    "NOMBRE": "Gabriel Enrique Suaza Prada",
    "CARGO": "SUPERVISOR DE MANTENIMIENTO",
-   "AREA": "Mantenimiento",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.92,
@@ -8077,7 +8171,7 @@ window.EVAL_EDO = {
    "CC": "16933097",
    "NOMBRE": "Diego Fernando Trompeta Acosta",
    "CARGO": "SUPERVISOR DE BODEGA DE PRODUCTO TERMINADO BPT",
-   "AREA": "Bodega y Compras",
+   "AREA": "Comercial y Mercadeo",
    "JEFE": "Andres Felipe Olave Arango",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.75,
@@ -8090,28 +8184,28 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 98.0,
    "PUNTAJE_POTENCIAL": 96.2,
    "NOTA_FINAL": 97.5,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Diferencia en las cantidades despachadas al cliente frente a lo facturado (# de casos presentados en un período)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento en el tiempo de despacho de pedidos (pedidos despachados máximo al día siguiente de emitida la remisión / número total de pedidos facturados) *100%",
      "calificacion": 0.9621,
      "pct": 96.2
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Mantener la documentación al día (formatos de aseo, trampas, balanzas) (carpetas de formatos debidamente diligenciadas)",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Realizar una evaluación trimesteral de las personas a cargo y tomar correctivos necesarios para lograr que la calificación por desempeño del personal a cargo alcance un resultado satisfactorio. (Que cada una de las personas a cargo alcance un resusltado sobresaliente)",
      "calificacion": 0.96,
      "pct": 96.0
@@ -8161,7 +8255,7 @@ window.EVAL_EDO = {
    "CC": "18418011",
    "NOMBRE": "Alber Alturo Reyes Renteria",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.83,
@@ -8257,7 +8351,7 @@ window.EVAL_EDO = {
    "CC": "18618722",
    "NOMBRE": "John Darwin Delgado Gomez",
    "CARGO": "JEFE DE MANTENIMIENTO",
-   "AREA": "Mantenimiento",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 2.75,
    "COMP_JEFE": 3.17,
@@ -8309,7 +8403,7 @@ window.EVAL_EDO = {
    "CC": "19603493",
    "NOMBRE": "Jose Ricardo Bedoya Motezuma",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.96,
    "COMP_JEFE": 3.3,
@@ -8319,33 +8413,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.57,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 83.7,
    "PUNTAJE_POTENCIAL": 89.1,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 85.3,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.93,
+     "pct": 93.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.58,
+     "pct": 58.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.21,
      "pct": null
     }
    ],
@@ -8377,14 +8471,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "22741377",
    "NOMBRE": "Yady Vanessa Rojas Escobar",
    "CARGO": "ANALISTA DE COSTOS",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Andres Felipe Olave Arango",
    "COMP_AUTO": 3.25,
    "COMP_JEFE": 3.58,
@@ -8461,7 +8555,7 @@ window.EVAL_EDO = {
    "CC": "25165530",
    "NOMBRE": "Martha Cecilia Aguirre Hernandez",
    "CARGO": "SERVICIOS GENERALES",
-   "AREA": "Administración",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Laura Camila Bejarano Valencia",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.75,
@@ -8528,7 +8622,7 @@ window.EVAL_EDO = {
    "CC": "27473484",
    "NOMBRE": "Sandra Jazmin Hernandez Fuertes",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 3.0,
@@ -8605,7 +8699,7 @@ window.EVAL_EDO = {
    "CC": "31306547",
    "NOMBRE": "Yuli Andrea Cardona Londoño",
    "CARGO": "JEFE DE GESTION HUMANA",
-   "AREA": "Talento Humano",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Andres Felipe Olave Arango",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.83,
@@ -8688,7 +8782,7 @@ window.EVAL_EDO = {
    "CC": "32865564",
    "NOMBRE": "Martha Patricia Esmeral de Mier",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.7,
    "COMP_JEFE": 3.13,
@@ -8698,33 +8792,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.36,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 81.7,
    "PUNTAJE_POTENCIAL": 83.9,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 82.4,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.98,
+     "pct": 98.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.8,
+     "pct": 80.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.67,
+     "pct": 67.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.28,
      "pct": null
     }
    ],
@@ -8756,7 +8850,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -8780,7 +8874,7 @@ window.EVAL_EDO = {
    "CC": "34571187",
    "NOMBRE": "Nancy Patricia Guenge Tombe",
    "CARGO": "SERVICIOS GENERALES Y LAVANDERIA",
-   "AREA": "Administración",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 3.33,
@@ -8845,7 +8939,7 @@ window.EVAL_EDO = {
    "CC": "38553367",
    "NOMBRE": "Mercedes Villegas Agudelo",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.42,
@@ -8922,7 +9016,7 @@ window.EVAL_EDO = {
    "CC": "38554400",
    "NOMBRE": "Angelica Maria Velez Villegas",
    "CARGO": "JEFE DE CONTABILIDAD",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Andres Felipe Olave Arango",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 4.0,
@@ -8935,34 +9029,34 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 94.0,
    "PUNTAJE_POTENCIAL": 97.5,
    "NOTA_FINAL": 95.0,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cumplimiento presentación de impuestos. (Nro de obligaciones tributarias del mes presentadas con al menos 48 horas de anticipación al vencimiento / Nro de obligaciones tributarias del mes totales) * 100%",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Oportunidad en el informe de estados financieros mensual (máximo día 10 calendario)",
      "calificacion": 0.9,
      "pct": 90.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Calcular, efectuar seguimiento y presentar alertas al comité financiero sobre los rubros de P&G que presenten variaciones significativas vs año anterior y vs presupuesto. Ej: (ebitda del período / ebitda proyectado del período) * 100%, (rubros del gasto de ventas del período / gastos de ventas proyectados) * 100%, (rubros del costo de ventas del período / rubros del costo de ventas proyectados ) * 100%",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Realizar una evaluación trimestral de las personas a cargo y tomar correctivos necesarios para lograr que la calificación por desempeño del personal a cargo alcance un resultado satisfactorio (Que cada una de las personas a cargo alcance un resultado sobresaliente)",
      "calificacion": 0.9,
      "pct": 90.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Entrega de informes financieros NIIF semestral (antes del 25 de julio) y anual (antes del 25 de marzo) (Informes presentados dentro de la fecha establecida / informes totales) * 100%",
      "calificacion": 0.9,
      "pct": 90.0
@@ -9005,7 +9099,7 @@ window.EVAL_EDO = {
    "CC": "40367782",
    "NOMBRE": "Luz Marina Lozano Alvarado",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.22,
    "COMP_JEFE": 2.91,
@@ -9015,33 +9109,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.03,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 81.7,
    "PUNTAJE_POTENCIAL": 75.9,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 80.0,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.87,
+     "pct": 87.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.66,
+     "pct": 66.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.92,
+     "pct": 92.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.103,
      "pct": null
     }
    ],
@@ -9073,7 +9167,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -9090,7 +9184,7 @@ window.EVAL_EDO = {
    "CC": "5040124",
    "NOMBRE": "Julio Jose Alfaro Lopez",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.13,
    "COMP_JEFE": 2.78,
@@ -9100,34 +9194,34 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.92,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 90.8,
    "PUNTAJE_POTENCIAL": 73.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 85.5,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
-    },
-    {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.833,
+     "pct": 83.3
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
+     "calificacion": 1.01,
+     "pct": 100.0
+    },
+    {
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
+     "objetivo": "Gastos de Ventas/ Valor Ventas",
+     "calificacion": 0.129,
      "pct": null
     },
     {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
+     "objetivo": "Ventas/Presupuesto",
+     "calificacion": 0.89,
+     "pct": 89.0
     }
    ],
    "COMPETENCIAS": [
@@ -9158,7 +9252,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -9175,7 +9269,7 @@ window.EVAL_EDO = {
    "CC": "55163944",
    "NOMBRE": "Liliana Ramirez Delgado",
    "CARGO": "SUPERVISOR DE PROCESO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.83,
    "COMP_JEFE": 3.5,
@@ -9240,7 +9334,7 @@ window.EVAL_EDO = {
    "CC": "6097713",
    "NOMBRE": "Edier Farley Munoz Perez",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.58,
@@ -9330,7 +9424,7 @@ window.EVAL_EDO = {
    "CC": "66847197",
    "NOMBRE": "Victoria Eugenia Ramos Aragon",
    "CARGO": "JEFE DE VENTAS - ADMINISTRACION",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Admon",
    "JEFE": "Juan Fernando Arango Cadena",
    "COMP_AUTO": 3.92,
    "COMP_JEFE": 3.83,
@@ -9391,7 +9485,7 @@ window.EVAL_EDO = {
    "CC": "66911543",
    "NOMBRE": "Irma Nelly Muñoz Collazos",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -9468,7 +9562,7 @@ window.EVAL_EDO = {
    "CC": "67017197",
    "NOMBRE": "Luz Argenis Diaz Martinez",
    "CARGO": "ANALISTA DE TESORERIA",
-   "AREA": "Contabilidad y Finanzas",
+   "AREA": "Administrativa y Financiera",
    "JEFE": "Angelica Maria Velez Villegas",
    "COMP_AUTO": 3.67,
    "COMP_JEFE": 4.0,
@@ -9481,52 +9575,52 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 99.0,
    "PUNTAJE_POTENCIAL": 96.7,
    "NOTA_FINAL": 98.3,
-   "FUENTE_INDICADORES": "archivo",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Confiabilidad y eficiencia en el procesamiento de información.",
-     "calificacion": 0.9933333333333335,
+     "calificacion": 0.9933333333333336,
      "pct": 99.3
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Sanciones o cobros por mora en extemporaneidad de pagos.",
-     "calificacion": 0.9977777777777779,
+     "calificacion": 0.997777777777778,
      "pct": 99.8
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Saldos en la cuenta contable 1330 al cierre deberia ser CERO, saldos diferentes deben estar justificamente soportados e informados al area responsable y a la gerencia financiera.",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Medir la oportunidad y cumplimiento en la fecha de cierre contable estipulada.",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Realizar los pagos de nómina, impuestos y proveedores oportunamente según los compromisos adquiridos y la política de pagos.",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Creación de cuentas bancarias en portales bancarios y aplicativo contable sin errores.",
      "calificacion": 0.98,
      "pct": 98.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Mantener el control de los gastos transaccionales (gmf y comisiones) de acuerdo a la meta establecida por la gerencia financiera.",
      "calificacion": 1.0,
      "pct": 100.0
     },
     {
-     "grupo": "Archivo de indicadores 2026",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Mantener actualizado el flujo de caja proyectado y efectuar la comparacion frente a la ejecución.",
      "calificacion": 0.95,
      "pct": 95.0
@@ -9559,7 +9653,7 @@ window.EVAL_EDO = {
    "CC": "67024113",
    "NOMBRE": "Leydi Maria Puente Coicue",
    "CARGO": "OPERARIO DE PROCESOS",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -9626,7 +9720,7 @@ window.EVAL_EDO = {
    "CC": "67024752",
    "NOMBRE": "Vannesa Ardila Cano",
    "CARGO": "JEFE DE COMPRAS",
-   "AREA": "Bodega y Compras",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 3.08,
    "COMP_JEFE": 3.58,
@@ -9668,7 +9762,7 @@ window.EVAL_EDO = {
    "CC": "71190648",
    "NOMBRE": "Alexis de Jesus Restrepo Arango",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.26,
    "COMP_JEFE": 3.17,
@@ -9678,33 +9772,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.21,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 70.0,
    "PUNTAJE_POTENCIAL": 80.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 73.1,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.95,
+     "pct": 95.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.8,
+     "pct": 80.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.35,
+     "pct": 35.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.63,
      "pct": null
     }
    ],
@@ -9736,14 +9830,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "71270689",
    "NOMBRE": "Andres Fernando Bohorquez Valencia",
    "CARGO": "GERENTE REGIONAL",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.58,
    "COMP_JEFE": 3.83,
@@ -9753,22 +9847,22 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.73,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 91.0,
    "PUNTAJE_POTENCIAL": 93.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 91.7,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas / presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.06,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Recaudo/ presupuesto de recaudo",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.82,
+     "pct": 82.0
     }
    ],
    "COMPETENCIAS": [
@@ -9791,7 +9885,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -9815,7 +9909,7 @@ window.EVAL_EDO = {
    "CC": "71737765",
    "NOMBRE": "Abelardo Loaiza Correa",
    "CARGO": "GERENTE NACIONAL DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Admon",
    "JEFE": "Juan Fernando Arango Cadena",
    "COMP_AUTO": 3.83,
    "COMP_JEFE": 3.75,
@@ -9828,19 +9922,19 @@ window.EVAL_EDO = {
    "PUNTAJE_DESEMPENO": 97.5,
    "PUNTAJE_POTENCIAL": 94.6,
    "NOTA_FINAL": 96.6,
-   "FUENTE_INDICADORES": "reporte",
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas /presupuesto",
-     "calificacion": 95.0,
-     "pct": 95.0
+     "calificacion": 1.04,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Recaudo/ presupuesto de recaudo",
-     "calificacion": 100.0,
-     "pct": 100.0
+     "calificacion": 0.95,
+     "pct": 95.0
     }
    ],
    "COMPETENCIAS": [
@@ -9870,7 +9964,7 @@ window.EVAL_EDO = {
    "CC": "7177036",
    "NOMBRE": "Yoan Manuel Gonzalez Patiño",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.87,
    "COMP_JEFE": 3.17,
@@ -9880,33 +9974,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.45,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 79.3,
    "PUNTAJE_POTENCIAL": 86.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 81.4,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.04,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.54,
+     "pct": 54.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.84,
+     "pct": 84.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.093,
      "pct": null
     }
    ],
@@ -9938,7 +10032,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -9955,7 +10049,7 @@ window.EVAL_EDO = {
    "CC": "7368627",
    "NOMBRE": "Amilkar Asmeth Causil Vergara",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.7,
    "COMP_JEFE": 2.83,
@@ -9965,33 +10059,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.17,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 95.7,
    "PUNTAJE_POTENCIAL": 79.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 90.8,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.99,
+     "pct": 99.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.88,
+     "pct": 88.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.071,
      "pct": null
     }
    ],
@@ -10023,7 +10117,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10040,7 +10134,7 @@ window.EVAL_EDO = {
    "CC": "74359248",
    "NOMBRE": "Jesus David Medina Garcia",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.61,
    "COMP_JEFE": 2.78,
@@ -10050,33 +10144,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.11,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 90.0,
    "PUNTAJE_POTENCIAL": 77.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 86.3,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.93,
+     "pct": 93.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.5,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.77,
+     "pct": 77.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.03,
      "pct": null
     }
    ],
@@ -10108,7 +10202,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10132,7 +10226,7 @@ window.EVAL_EDO = {
    "CC": "75080348",
    "NOMBRE": "Alejandro Molina Molina",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.61,
    "COMP_JEFE": 3.3,
@@ -10142,33 +10236,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.43,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 82.7,
    "PUNTAJE_POTENCIAL": 85.7,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 83.6,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.83,
+     "pct": 83.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.91,
+     "pct": 91.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.74,
+     "pct": 74.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.088,
      "pct": null
     }
    ],
@@ -10200,7 +10294,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10217,7 +10311,7 @@ window.EVAL_EDO = {
    "CC": "76329442",
    "NOMBRE": "Jaime Andres Quintero Calambas",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.35,
    "COMP_JEFE": 3.09,
@@ -10227,33 +10321,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.19,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 83.3,
    "PUNTAJE_POTENCIAL": 79.8,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 82.2,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.5,
+     "pct": 50.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.01,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.11,
      "pct": null
     }
    ],
@@ -10285,7 +10379,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10321,7 +10415,7 @@ window.EVAL_EDO = {
    "CC": "78713528",
    "NOMBRE": "Alfonso Luis Mendoza Cabrales",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.22,
    "COMP_JEFE": 3.48,
@@ -10331,33 +10425,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.37,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 98.3,
    "PUNTAJE_POTENCIAL": 84.3,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 94.1,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.02,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.95,
+     "pct": 95.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.105,
      "pct": null
     }
    ],
@@ -10389,7 +10483,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10406,7 +10500,7 @@ window.EVAL_EDO = {
    "CC": "79778881",
    "NOMBRE": "Andres Fernando Linares Delgado",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.13,
    "COMP_JEFE": 2.74,
@@ -10416,33 +10510,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.9,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 78.7,
    "PUNTAJE_POTENCIAL": 72.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 76.8,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.94,
+     "pct": 94.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.42,
+     "pct": 42.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.21,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.098,
      "pct": null
     }
    ],
@@ -10474,7 +10568,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10491,7 +10585,7 @@ window.EVAL_EDO = {
    "CC": "80733270",
    "NOMBRE": "Edgar Edevaldo Bermeo Abella",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.35,
    "COMP_JEFE": 3.13,
@@ -10501,33 +10595,27 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.22,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 95.0,
    "PUNTAJE_POTENCIAL": 80.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 90.6,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
+     "objetivo": "Venta/ Presupuesto",
+     "calificacion": 0.929,
+     "pct": 92.9
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.97,
+     "pct": 97.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
-     "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
-    },
-    {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.74,
      "pct": null
     }
    ],
@@ -10559,14 +10647,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "85167369",
    "NOMBRE": "Hernan Yepez Ruidiaz",
    "CARGO": "GERENTE REGIONAL",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.25,
@@ -10576,22 +10664,22 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.45,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 83.2,
    "PUNTAJE_POTENCIAL": 86.2,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 84.1,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas / presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.974,
+     "pct": 97.4
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Recaudo/ presupuesto de recaudo",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.6904,
+     "pct": 69.0
     }
    ],
    "COMPETENCIAS": [
@@ -10614,7 +10702,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10644,7 +10732,7 @@ window.EVAL_EDO = {
    "CC": "86078378",
    "NOMBRE": "Luis Albeiro Castaño Chasqui",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 2.92,
@@ -10711,7 +10799,7 @@ window.EVAL_EDO = {
    "CC": "87511967",
    "NOMBRE": "Leoncio Taramuel Chiran",
    "CARGO": "SUPERVISOR DE PROCESOS (GENERALES)",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": 4.0,
    "COMP_JEFE": 4.0,
@@ -10776,7 +10864,7 @@ window.EVAL_EDO = {
    "CC": "91016310",
    "NOMBRE": "Linderman Fontecha Sanchez",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.3,
    "COMP_JEFE": 2.96,
@@ -10786,33 +10874,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.1,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 90.0,
    "PUNTAJE_POTENCIAL": 77.4,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 86.2,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.88,
+     "pct": 88.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.84,
+     "pct": 84.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.98,
+     "pct": 98.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.69,
      "pct": null
     }
    ],
@@ -10844,7 +10932,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -10868,7 +10956,7 @@ window.EVAL_EDO = {
    "CC": "91325743",
    "NOMBRE": "Alexi Torrecilla Arriola",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.0,
    "COMP_JEFE": 3.13,
@@ -10878,33 +10966,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.08,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 84.0,
    "PUNTAJE_POTENCIAL": 77.0,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 81.9,
+   "FUENTE_INDICADORES": "mercadeo",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.0,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.87,
+     "pct": 87.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.65,
+     "pct": 65.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Mercadeo y Ventas 2026 · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 1.28,
      "pct": null
     }
    ],
@@ -10936,14 +11024,14 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": []
   },
   {
    "CC": "94288034",
    "NOMBRE": "Hector Fabio Losada Hernandez",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.52,
    "COMP_JEFE": 3.04,
@@ -10953,33 +11041,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.23,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 75.3,
    "PUNTAJE_POTENCIAL": 80.9,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 77.0,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.91,
+     "pct": 91.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.62,
+     "pct": 62.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.73,
+     "pct": 73.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.083,
      "pct": null
     }
    ],
@@ -11011,7 +11099,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -11035,7 +11123,7 @@ window.EVAL_EDO = {
    "CC": "94288981",
    "NOMBRE": "Diego Fernando Losada Hernandez",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 3.48,
    "COMP_JEFE": 2.74,
@@ -11045,33 +11133,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 3.03,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 88.0,
    "PUNTAJE_POTENCIAL": 75.9,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 84.4,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.97,
+     "pct": 97.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.27,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.67,
+     "pct": 67.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.144,
      "pct": null
     }
    ],
@@ -11103,7 +11191,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",
@@ -11120,7 +11208,7 @@ window.EVAL_EDO = {
    "CC": "94508788",
    "NOMBRE": "Harold Julian Rodriguez Azcarate",
    "CARGO": "OPERARIO DE ACONDICIONAMIENTO",
-   "AREA": "Producción",
+   "AREA": "Técnica y de Operaciones",
    "JEFE": "Margarita Sanchez Lopez",
    "COMP_AUTO": null,
    "COMP_JEFE": 3.0,
@@ -11196,7 +11284,7 @@ window.EVAL_EDO = {
    "CC": "98385996",
    "NOMBRE": "Juan Jose Palacios Vallejo",
    "CARGO": "REPRESENTANTE DE VENTAS",
-   "AREA": "Comercial",
+   "AREA": "Mercadeo y Ventas - Nacional",
    "JEFE": "Abelardo Loaiza Correa",
    "COMP_AUTO": 2.83,
    "COMP_JEFE": 3.04,
@@ -11206,33 +11294,33 @@ window.EVAL_EDO = {
     "jefe": 60.0
    },
    "COMP_ESCALA": 2.96,
-   "PUNTAJE_DESEMPENO": null,
+   "PUNTAJE_DESEMPENO": 88.0,
    "PUNTAJE_POTENCIAL": 73.9,
-   "NOTA_FINAL": null,
-   "FUENTE_INDICADORES": null,
+   "NOTA_FINAL": 83.8,
+   "FUENTE_INDICADORES": "indicadores2026",
    "INDICADORES": [
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Ventas/Presupuesto",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.99,
+     "pct": 99.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Nro de visitas Realizadas /Nro de Visitas Programadas",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 0.65,
+     "pct": 65.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct)",
      "objetivo": "Cobro de Cartera /Presupuesto de Cartera",
-     "calificacion": null,
-     "pct": null
+     "calificacion": 1.11,
+     "pct": 100.0
     },
     {
-     "grupo": "Mercadeo y Ventas",
+     "grupo": "Indicadores Laboratorios EDO 2026 (ene-oct) · dato, no entra al promedio",
      "objetivo": "Gastos de Ventas/ Valor Ventas",
-     "calificacion": null,
+     "calificacion": 0.088,
      "pct": null
     }
    ],
@@ -11264,7 +11352,7 @@ window.EVAL_EDO = {
    ],
    "FOTO": "",
    "REPORTA_A": "Abelardo Loaiza Correa",
-   "COMPLETO": false,
+   "COMPLETO": true,
    "FEEDBACK": [
     {
      "evaluador": "Abelardo Loaiza Correa",

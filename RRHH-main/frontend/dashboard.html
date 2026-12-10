@@ -745,7 +745,9 @@ function renderGauss(list) {
   list.forEach(e => {
     let comps = e.COMPETENCIAS && e.COMPETENCIAS.length ? e.COMPETENCIAS : null;
     if (!comps && typeof getCompetenciasReales === "function") comps = getCompetenciasReales(e.CC);
-    if (comps) comps.forEach(c => scores.push(c.puntaje / maxEsc * 100));
+    /* Un dato por persona: el promedio de sus competencias (no cada competencia por separado) */
+    const vals = (comps || []).map(c => c.puntaje).filter(v => v != null && !isNaN(v));
+    if (vals.length) scores.push(vals.reduce((a,b)=>a+b,0) / vals.length / maxEsc * 100);
   });
   const gl = document.getElementById("gauss-label");
   if (gl) gl.textContent = `Distribución de competencias — Campana de Gauss (%)`;
@@ -830,7 +832,7 @@ function renderGauss(list) {
 
   statsEl.innerHTML = `Media: <strong style="color:var(--text)">${media.toFixed(1)}%</strong> ·
     Desviación estándar: <strong style="color:var(--text)">${sd.toFixed(1)} pts</strong> ·
-    N = ${n} evaluaciones de competencia (${list.length} empleados)<br>
+    N = ${n} personas (promedio de competencias de cada una)<br>
     Bajo: <strong style="color:#c94545">${nB} (${pctTxt(nB)})</strong> ·
     Medio: <strong style="color:#b07a00">${nM} (${pctTxt(nM)})</strong> ·
     Alto: <strong style="color:#0f8f63">${nA} (${pctTxt(nA)})</strong>`;
