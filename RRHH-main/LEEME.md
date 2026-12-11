@@ -170,7 +170,13 @@ Datos en `frontend/ccp_data.js` (window.EVAL_CCP), generados con `build_ccp.py` 
 - Retroalimentación: feedbackcpp.xlsx (11-12-2026), 73 comentarios del jefe para 72 personas, en el
   PDF individual ("Retroalimentación y plan de acción"). No trae plan de acción. Daniela García
   (Profesional de Planeación) tiene comentario pero no está en la evaluación (incapacidad).
-- Sin análisis consolidado por ahora.
+- Informe global: análisis de "Informe_Cliente_CCP_Desempeno_2026.docx" (11-12-2026) en `analisis_data.js`
+  clave `ccp`, convertido con `analisis_ccp.py`. El Word calculaba la nota final con 40% ind. + 60% comp.;
+  el cliente confirmó 60% ind. + 40% comp., así que se corrigieron las cifras que dependen de ella:
+  promedio 94,7% → 95,2%; nota ≥95%: 63% → 69%; nota <85%: 11 (8%) → 9 (7%); Registros: 7 de 11 → 6 de 9
+  (22% vs 4% → 19% vs 3%); recomendación 3: 10 → 9. Se completó la lista de competencias más bajas
+  que el Word dejó vacía (pensamiento estratégico 86,9%, análisis de problemas 87,1%, enfoque a
+  resultados 89,6%).
 
 ### Retroalimentación EDO (actualización 11-12-2026)
 - Se sumó actions_edo.xlsx al plan de acción: 16 acciones nuevas (columnas corridas en esa exportación:

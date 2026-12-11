@@ -757,5 +757,419 @@ window.ANALISIS_CLIENTES = {
     ]
    }
   ]
+ },
+ "ccp": {
+  "titulo": "Informe de resultados 2026 · Cámara de Comercio de Pereira",
+  "intro": [],
+  "secciones": [
+   {
+    "titulo": "Lo que debe saber en una página",
+    "bloques": [
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "CCP cumple en promedio el 95,2% de lo esperado: 96,3% en indicadores y 93,6% en competencias. Es un resultado sólido y refleja un equipo comprometido con sus metas."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Casi todo el mundo queda arriba: el 88% está en la casilla Estrella y 6 de cada 10 personas cumplen el 100% de sus indicadores. Esto es una buena noticia, pero también una señal de que la evaluación todavía no distingue bien quién sobresale."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "El cumplimiento de indicadores depende más del área y del jefe que de la persona: el 59% de su variación está asociada al jefe que califica, frente al 14% en competencias."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La evaluación del jefe y la autoevaluación no coinciden al ordenar a las personas. La autoevaluación sirve para conversar, pero no debe usarse como evidencia de desempeño."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Registros y Registros Públicos concentran 6 de las 9 personas con nota inferior a 85%. Las competencias con menor resultado son pensamiento estratégico, análisis de problemas y enfoque a resultados."
+     }
+    ]
+   },
+   {
+    "titulo": "Análisis",
+    "bloques": [
+     {
+      "tipo": "p",
+      "texto": "Evaluamos a 131 colaboradores de CCP en dos dimensiones: qué tan bien cumplen sus metas (indicadores) y qué tan frecuentemente muestran las conductas esperadas (competencias). Este informe describe los resultados, cruza las variables para entender qué hay detrás de los números y propone acciones viables para una organización de tamaño pequeño-mediano."
+     },
+     {
+      "tipo": "sub",
+      "texto": "Cómo leer los resultados"
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Competencias",
+      "texto": "cada persona fue evaluada con una escala de frecuencia de 1 (Nunca) a 4 (Siempre) por su jefe (peso 60%) y por ella misma (peso 40%). El resultado se expresa como porcentaje del máximo."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Indicadores",
+      "texto": "cumplimiento de metas frente a 100%, calificado por el jefe."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Nota final",
+      "texto": "60% indicadores y 40% competencias, regla acordada para este análisis."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Mapa de talento (9 casillas): cruza desempeño (indicadores) y potencial (competencias). Se considera alto un puntaje de 84,1% o más."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Intervalo de confianza (IC 95%): rango donde probablemente está el valor real de toda la compañía. Se calculó agrupando por jefe, porque las personas calificadas por un mismo jefe se parecen entre sí."
+     },
+     {
+      "tipo": "p",
+      "texto": "Los resultados están muy cerca del tope: el 69% de las personas tiene una nota de 95% o más, el 60% cumple 100% de sus indicadores y solo el 7% (9 personas) está por debajo de 85%. Con la escala actual del mapa, que marca como \"alto\" desde 84,1%, casi todo el mundo queda en Estrella y nadie aparece en niveles bajos. Por eso recomendamos complementar la lectura del mapa con el orden de las personas por nota final y con la conversación entre jefes (ver recomendaciones)."
+     },
+     {
+      "tipo": "p",
+      "texto": "Las áreas se diferencian sobre todo en indicadores (13 áreas con 5 o más personas; diferencia significativa, p < 0,001), no en competencias (p = 0,38). Por ejemplo, el Centro de Convenciones Expofuturo promedia 89,3% en indicadores frente a 96,8% en el resto de la compañía, pero en competencias está al mismo nivel (93,4% frente a 93,6%)."
+     },
+     {
+      "tipo": "p",
+      "texto": "Las 25 competencias evaluadas están en nivel Bueno o Sobresaliente. Las más altas son sensibilidad a lineamientos (97,2%), relaciones públicas (96,9%) y relaciones interpersonales (96,0%); entre las organizacionales, integridad (95,6%) y trabajo colaborativo (95,4%). Las de menor resultado, aunque todavía altas, son pensamiento estratégico (86,9%), análisis de problemas (87,1%) y enfoque a resultados (89,6%)."
+     },
+     {
+      "tipo": "p",
+      "texto": "Entre las organizacionales, la comunicación efectiva (92,6%) es la más baja. En general, las competencias organizacionales promedian un poco más que las específicas (diferencia pequeña pero consistente, p < 0,001)."
+     },
+     {
+      "tipo": "p",
+      "texto": "No hay diferencias significativas entre niveles (p entre 0,36 y 0,59): el resultado no depende de la jerarquía del cargo. El nivel se clasificó por la denominación del cargo y es aproximado."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Resultados altos, poca diferenciación. Con 88% en Estrella y 60% de las personas con indicadores al 100%, la evaluación premia el cumplimiento de metas más que el desempeño sobresaliente. Es probable que las metas no tengan un componente de superación y que la escala de 1 a 4 se concentre en \"Siempre\". Además, cuatro personas aparecen con 100% en indicadores porque no tienen indicadores registrados."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Los indicadores miden metas distintas. Las áreas con indicadores más bajos (Centro de Convenciones Expofuturo, Planeación, Control Interno y Servicio al Cliente, Jurídica de Registros y Registros Públicos, entre 89% y 92%) tienen competencias en general al nivel del resto (con excepción de Planeación, 88,4%). El reto parece estar en cómo se definen y se exigen las metas, no en las personas."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Registros merece atención. Registros y Registros Públicos reúnen 32 personas y 6 de las 9 con nota inferior a 85% (19% frente a 3% en el resto). Entre ellas hay tres cargos de coordinación o jefatura con 80% en indicadores, lo que puede afectar el ejemplo y el seguimiento de los equipos."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Potencial alto con indicadores por consolidar. Las 7 personas en esta casilla (2 de nivel táctico, 2 profesionales y 3 operativas) tienen competencias de 84% a 94% pero indicadores de 70% a 83%. Tres de ellas son auxiliares que podrían responder bien a metas más claras y acompañamiento."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Pilares con brechas de competencias. Las 6 personas en Pilar cumplen sus metas (92% a 100%) pero tienen competencias de 51% a 82%, incluyendo un técnico operativo (64%) y un auxiliar de compras (74%). Son casos donde la formación en conductas tiene más retorno que cambios de cargo. Una de esas personas fue retirada y ya se reportó."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La autoevaluación es una herramienta de conversación. Su baja coincidencia con el jefe indica que cada parte entiende de forma distinta lo que significa \"Siempre\". Usarla como insumo de diálogo, con ejemplos concretos, mejora la calidad de la retroalimentación sin añadir costo."
+     }
+    ]
+   },
+   {
+    "titulo": "Recomendaciones",
+    "bloques": [
+     {
+      "tipo": "p",
+      "texto": "Proponemos nueve acciones, tres por horizonte, pensadas para una organización de tamaño pequeño-mediano: usan recursos propios, se pueden liderar desde Gestión Humana con los jefes y no dependen de cambiar la configuración de la plataforma."
+     },
+     {
+      "tipo": "sub",
+      "texto": "Corto plazo (0 a 3 meses)"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 1",
+      "accion": "Calibrar a los 26 jefes evaluadores y revisar el mapa con una lectura complementaria.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Calibrar a los 26 jefes evaluadores y revisar el mapa con una lectura complementaria."
+       ],
+       [
+        "Por qué",
+        "El 59% de la variación de indicadores depende del jefe y el 88% está en Estrella."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Taller interno de medio día con una guía de una página y 8 a 10 casos reales; en el comité, ordenar a las personas por nota final y priorizar con ese orden las decisiones de desarrollo."
+       ],
+       [
+        "Resultado esperado",
+        "Criterios comunes y decisiones que sí diferencian."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 2",
+      "accion": "Completar y revisar los indicadores.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Completar y revisar los indicadores."
+       ],
+       [
+        "Por qué",
+        "Cuatro personas no tienen indicadores y aparecen en 100%; hay áreas con metas que parecen más exigentes."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Ficha de metas por cargo con 3 a 5 indicadores; revisión con los jefes del Centro de Convenciones, Registros y Planeación."
+       ],
+       [
+        "Resultado esperado",
+        "100% de las personas con indicadores propios y comparables."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 3",
+      "accion": "Conversaciones de retroalimentación con las personas en Pilar, Potencial alto y Core, y con quienes tienen nota inferior a 85%.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Conversaciones de retroalimentación con las personas en Pilar, Potencial alto y Core, y con quienes tienen nota inferior a 85%."
+       ],
+       [
+        "Por qué",
+        "Son 15 personas activas en esas casillas y 9 con nota inferior a 85% (algunas coinciden); necesitan claridad sobre qué mejorar."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Reunión de 45 minutos jefe-colaborador con un formato de 3 preguntas y un compromiso a 90 días."
+       ],
+       [
+        "Resultado esperado",
+        "Planes concretos y primeras mejoras en un trimestre."
+       ]
+      ]
+     },
+     {
+      "tipo": "sub",
+      "texto": "Mediano plazo (3 a 12 meses)"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 4",
+      "accion": "Plan de desarrollo individual con foco en pensamiento estratégico, análisis de problemas y enfoque a resultados.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Plan de desarrollo individual con foco en pensamiento estratégico, análisis de problemas y enfoque a resultados."
+       ],
+       [
+        "Por qué",
+        "Son las competencias más bajas, y la iniciativa y la orientación al servicio son las que más se asocian con resultados."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Planes de una página, mentoría interna entre áreas, microformación mensual con recursos propios o gratuitos y proyectos reales de mejora."
+       ],
+       [
+        "Resultado esperado",
+        "Más personas listas para asumir retos."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 5",
+      "accion": "Mejorar el diseño de las metas: rangos de logro, pesos por indicador y metas de superación.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Mejorar el diseño de las metas: rangos de logro, pesos por indicador y metas de superación."
+       ],
+       [
+        "Por qué",
+        "Cuando el 60% cumple 100%, la meta no distingue a quien se esfuerza más."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Para el próximo ciclo, definir la meta en niveles (mínimo, esperado, superior) con una guía por área."
+       ],
+       [
+        "Resultado esperado",
+        "Indicadores que diferencian y se pueden comparar entre áreas."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 6",
+      "accion": "Usar la autoevaluación como diálogo con evidencias.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Usar la autoevaluación como diálogo con evidencias."
+       ],
+       [
+        "Por qué",
+        "Jefe y colaborador no coinciden (0,06); la autoevaluación aporta si se respalda con ejemplos."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Pedir un ejemplo concreto por cada competencia calificada en \"Siempre\" y comentarlo en la reunión."
+       ],
+       [
+        "Resultado esperado",
+        "Calificaciones más justificadas y menos subjetivas."
+       ]
+      ]
+     },
+     {
+      "tipo": "sub",
+      "texto": "Largo plazo (12 a 24 meses)"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 7",
+      "accion": "Evaluación 180° para jefaturas y un indicador de potencial independiente del desempeño.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Evaluación 180° para jefaturas y un indicador de potencial independiente del desempeño."
+       ],
+       [
+        "Por qué",
+        "Hoy el potencial se mide con las competencias y el jefe tiene mucha influencia en el resultado."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Empezar con un piloto en dos o tres áreas y ampliar con lo aprendido."
+       ],
+       [
+        "Resultado esperado",
+        "Evaluación más justa y útil para decidir."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 8",
+      "accion": "Rutas de carrera y plan de sucesión para cargos críticos.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Rutas de carrera y plan de sucesión para cargos críticos."
+       ],
+       [
+        "Por qué",
+        "Hay talento con resultados altos, pero sin caminos definidos."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Mapear 8 a 10 cargos críticos con 2 candidatos cada uno y 3 rutas simples (registros, administrativo y comercial o jurídico)."
+       ],
+       [
+        "Resultado esperado",
+        "Continuidad del negocio y retención del talento clave."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 9",
+      "accion": "Ciclo anual de gestión del talento con metas medibles.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Acción",
+        "Ciclo anual de gestión del talento con metas medibles."
+       ],
+       [
+        "Por qué",
+        "Cerrar el ciclo evaluación, retroalimentación, plan y seguimiento convierte los resultados en cambios."
+       ],
+       [
+        "Cómo hacerlo con pocos recursos",
+        "Comité anual de talento y metas sugeridas: todos con indicadores definidos, menos casos de 100% sin diferenciación y reducción de las diferencias entre jefes."
+       ],
+       [
+        "Resultado esperado",
+        "Una gestión del talento que mejora cada año."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Conclusiones",
+    "bloques": [
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "CCP tiene una base sólida: cumple en promedio 95,2% de lo esperado, con 96,3% en indicadores y 93,6% en competencias, y destaca en integridad, trabajo colaborativo y relaciones interpersonales."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La evaluación es favorable pero poco diferenciadora. Con 88% de las personas en Estrella y 60% en el 100% de indicadores, el mapa no permite priorizar por sí solo. La calibración de jefes y una lectura complementaria por nota final son la acción de mayor retorno y menor costo."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "El cumplimiento de metas depende del área y del jefe más que de la persona (59% de la variación). Antes de comparar equipos conviene revisar cómo se definen y se exigen los indicadores, empezando por Registros, el Centro de Convenciones y Planeación."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La iniciativa y la orientación al servicio son las competencias que mejor se asocian con los resultados; el pensamiento estratégico, el análisis de problemas y el enfoque a resultados son las que más espacio de crecimiento tienen."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Jefe y autoevaluación miran el desempeño de formas distintas (correlación de 0,06). Usar cada fuente para lo que mejor sirve (indicadores para resultados, jefe y 180° para conductas, autoevaluación para dialogar) hará más confiables las decisiones."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Esta evaluación es una línea base. Repetirla con las mismas reglas permitirá medir avances y priorizar con mayor precisión. Affine acompañará esa ruta."
+     }
+    ]
+   }
+  ]
  }
 };
