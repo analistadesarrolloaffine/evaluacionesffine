@@ -57,6 +57,21 @@ const CLIENTS = [
     ]
   },
 
+  /* ─── CÁMARA DE COMERCIO DE PEREIRA (datos locales de ccp_data.js) ─── */
+  {
+    id:        "ccp",
+    nombre:    "CÁMARA DE COMERCIO DE PEREIRA",
+    logo:      "assets/ccp-logo.png",
+    color:     "#0a4f73",            // azul petróleo del logo de la Cámara
+    apiUrl:    "",
+    dataLocal: "EVAL_CCP",            // usa window.EVAL_CCP en vez de la API
+    medicion:  "Evaluación de Desempeño 2026",
+
+    usuarios: [
+      { username: "ccp", password: "ccp2026", nombre: "Gestión Humana CCP", rol: "admin" }
+    ]
+  },
+
   /* ─── CLIENTE NUEVO (copiar este bloque) ─── */
   /*
   {

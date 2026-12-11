@@ -9,7 +9,7 @@
 window.EVAL_EDO = {
  "empresa": "LABORATORIOS EDO",
  "medicion": "Evaluación de Desempeño 2026",
- "fuente": "Indicadores_Laboratorios_Edo_2026_con_cédula.xlsx · INDICADORES_EDO_GRUPO_3.xlsx · ULTIMODEOD.xlsx (reporte de la plataforma) · Mercadeo y Ventas 2026 v2 · INDICADORES_LAB_EDO_2026.xlsx · LABEDOFEEDBACK / FEEDBACKACTIONSEDO",
+ "fuente": "Indicadores_Laboratorios_Edo_2026_con_cédula.xlsx · INDICADORES_EDO_GRUPO_3.xlsx · ULTIMODEOD.xlsx (reporte de la plataforma) · Mercadeo y Ventas 2026 v2 · INDICADORES_LAB_EDO_2026.xlsx · LABEDOFEEDBACK / FEEDBACKACTIONSEDO / actions_edo.xlsx",
  "reglas": {
   "comp_escala_max": 4,
   "dashboard_pct": true,
@@ -707,6 +707,18 @@ window.EVAL_EDO = {
        "objetivo": null,
        "accion": "Capacitarce mas en el manejo de herramientas ofimaticas.",
        "fecha": "2024-11-30"
+      },
+      {
+       "competencia": "Orientación a resultados con calidad",
+       "objetivo": "Realiza bien su trabajo y facilita el de los demás para el logro de los objetivos de Calidad.",
+       "accion": "*Mejorar la concentración para la revisión de pedidos y así garantizar despachos confiables a los clientes.",
+       "fecha": "2027-01-30"
+      },
+      {
+       "competencia": "Trabajo en equipo",
+       "objetivo": "Apoya las decisiones de su equipo.",
+       "accion": "*Tener mas confianza al tomar decisiones grupales y dar su punto de vista para así poder mejorar procesos.",
+       "fecha": "2027-01-30"
       }
      ]
     }
@@ -1532,7 +1544,14 @@ window.EVAL_EDO = {
      "aspectos": "Le hago especial reconocimiento a Jonnathan por su orientación al servicio, es un colaborador que muestra especial interés en ayudar cuando sus compañeros le comparten alguna necesidad de su rol, aporta positivamente al clima del área, en los aspectos a mejorar se retroalimenta a Jonnathan acerca de la imperiosa necesidad de cumplir con los tiempos y compromisos establecidos, debemos continuar trabajando en el resultado con calidad y en la organización de las actividades para cumplir con las necesidades y expectativas de nuestro cliente interno.",
      "recomendaciones": "Se solicita a Jonnathan el cumplimiento en la entrega de las liquidaciones de contrato de forma inmediata, resaltando que no contamos con plazo establecido formalmente para su pago.",
      "fecha": "2026-11-09",
-     "acciones": []
+     "acciones": [
+      {
+       "competencia": "Orientación a resultados con calidad",
+       "objetivo": "Realiza bien su trabajo y facilita el de los demás para el logro de los objetivos de Calidad.",
+       "accion": "Jonnathan debe fortalecer la organización de sus actividades para cumplir con los compromisos adquiridos de entrega de cierre a contabilidad y documentos a tesorería para pago, así como en general entregar de acuerdo a fechas establecidas los requerimientos.",
+       "fecha": "2027-01-12"
+      }
+     ]
     }
    ]
   },
@@ -2243,7 +2262,14 @@ window.EVAL_EDO = {
      "aspectos": "Es un colaborador respetuoso, responsable, trabajo en equipo, comprometido con el área , disponibilidad de tiempo ,trabajo bajo presión",
      "recomendaciones": "Se requiere mejorar la letra, ser mas puntual en el horario de entrada, expresar con más confianza a los compañeros sus puntos de vista.",
      "fecha": "2026-11-09",
-     "acciones": []
+     "acciones": [
+      {
+       "competencia": "Orientación a resultados con calidad",
+       "objetivo": "Realiza bien su trabajo y facilita el de los demás para el logro de los objetivos de Calidad.",
+       "accion": "*Tener mayor concentración para el alistamiento de pedidos y así garantizar despachos confiables a los clientes.",
+       "fecha": "2027-01-30"
+      }
+     ]
     }
    ]
   },
@@ -4045,7 +4071,26 @@ window.EVAL_EDO = {
      "aspectos": "Se retroalimenta a Leydi acerca del servicio al área de cartera, donde su cliente interno manifiesta que no se realizo el informe diario de cartera de manera eficiente, hubo que insistir mucho a Leydi acerca del apoyo que debia brindar.",
      "recomendaciones": "Se retroalimenta a Leydi acerca de lo ocurrido con el almuerzo de la doctora Margarita (donde se cobro el almuerzo para ella por error), se aclara que siempre que se presente una reunión en horario de almuerzo debe solicitarse almuerzo para todos los asistentes a la reunión, si existe una reunión o capacitación en otro horario debe preverse  el refrigerio para la reunión o capacitación.\nSe retroalimenta a Leydi acerca de lo ocurrido con la solicitud de elaboración de orden de compra para los juguetes de Alkosto, donde no se elaboró y no se informo oportunamente a su jefe directo Laura Bejarano que esta actividad no se habia realizado,  se recomienda organización y planificación en las tareas.\nSe retroalimenta a Leydi acerca de lo ocurrido con SAP donde Leydi manifesto a su jefe durante su período de descanso que no tenia usuario SAP vigente, no hace seguimiento a tareas.",
      "fecha": "2026-11-17",
-     "acciones": []
+     "acciones": [
+      {
+       "competencia": "Orientación al cliente",
+       "objetivo": "Cumple con las expectativas de los clientes internos, externos y/o proveedores.",
+       "accion": "Solicitar nuevamente capacitación con cartera, reinducción, para entregar resultados con calidad,  Leydi se compromete a actuar con proactividad frente a las necesidades y actividades de su rol, a ir más allá. Verificar las reuniones o capacitaciones antes de su ocurrencia para garantizar el confort en las mismas.",
+       "fecha": "2026-12-01"
+      },
+      {
+       "competencia": "Pensamiento analítico",
+       "objetivo": "Emite datos e información de gestión para el seguimiento de los resultados del área.",
+       "accion": "Entregar la información oportuna y completa acerca de las actividades fallidas a su jefe directo para buscar soluciones oportunas.",
+       "fecha": "2026-12-01"
+      },
+      {
+       "competencia": "Orientación a resultados con calidad",
+       "objetivo": "Realiza bien su trabajo y facilita el de los demás para el logro de los objetivos de Calidad.",
+       "accion": "Verificar si puedo utilizar una inteligencia artificial para la planificación y organización de mis funciones, en caso de no poder Leydi asume el compromiso de llevarlo en excel",
+       "fecha": "2026-12-01"
+      }
+     ]
     }
    ]
   },
@@ -4426,7 +4471,14 @@ window.EVAL_EDO = {
      "aspectos": "Keler es una persona muy responsable y comprometida y respetuosa con quien se puede llevar a cabo los procesos y proyectos de forma armonica y eficiente. Mantiene al dia la informacion relacionada con la operacion. Maneja adecuada y responsablemente las plataformas que se le han entregado para su gestion.",
      "recomendaciones": "Aspectos por mejorar, ejercer un liderazgo mas activo frente a los colaboradores especialmente en la exigenia del estudio y aplicacion de los procedimientos que les aplican y en la actualizacion documental",
      "fecha": "2026-10-28",
-     "acciones": []
+     "acciones": [
+      {
+       "competencia": "Pensamiento analítico",
+       "objetivo": "Establece fechas de seguimiento, teniendo en cuenta los plazos finales.",
+       "accion": "Elaborar matriz de cumplimiento de actividades con informe ejecutivo",
+       "fecha": "2027-01-28"
+      }
+     ]
     }
    ]
   },
@@ -5425,6 +5477,12 @@ window.EVAL_EDO = {
        "objetivo": "Mejorar la comunicación con el personal a cargo",
        "accion": "Realizar programación de visitas a las sedes para el año 2025",
        "fecha": "2024-12-16"
+      },
+      {
+       "competencia": "Orientación al cliente",
+       "objetivo": "Mantiene una comunicacion cordial y clara con los clientes internos y externos.",
+       "accion": "*Mejorar la comunicación para dar a conocer sus puntos de vista a sus compañeros de trabajo internos y externos.",
+       "fecha": "2027-01-30"
       }
      ]
     }
@@ -5836,7 +5894,20 @@ window.EVAL_EDO = {
      "aspectos": "Fortalezas: Leidy resalto lo respetuosa, responsable y la facilidad para la adaptación a los cambios que se puedan presentar en el proceso.",
      "recomendaciones": "Aspectos a mejorar: Leidy se requiere trabajar en la actitud que toma en los momentos que se requiere realizar correcciones o mejoras en procesos para tener resultados con calidad e implementar planes como auto revisión en registros y buscar mecanismos que permitan tener la recuperación de carta portes a tiempo.",
      "fecha": "2026-11-09",
-     "acciones": []
+     "acciones": [
+      {
+       "competencia": "Tolerancia a la presión",
+       "objetivo": "Logra un control adecuado de sus emociones ante diferentes situaciones adversas",
+       "accion": "*Recibir de manera constructiva las correcciones o mejoras en los procesos sin disgustarse.",
+       "fecha": "2027-01-30"
+      },
+      {
+       "competencia": "Orientación a resultados con calidad",
+       "objetivo": "Realiza bien su trabajo y facilita el de los demás para el logro de los objetivos de Calidad.",
+       "accion": "*Realizar auto revisiones en a la generación de documentos y registros contables o guías de despacho para minimizar los reprocesos y tener información exacta en la contabilidad.\n*Implementar mecanismos de para mejorar la recuperación de carta portes (facturas) en el menor tiempo posible.",
+       "fecha": "2027-01-30"
+      }
+     ]
     }
    ]
   },
@@ -6189,7 +6260,14 @@ window.EVAL_EDO = {
      "aspectos": "Es una persona que se destaca por el trabaja en equipo y compañerismo, respetuoso, responsable, cumplidor de sus funciones, buena presentación personal, trabajo bajo presión.",
      "recomendaciones": "Se requiere que tenga más confianza en el momento de expresar sus pensamientos y decisiones al grupo.",
      "fecha": "2026-11-09",
-     "acciones": []
+     "acciones": [
+      {
+       "competencia": "Orientación a resultados con calidad",
+       "objetivo": "Realiza bien su trabajo y facilita el de los demás para el logro de los objetivos de Calidad.",
+       "accion": "*Mejorar la concentración para la revisión de pedidos y así garantizar despachos confiables a los clientes.",
+       "fecha": "2027-01-30"
+      }
+     ]
     }
    ]
   },
@@ -6852,6 +6930,18 @@ window.EVAL_EDO = {
        "objetivo": "Capacidad para idear soluciones nuevas y/o diferentes dirigidas a crear oportunidades de\ncrecimiento, resolver situaciones que se presentan en el proceso, la organización y/o el\nservicio, con el objeto de contribuir a la sostenibilidad de la organización.",
        "accion": "Potencializar el conocimiento en la implementación de nuevos servicios que generen un impacto tanto a los clientes como a la organización.",
        "fecha": "2024-06-29"
+      },
+      {
+       "competencia": "Pensamiento analítico",
+       "objetivo": "Emite datos e información de gestión para el seguimiento de los resultados del área.",
+       "accion": "Elaborar una matriz de resultados esperados vs resultados emitidos por calidad",
+       "fecha": "2027-01-27"
+      },
+      {
+       "competencia": "Pensamiento analítico",
+       "objetivo": "Emite datos e información de gestión para el seguimiento de los resultados del área.",
+       "accion": "Elaborar indicadores de ajustes de potencia",
+       "fecha": "2027-01-30"
       }
      ]
     }
@@ -8395,7 +8485,20 @@ window.EVAL_EDO = {
      "aspectos": "Jhon Darwin es una persona que recibe con  buena actitud las recomendaciones y sugerencias. Continua en el proceso de conocimieto y adaptacion a la empresa. a su cargo y a los retos que el area le propone diariamente.",
      "recomendaciones": "Avanza en la elaboracion del mejoramiento documental y de procesos para optimizar el trabajo y en planear y ejecutar asertivamente los proyectos. Ha mantenido con eficiencia el estatus de mantenimiento de los equipos criticos y de operacion diaria",
      "fecha": "2026-10-27",
-     "acciones": []
+     "acciones": [
+      {
+       "competencia": "Desarrollo y autodesarrollo del talento",
+       "objetivo": "Promueve el aprendizaje continuo y uso de nuevas herramientas.",
+       "accion": "Continuar con la lectura , correcciones e implemetacion y capacitacion de los POEs",
+       "fecha": "2027-01-31"
+      },
+      {
+       "competencia": "Planificación y organización",
+       "objetivo": "Propone fechas limites en las asignaciones y en las delegaciones de tareas",
+       "accion": "Definir con claridad los proyectos y hacer seguimiento",
+       "fecha": "2027-02-02"
+      }
+     ]
     }
    ]
   },

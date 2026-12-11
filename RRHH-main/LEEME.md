@@ -145,3 +145,34 @@ LABEDOFEEDBACK.xlsx y FEEDBACKACTIONSEDO.xlsx (retroalimentación y plan de acci
   Naryelin Rengifo, operarias → Técnica y de Operaciones). "MERCADEO Y VENTAS - NACIO" se muestra como
   "Mercadeo y Ventas - Nacional".
 - 141 personas en el 9-Box; 15 sin indicadores quedan fuera (aparecen en "sin evaluación completa").
+
+## CÁMARA DE COMERCIO DE PEREIRA (usuario `ccp` / `ccp2026`)
+
+Datos en `frontend/ccp_data.js` (window.EVAL_CCP), generados con `build_ccp.py` desde `indiccp.xlsx`
+(EVALUACION DESEMPEÑO CCP, 131 evaluados) y `MATRIZ_DE_RELACION_FINAL_CCP_2026.xlsx`. Logo:
+`assets/ccp-logo.png`, color #0a4f73.
+
+- Competencias organizacionales (4) y específicas (21), escala 1 a 4 (en % = nota ÷ 4). Pesos:
+  Jefe 60% · Autoevaluación 40%. Jorge Iván Ramírez (Presidente) solo tiene autoevaluación y Karina
+  González (Directora de Registros) solo jefe: su resultado sale del rol que existe.
+- Indicadores: calificación del jefe de 0 a 100 (tope 100), promedio simple de los del cargo.
+- Nota final = 60% indicadores + 40% competencias (antes 30/70; cambiado el 10-12-2026).
+- 9-Box como EDO: Desempeño = Indicadores · Potencial = Competencias, cortes 16 / 84, en porcentajes.
+- Escala Likert de competencias igual a EDO (Crítico 0–59, Regular 60–79, Bueno 80–90,
+  Sobresaliente 91–100); solo clasifica, no cambia el cálculo.
+- Áreas: hoja USUARIOS de la matriz, columna J, por cédula (130) o por nombre (Carmen Juliana
+  Arboleda). "JURÍDICA DE REGISTROS" se unifica con "Jurídica de Registros".
+- Indicadores enviados aparte (10-12-2026) para quienes el reporte no trae: Jorge Iván Ramírez
+  (Presidente) un indicador, cumplimiento integral del PAT 100%; Gloria Patricia Duque, 4 indicadores de
+  Indicadores_Gloria_Patricia_Duque_2.xlsx (nota del evaluador 1 = 100%); Carmen Elena Vallejo y Martha
+  Islena Lazo (Auxiliar de Servicios Generales): el cargo no tiene indicadores, 100 simbólico para el 9-Box.
+- 131 personas en el 9-Box.
+- Retroalimentación: feedbackcpp.xlsx (11-12-2026), 73 comentarios del jefe para 72 personas, en el
+  PDF individual ("Retroalimentación y plan de acción"). No trae plan de acción. Daniela García
+  (Profesional de Planeación) tiene comentario pero no está en la evaluación (incapacidad).
+- Sin análisis consolidado por ahora.
+
+### Retroalimentación EDO (actualización 11-12-2026)
+- Se sumó actions_edo.xlsx al plan de acción: 16 acciones nuevas (columnas corridas en esa exportación:
+  ATT1 = acción, ATT3 = competencia, ATT4 = comportamiento). EDO queda con 69 acciones para 10 personas
+  más. feedbackedo.xlsx es idéntico al LABEDOFEEDBACK anterior.
