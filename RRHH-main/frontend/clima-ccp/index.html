@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Clima Organizacional 2026 · Cámara de Comercio de Pereira</title>
+<meta name="claude:search" content="Tablero de resultados de la encuesta de clima organizacional 2026 con comparación frente a 2025. Muestra índices, semáforo por dimensión, ítems, mapa de calor por segmentos, matriz de prioridades, salario y beneficios, preguntas abiertas y depuración de datos. Panel de people analytics en azul marino con gráficas de barras y tablas.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<!-- Solo el usuario de la Cámara de Comercio puede ver esta página (misma sesión del programa 9-Box) -->
+<script src="../clients.js"></script>
+<script>
+  (function () {
+    const s = getSession();
+    if (!s || s.clientId !== "ccp") window.location.replace("../login.html");
+  })();
+</script>
+<style>
+  .nav-back{color:#fff !important;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+    font-family:var(--display);font-size:14.5px;font-weight:600;padding:7px 12px;border-radius:6px;
+    text-decoration:none;white-space:nowrap;flex:0 0 auto;}
+  .nav-back:hover{background:rgba(255,255,255,.2);}
+  @media(max-width:1520px){ .nav-affine span{display:none;} nav.topnav ul a{padding:8px 6px;} }
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Secciones del reporte">
+  <a class="nav-back" href="../dashboard.html">← Dashboard</a>
+  <div class="nav-brand"><span class="wordmark">Cámara de Comercio <b>de Pereira</b></span></div>
+  <ul>
+    <li><a href="#comparativo">2025–2026</a></li>
+    <li><a href="#dimensiones">Dimensiones</a></li>
+    <li><a href="#items">Ítems</a></li>
+    <li><a href="#segmentos">Segmentos</a></li>
+    <li><a href="#prioridades">Prioridades</a></li>
+    <li><a href="#compensacion">Salario y beneficios</a></li>
+    <li><a href="#abiertas">Abiertas</a></li>
+    <li><a href="#calidad">Calidad de datos</a></li>
+  </ul>
+  <div class="nav-affine"><span>Medición</span><img src="assets/img/logo-affine-blanco.png" alt="Affine"></div>
+</nav>
+
+<header class="hero">
+  <svg class="hero-star" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#fff" stroke-width="6"/><circle cx="50" cy="50" r="26" fill="none" stroke="#fff" stroke-width="6"/></svg>
+  <div class="hero-inner">
+    <div class="hero-top">
+      <div class="hero-org">Cámara de Comercio<br><b>de Pereira</b></div>
+      <div class="hero-by"><span>Medición realizada por</span><img src="assets/img/logo-affine-blanco.png" alt="Affine"></div>
+    </div>
+    <h1 class="hero-title">Clima Organizacional 2026</h1>
+    <p class="hero-sub">Resultados de la encuesta aplicada a los colaboradores de la CCP y comparación con la medición de 2025. Escala Likert de 6 puntos; favorabilidad = (media ÷ 6) × 100. Todos los resultados usan solo las encuestas válidas después de la depuración.</p>
+    <div class="hero-stats" id="heroStats"></div>
+  </div>
+</header>
+
+<div class="error-box" id="errorBox">No se pudieron cargar las gráficas. Revisa tu conexión a internet y recarga la página.</div>
+
+<section class="section" id="comparativo">
+  <div class="section-title-bar">Comparativo 2025–2026 <small>Solo dimensiones con núcleo comparable</small></div>
+  <p class="section-note" id="compNote"></p>
+  <div class="grid2">
+    <div class="card"><div class="chart-box" style="height:400px"><canvas id="chComp" role="img" aria-label="Favorabilidad 2025 frente a 2026 por dimensión comparable"></canvas></div></div>
+    <div class="card"><div class="gauge-wrap">
+      <svg id="gaugeSvg" width="300" height="190" viewBox="0 0 280 180" role="img" aria-label="Índice general comparativo 2026"></svg>
+      <div class="gauge-value" id="gaugeValue">0</div>
+      <div class="gauge-caption" id="gaugeCaption"></div>
+    </div></div>
+  </div>
+  <div class="table-wrap" style="margin-top:22px"><table class="data" id="compTable"></table></div>
+  <div class="legend-row" id="legendComp" style="justify-content:flex-start"></div>
+</section>
+
+<section class="section" id="dimensiones">
+  <div class="section-title-bar">Resultados 2026 por dimensión <small>Línea base ampliada: núcleo + ítems nuevos</small></div>
+  <p class="section-note">Incluye las 10 dimensiones y los dos subindicadores de Bienestar (Percepción Salarial y Beneficios Otorgados), que se reportan aparte. Las dimensiones sin núcleo comparable (Flujo de Información, Valoración del Aporte y Colaboración y Cohesión) son solo línea base 2026.</p>
+  <div class="tabs" role="tablist" id="dimTabs"></div>
+  <div class="card"><div class="chart-box" style="height:520px"><canvas id="chDims" role="img" aria-label="Resultado 2026 por dimensión"></canvas></div>
+    <div class="legend-row" id="legendDims"></div></div>
+</section>
+
+<section class="section" id="items">
+  <div class="section-title-bar">Resultados por ítem <small>Haz clic en un encabezado para ordenar</small></div>
+  <div class="grid2 even">
+    <div class="card"><h3 class="card-h">5 fortalezas</h3><ol class="rank" id="rankTop"></ol></div>
+    <div class="card"><h3 class="card-h">5 oportunidades de mejora</h3><ol class="rank" id="rankLow"></ol></div>
+  </div>
+  <div class="filters"><label for="itemDim">Dimensión</label><select id="itemDim"></select><label class="chk"><input type="checkbox" id="itemTecho"> Solo ítems con efecto techo (más de 70% en 6)</label></div>
+  <div class="table-wrap"><table class="data" id="itemTable"></table></div>
+</section>
+
+<section class="section" id="segmentos">
+  <div class="section-title-bar">Resultados por segmento <small>Grupos con menos de 5 personas válidas no se reportan</small></div>
+  <p class="section-note">Elige una variable para ver el mapa de calor por dimensión. El área se tomó del listado de colaboradores; las áreas con menos de 5 respuestas válidas se agruparon en «Otras áreas». Para comparar grupos se usó Kruskal-Wallis con comparaciones post hoc de Mann-Whitney corregidas por Holm.</p>
+  <div class="tabs" role="tablist" id="segTabs"></div>
+  <div class="table-wrap"><table class="heat" id="heatTable"></table></div>
+  <div class="legend-row" id="legendHeat" style="justify-content:flex-start"></div>
+  <div class="sig-box" id="sigBox"></div>
+</section>
+
+<section class="section" id="prioridades">
+  <div class="section-title-bar">Impulsores y matriz de prioridades <small>Criterio: «En general, la Cámara es un excelente lugar para trabajar»</small></div>
+  <p class="section-note" id="drvNote"></p>
+  <div class="grid2">
+    <div class="card"><div class="chart-box" style="height:440px"><canvas id="chMatrix" role="img" aria-label="Matriz importancia frente a resultado"></canvas></div></div>
+    <div class="card"><div class="chart-box" style="height:440px"><canvas id="chDrivers" role="img" aria-label="Importancia relativa por dimensión"></canvas></div></div>
+  </div>
+</section>
+
+<section class="section" id="compensacion">
+  <div class="section-title-bar">Percepción Salarial y Beneficios <small>Línea base 2026 · sin comparación con 2025</small></div>
+  <p class="section-note">El instrumento aplicado incluyó 2 ítems de Percepción Salarial y 2 de Beneficios Otorgados (el diseño previsto era de 4 y 4). El módulo de beneficios (conocimiento, uso y valoración por beneficio) no se aplicó.</p>
+  <div class="kpi-row" id="compKpis"></div>
+  <div class="card" style="margin-top:18px"><div class="chart-box" style="height:300px"><canvas id="chComp2" role="img" aria-label="Ítems de salario y beneficios"></canvas></div></div>
+</section>
+
+<section class="section" id="abiertas">
+  <div class="section-title-bar">Preguntas abiertas <small>Porcentaje de respuestas con contenido que mencionan cada tema</small></div>
+  <p class="section-note">Una respuesta puede mencionar varios temas. No se aplicó la pregunta de beneficios deseados (AB-03).</p>
+  <div class="grid2 even">
+    <div class="card"><h3 class="card-h">Qué hace especial a la Cámara (AB-01)</h3><div class="chart-box" style="height:400px"><canvas id="chAb1" role="img" aria-label="Temas de fortalezas"></canvas></div></div>
+    <div class="card"><h3 class="card-h">Qué cambiaría (AB-02)</h3><div class="chart-box" style="height:400px"><canvas id="chAb2" role="img" aria-label="Temas de mejora"></canvas></div><p class="mini" id="ab2Nada"></p></div>
+  </div>
+</section>
+
+<section class="section" id="calidad">
+  <div class="section-title-bar">Calidad de los datos <small>Depuración y confiabilidad</small></div>
+  <div class="kpi-row" id="depKpis"></div>
+  <div class="grid2 even" style="margin-top:18px">
+    <div class="card"><h3 class="card-h">Exclusiones por criterio</h3><table class="data compact" id="depCrit"></table>
+      <h3 class="card-h" style="margin-top:16px">Calidad de cada control</h3><table class="data compact" id="ctrlTable"></table></div>
+    <div class="card"><h3 class="card-h">Confiabilidad por dimensión</h3><table class="data compact" id="relTable"></table><p class="mini" id="relNote"></p></div>
+  </div>
+  <h3 class="card-h" style="margin:22px 0 10px">Detalle por encuesta</h3>
+  <div class="filters"><label for="depFilter">Mostrar</label><select id="depFilter"><option value="all">Todas</option><option value="Excluida">Excluidas</option><option value="Válida (marcada)">Válidas con 1 alerta</option></select></div>
+  <div class="table-wrap" style="max-height:480px"><table class="data compact" id="depTable"></table></div>
+</section>
+
+<div class="footer-band">
+  <div class="footer">
+    <p><b>Método:</b> favorabilidad del ítem = (media ÷ 6) × 100; dimensión = promedio de la favorabilidad de sus ítems; índice general = promedio de ítems (no de dimensiones). Semáforo: Excepcional 95% o más · Satisfactorio 80% a 94,99% · Intervención 65% a 79,99% · Intervención inmediata menos de 65%. Diferencias menores a ±2 puntos o con la base 2025 dentro del intervalo de confianza del 95% se consideran estables.</p>
+    <p><b>Alcance de la comparación:</b> el instrumento aplicado no coincide del todo con la versión de diseño (77 ítems de clima frente a 82). Se comparan con 2025 las 7 dimensiones cuyo núcleo se pudo identificar (47 ítems). Su base 2025 equivalente es el promedio de esos 47 ítems en 2025 (90,50%); el índice publicado de 2025 sobre 66 ítems (89,43%) se muestra solo como referencia. No hubo datos individuales de 2025, por lo que no se aplicaron pruebas t ni Mann-Whitney entre años.</p>
+    <p><b>Confidencialidad:</b> el tablero contiene solo resultados agregados. No se muestran grupos con menos de 5 personas válidas.</p>
+    <div class="footer-logos"><span class="wordmark lg">Cámara de Comercio <b>de Pereira</b></span><span class="sep"></span><img class="af" src="assets/img/logo-affine-blanco.png" alt="Affine"></div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="Volver arriba">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.js"></script>
+<script src="assets/js/datos.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -51,8 +51,16 @@ const ReportePDF = (() => {
     try { doc.addImage(LOGO_AFFINE, "PNG", xRight - w, y, w, w * LOGO_RATIO); } catch(e) {}
   }
   /* Logo de la empresa cliente (window.LOGOS_CLIENTES, cargado desde logos_data.js) */
+  /* Clientes con varias empresas (Proservis · Affine): el informe de cada persona lleva el logo y el
+     nombre de SU empresa (empleado.EMPRESA → logoKey definido en clients.js) */
+  let EMP_EN_CURSO = null;
+  function empresaDe(emp, defecto) {
+    const k = emp && emp.EMPRESA && typeof logoKeyEmpresa === "function" && logoKeyEmpresa(emp.EMPRESA);
+    return k ? emp.EMPRESA : defecto;
+  }
   function logoClienteInfo() {
-    const id = typeof window !== "undefined" && window.CLIENTE_ACTUAL;
+    const kEmp = EMP_EN_CURSO && EMP_EN_CURSO.EMPRESA && typeof logoKeyEmpresa === "function" && logoKeyEmpresa(EMP_EN_CURSO.EMPRESA);
+    const id = kEmp || (typeof window !== "undefined" && window.CLIENTE_ACTUAL);
     return id && window.LOGOS_CLIENTES && window.LOGOS_CLIENTES[id];
   }
   /* Dibuja el logo del cliente alineado a la derecha (xRight) o a la izquierda (alignLeft) dentro de maxW × maxH */
@@ -910,6 +918,7 @@ const ReportePDF = (() => {
     }
     const { jsPDF } = window.jspdf;
     const doc = new jsPDF({ unit:"mm", format:"a4", orientation:"portrait" });
+    EMP_EN_CURSO = emp; empresa = empresaDe(emp, empresa);
     dibujarPagina(doc, emp, empresa, medicion);
     doc.addPage();
     dibujarPaginaPlan(doc, emp, empresa, medicion);
@@ -919,6 +928,7 @@ const ReportePDF = (() => {
       dibujarPaginaFeedback(doc, { ...emp, FEEDBACK: fb }, empresa, medicion);
     }
     const fileName = `Reporte_${(emp.NOMBRE||"empleado").replace(/\s+/g,"_")}.pdf`;
+    EMP_EN_CURSO = null;
     doc.save(fileName);
   }
 
@@ -943,18 +953,20 @@ const ReportePDF = (() => {
 
     lista.forEach((emp, i) => {
       if (i > 0) doc.addPage();
-      dibujarPagina(doc, emp, empresa, medicion);
+      EMP_EN_CURSO = emp; const empN = empresaDe(emp, empresa);
+      dibujarPagina(doc, emp, empN, medicion);
       doc.addPage();
-      dibujarPaginaPlan(doc, emp, empresa, medicion);
+      dibujarPaginaPlan(doc, emp, empN, medicion);
       const fb = feedbackDe(emp);
       if (fb && fb.length) {
         doc.addPage();
-        dibujarPaginaFeedback(doc, { ...emp, FEEDBACK: fb }, empresa, medicion);
+        dibujarPaginaFeedback(doc, { ...emp, FEEDBACK: fb }, empN, medicion);
       }
       if (onProgress) onProgress(i+1, lista.length);
     });
 
     const fecha = new Date().toLocaleDateString("es-CO",{day:"2-digit",month:"2-digit",year:"numeric"}).replace(/\//g,"-");
+    EMP_EN_CURSO = null;
     doc.save(`Reporte_Masivo_Talento_${fecha}.pdf`);
   }
 
@@ -969,6 +981,7 @@ const ReportePDF = (() => {
   function pdfBytes(emp, empresa="Empresa Demo S.A.S", medicion="2026") {
     const { jsPDF } = window.jspdf;
     const doc = new jsPDF({ unit:"mm", format:"a4", orientation:"portrait" });
+    EMP_EN_CURSO = emp; empresa = empresaDe(emp, empresa);
     dibujarPagina(doc, emp, empresa, medicion);
     doc.addPage();
     dibujarPaginaPlan(doc, emp, empresa, medicion);

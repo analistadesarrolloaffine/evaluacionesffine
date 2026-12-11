@@ -272,6 +272,7 @@ header {
   </div>
   <div class="header-actions">
     <div class="filtros">
+      <span id="empresa-switch" style="display:contents"></span>
       <select id="filtro-area" onchange="filtrar()"><option value="">Todas las áreas</option></select>
       <select id="filtro-cargo" onchange="filtrar()"><option value="">Todos los cargos</option></select>
     </div>
@@ -356,6 +357,7 @@ header {
 <!-- Datos de evaluación LABORATORIOS EDO -->
 <script src="edo_data.js"></script>
 <script src="ccp_data.js"></script>
+<script src="pt_data.js"></script>
 <!-- Logos de cada cliente para los PDF -->
 <script src="logos_data.js"></script>
 <!-- Datos reales de competencias individuales + tips de mejora -->
@@ -943,7 +945,7 @@ function applyClientTheme(session) {
 
   /* Sub title */
   document.getElementById("empresa-sub").textContent = session.empresa + " · Evaluación de Talento";
-  window.CLIENTE_ACTUAL = session.clientId;
+  window.CLIENTE_ACTUAL = session.logoKey || session.clientId;
 
   /* User chip */
   const av = document.getElementById("user-avatar");
@@ -966,6 +968,7 @@ async function init() {
 
   /* 2. Aplicar tema de la empresa */
   applyClientTheme(session);
+  pintarSelectorEmpresa("empresa-switch", session);
 
   showLoading();
 
@@ -976,7 +979,7 @@ async function init() {
     window.COMP_ESCALA_MAX = (local.reglas && local.reglas.comp_escala_max) || 4;
     window.REGLAS = local.reglas || null;
     aplicarEtiquetas(window.REGLAS);
-    const todos = local.empleados.map(e => ({
+    const todos = filtrarPorEmpresa(local.empleados, session).map(e => ({
       ...e,
       COMPETENCIAS: (e.COMPETENCIAS||[]).map(c => ({ ...c, nivel: nivelCompetencia(c.puntaje), tip: tipCompetencia(c.nombre, c.puntaje) }))
     }));
@@ -1029,6 +1032,7 @@ function renderPendientes(list) {
   btn.style.display = "";
   btn.textContent = `${list.length} sin evaluación completa`;
   const motivo = e => {
+    if (e.MOTIVO_INCOMPLETO) return e.MOTIVO_INCOMPLETO;
     const m = [];
     const rg = window.REGLAS || {};
     if (e.PUNTAJE_DESEMPENO == null) m.push((rg.eje_x && rg.eje_x.falta) || "sin puntaje de desempeño");
@@ -1036,7 +1040,7 @@ function renderPendientes(list) {
     return m.join(" · ");
   };
   panel.innerHTML = `<h3>Evaluaciones incompletas</h3>
-    <p>Estas personas no aparecen en el 9box porque les falta una de las dos variables.</p>` +
+    <p>Estas personas no aparecen en el 9box porque su evaluación no está completa.</p>` +
     list.map(e => `<div class="pend-item"><b>${e.NOMBRE}</b><span>${e.CARGO} — ${motivo(e)}</span></div>`).join("");
 }
 function togglePendientes() { document.getElementById("pend-panel").classList.toggle("visible"); }

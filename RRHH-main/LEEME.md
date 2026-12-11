@@ -170,6 +170,10 @@ Datos en `frontend/ccp_data.js` (window.EVAL_CCP), generados con `build_ccp.py` 
 - Retroalimentación: feedbackcpp.xlsx (11-12-2026), 73 comentarios del jefe para 72 personas, en el
   PDF individual ("Retroalimentación y plan de acción"). No trae plan de acción. Daniela García
   (Profesional de Planeación) tiene comentario pero no está en la evaluación (incapacidad).
+- Encuesta de clima organizacional 2026: tablero estático en `frontend/clima-ccp/` (del zip
+  clima-laboral-ccp-2026). En el dashboard de la CCP aparece el botón "Clima laboral 2026" (campo `extras`
+  del cliente en `clients.js`); la página pide la sesión de la CCP (si no, va al login) y tiene un botón
+  "← Dashboard" para volver. Sus datos se regeneran con el script de análisis de esa encuesta.
 - Informe global: análisis de "Informe_Cliente_CCP_Desempeno_2026.docx" (11-12-2026) en `analisis_data.js`
   clave `ccp`, convertido con `analisis_ccp.py`. El Word calculaba la nota final con 40% ind. + 60% comp.;
   el cliente confirmó 60% ind. + 40% comp., así que se corrigieron las cifras que dependen de ella:
@@ -182,3 +186,26 @@ Datos en `frontend/ccp_data.js` (window.EVAL_CCP), generados con `build_ccp.py` 
 - Se sumó actions_edo.xlsx al plan de acción: 16 acciones nuevas (columnas corridas en esa exportación:
   ATT1 = acción, ATT3 = competencia, ATT4 = comportamiento). EDO queda con 69 acciones para 10 personas
   más. feedbackedo.xlsx es idéntico al LABEDOFEEDBACK anterior.
+
+## PROSERVIS y AFFINE (un solo usuario: `proservis` / `proservis2026`)
+
+Datos en `frontend/pt_data.js` (window.EVAL_PT), generados con `build_pt.py` desde `ptfinal.xlsx` (98 evaluados)
+y los árboles `ARBOL_DE_EVALUACION2025 - PT 4` y `- AFFINE 2`. Logos: `assets/proservis-logo.png`,
+`assets/affine-color-logo.png` y el combinado `assets/pt-logo.png`.
+
+- Un solo cliente (`pt`) con selector **Ambas empresas / PROSERVIS / AFFINE** junto a los filtros del 9-Box y
+  del dashboard (campo `empresas` en `clients.js`; la elección se guarda en la pestaña y cambia logo, color,
+  nombre y datos). Cada informe individual lleva el logo y el nombre de la empresa de la persona.
+- Sin indicadores: Competencias (6) y Valores (5), escala 1 a 4 (en % = nota ÷ 4).
+- 9-Box: Desempeño = Competencias · Potencial = Valores, cortes 16 / 84. Nota final = 70% competencias +
+  30% valores.
+- Pesos por rol de cada persona según el árbol (columna %): 180° autoevaluación 20 · evaluador 80; 360°
+  autoevaluación 30 · evaluador 50 · equipo 20 (con las variaciones que trae el árbol). Si a un rol le
+  faltan calificaciones, su peso se reparte entre los que sí calificaron; si el árbol no trae el rol pero
+  hay calificaciones, se usa el peso estándar del tipo.
+- Empresa y área del árbol. Affine se cruza por nombre (la plataforma usa códigos internos, no cédula).
+  Pamela Marcela Carreño Salazar no está en ningún árbol: queda "SIN EMPRESA" (solo se ve en "Ambas").
+- Incompletos (fuera del 9-Box, con el motivo en "sin evaluación completa" y en el informe global): quien
+  no tiene autoevaluación, evaluación del jefe o, si el árbol la pide, la del equipo, en Competencias o en
+  Valores (campo MOTIVO_INCOMPLETO). Al 11-12-2026 son 18: 9 sin autoevaluación, 8 sin jefe y Alexandra
+  Perea Camacho sin ninguna calificación. Quedan 80 en el 9-Box.

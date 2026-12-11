@@ -65,10 +65,31 @@ const CLIENTS = [
     color:     "#0a4f73",            // azul petróleo del logo de la Cámara
     apiUrl:    "",
     dataLocal: "EVAL_CCP",            // usa window.EVAL_CCP en vez de la API
+    extras:    [{ label: "Clima laboral 2026", url: "clima-ccp/index.html" }],   // botones extra en el dashboard
     medicion:  "Evaluación de Desempeño 2026",
 
     usuarios: [
       { username: "ccp", password: "ccp2026", nombre: "Gestión Humana CCP", rol: "admin" }
+    ]
+  },
+
+  /* ─── PROSERVIS y AFFINE: un solo usuario ve las dos empresas (datos de pt_data.js) ─── */
+  {
+    id:        "pt",
+    nombre:    "PROSERVIS · AFFINE",
+    logo:      "assets/pt-logo.png",
+    color:     "#108437",            // verde de Proservis
+    apiUrl:    "",
+    dataLocal: "EVAL_PT",
+    medicion:  "Evaluación 2026",
+    /* Selector de empresa: cada empleado trae EMPRESA = id. logoKey apunta a logos_data.js para los PDF. */
+    empresas: [
+      { id: "PROSERVIS", nombre: "PROSERVIS", logo: "assets/proservis-logo.png",    logoKey: "pt_proservis", color: "#108437" },
+      { id: "AFFINE",    nombre: "AFFINE",    logo: "assets/affine-color-logo.png", logoKey: "pt_affine",    color: "#c1224a" }
+    ],
+
+    usuarios: [
+      { username: "proservis", password: "proservis2026", nombre: "Gestión Humana", rol: "admin" }
     ]
   },
 
@@ -121,12 +142,68 @@ function getSession() {
     s.color     = client.color     || s.color;
     s.dataLocal = client.dataLocal || "";
     s.medicion  = client.medicion  || s.medicion;
+    s.empresa   = client.nombre    || s.empresa;
+    /* Clientes con varias empresas: aplicar la empresa elegida en el selector (o "ambas") */
+    s.empresaSel = null;
+    const emp = empresaElegida(client);
+    if (emp) {
+      s.empresaSel = emp.id;
+      s.empresa    = emp.nombre;
+      s.logo       = emp.logo  || s.logo;
+      s.color      = emp.color || s.color;
+      s.logoKey    = emp.logoKey;
+    }
     return s;
   } catch(e) {
     console.error("[9box] Error leyendo sesión:", e);
     localStorage.removeItem(SESSION_KEY);
     return null;
   }
+}
+
+/* ══════════════════════════════════════════════
+   VARIAS EMPRESAS EN UN MISMO USUARIO (p. ej. Proservis y Affine)
+   ══════════════════════════════════════════════ */
+function _claveEmpresa(clientId) { return "9box_empresa_" + clientId; }
+
+function empresaElegida(client) {
+  if (!client || !client.empresas) return null;
+  let id = null;
+  try { id = sessionStorage.getItem(_claveEmpresa(client.id)); } catch (e) {}
+  return client.empresas.find(x => x.id === id) || null;
+}
+
+/* logoKey (logos_data.js) de una empresa por su id, buscando en todos los clientes */
+function logoKeyEmpresa(id) {
+  for (const x of CLIENTS) {
+    const m = (x.empresas || []).find(e => e.id === id);
+    if (m) return m.logoKey;
+  }
+  return null;
+}
+
+/* Deja solo los empleados de la empresa elegida (si eligió "Ambas", devuelve todos) */
+function filtrarPorEmpresa(lista, session) {
+  if (!session || !session.empresaSel) return lista;
+  return (lista || []).filter(e => e.EMPRESA === session.empresaSel);
+}
+
+/* Pinta el selector de empresa dentro del elemento indicado; al cambiar recarga la página */
+function pintarSelectorEmpresa(elId, session) {
+  const el = document.getElementById(elId);
+  const client = session && CLIENTS.find(c => c.id === session.clientId);
+  if (!el || !client || !client.empresas) return;
+  const opts = [`<option value="">Ambas empresas</option>`].concat(client.empresas.map(x =>
+    `<option value="${x.id}" ${x.id === session.empresaSel ? "selected" : ""}>${x.nombre}</option>`));
+  el.innerHTML = `<select id="filtro-empresa" title="Empresa">${opts.join("")}</select>`;
+  el.querySelector("select").addEventListener("change", ev => {
+    try {
+      if (ev.target.value) sessionStorage.setItem(_claveEmpresa(client.id), ev.target.value);
+      else sessionStorage.removeItem(_claveEmpresa(client.id));
+    } catch (e) {}
+    try { sessionStorage.removeItem("9box_empleados"); } catch (e) {}
+    location.reload();
+  });
 }
 
 function logout() {

@@ -565,7 +565,7 @@ const ReporteGlobal = (() => {
       salto(22);
       y = seccion(d, `Evaluaciones incompletas (${pend.length}) — no se ubican en el 9-Box`, y + 2);
       const r = reglas();
-      const motivo = e => [
+      const motivo = e => e.MOTIVO_INCOMPLETO || [
         e.PUNTAJE_DESEMPENO == null ? ((r && r.eje_x.falta) || "sin desempeño") : null,
         e.PUNTAJE_POTENCIAL == null ? ((r && r.eje_y.falta) || "sin potencial") : null,
       ].filter(Boolean).join(" · ");
