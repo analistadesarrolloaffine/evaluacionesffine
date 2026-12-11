@@ -209,3 +209,14 @@ y los árboles `ARBOL_DE_EVALUACION2025 - PT 4` y `- AFFINE 2`. Logos: `assets/p
   no tiene autoevaluación, evaluación del jefe o, si el árbol la pide, la del equipo, en Competencias o en
   Valores (campo MOTIVO_INCOMPLETO). Al 11-12-2026 son 18: 9 sin autoevaluación, 8 sin jefe y Alexandra
   Perea Camacho sin ninguna calificación. Quedan 80 en el 9-Box.
+
+## Cambios generales (11-12-2026)
+- Tipografía de números: se cambió JetBrains Mono (su 0 punteado se confundía con 8) por Inter con cifras
+  de ancho fijo (`font-variant-numeric: tabular-nums`) en el 9-Box, el dashboard y el login.
+- Evaluaciones incompletas: siguen fuera del 9-Box, pero ahora muestran su resultado parcial (lo que sí
+  calificaron) en el panel "sin evaluación completa" y en el listado del informe global.
+- Excel del informe general: botón "Descargar Excel del informe" en el dashboard (`reporte_excel.js`, SheetJS
+  0.18.5 desde cdnjs). Respeta los filtros y la empresa elegida. Hojas: Resumen (promedios, 9-Box y, si hay
+  varias empresas, comparación por empresa) · Personas (estado, motivo, ejes, nota final, cuadrante, % por
+  rol total y por dimensión, pesos efectivos) · Competencias por persona · Por competencia. Las personas con
+  evaluación incompleta salen con sus resultados parciales.

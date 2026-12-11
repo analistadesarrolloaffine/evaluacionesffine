@@ -573,9 +573,13 @@ const ReporteGlobal = (() => {
         salto(5.2);
         if (i % 2) { fill(d, C.surface); d.rect(PX, y - 3.6, W - 2*PX, 5.2, "F"); }
         d.setFont("helvetica","normal"); d.setFontSize(6.4); tcol(d, C.text);
-        d.text(fit(d, e.NOMBRE, 50), PX + 2, y);
-        d.text(fit(d, e.CARGO, 50), PX + 54, y);
-        tcol(d, C.muted); d.text(fit(d, motivo(e), 78), PX + 106, y);
+        d.text(fit(d, e.NOMBRE, 46), PX + 2, y);
+        d.text(fit(d, e.CARGO, 40), PX + 50, y);
+        /* Resultado parcial con las calificaciones que sí tiene */
+        const parc = [[r && r.eje_x ? r.eje_x.corto : "Des.", e.PUNTAJE_DESEMPENO], [r && r.eje_y ? r.eje_y.corto : "Pot.", e.PUNTAJE_POTENCIAL]]
+          .filter(x => x[1] != null).map(x => `${x[0]} ${x[1].toFixed(1)}%`).join(" · ");
+        d.text(parc || "—", PX + 93, y);
+        tcol(d, C.muted); d.text(fit(d, motivo(e), 62), PX + 124, y);
         y += 5.2;
       });
     }

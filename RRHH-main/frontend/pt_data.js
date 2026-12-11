@@ -74,6 +74,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 68.8,
    "PUNTAJE_POTENCIAL": 81.2,
    "NOTA_FINAL": 72.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 2.75
+    },
+    "Valores": {
+     "jefe": 3.25
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -154,6 +162,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 66.0,
    "PUNTAJE_POTENCIAL": 72.2,
    "NOTA_FINAL": 67.9,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.6,
+     "jefe": 2.4
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 2.688
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -233,6 +251,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 92.5,
    "PUNTAJE_POTENCIAL": 96.9,
    "NOTA_FINAL": 93.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 3.65
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -312,6 +340,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 78.0,
    "PUNTAJE_POTENCIAL": 80.0,
    "NOTA_FINAL": 78.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.0,
+     "jefe": 3.15
+    },
+    "Valores": {
+     "auto": 3.0,
+     "jefe": 3.25
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -391,6 +429,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 90.2,
    "PUNTAJE_POTENCIAL": 96.2,
    "NOTA_FINAL": 92.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 3.6
+    },
+    "Valores": {
+     "auto": 3.75,
+     "jefe": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -470,6 +518,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 82.3,
    "PUNTAJE_POTENCIAL": 83.8,
    "NOTA_FINAL": 82.7,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.844,
+     "jefe": 3.156
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.188
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -549,6 +607,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 88.2,
    "PUNTAJE_POTENCIAL": 91.2,
    "NOTA_FINAL": 89.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 3.5
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.562
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -628,6 +696,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 90.8,
    "PUNTAJE_POTENCIAL": 95.9,
    "NOTA_FINAL": 92.3,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.95,
+     "jefe": 3.8
+    },
+    "Valores": {
+     "auto": 3.188,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -707,6 +785,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 100.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -786,6 +874,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 63.7,
    "PUNTAJE_POTENCIAL": 64.7,
    "NOTA_FINAL": 64.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.35,
+     "jefe": 2.35
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 2.312
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -865,6 +963,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 76.5,
    "PUNTAJE_POTENCIAL": 80.6,
    "NOTA_FINAL": 77.7,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.3,
+     "jefe": 3.0
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.062
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -944,6 +1052,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 78.8,
    "PUNTAJE_POTENCIAL": 78.1,
    "NOTA_FINAL": 78.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.55,
+     "jefe": 3.05
+    },
+    "Valores": {
+     "auto": 3.625,
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1023,6 +1141,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 89.2,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 92.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.45,
+     "jefe": 3.6
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1102,6 +1230,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 94.6,
    "PUNTAJE_POTENCIAL": 97.2,
    "NOTA_FINAL": 95.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.75,
+     "colab": 3.833
+    },
+    "Valores": {
+     "auto": 3.938,
+     "colab": 3.812
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1182,6 +1320,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 95.8,
    "PUNTAJE_POTENCIAL": 98.8,
    "NOTA_FINAL": 96.7,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.55,
+     "jefe": 3.9
+    },
+    "Valores": {
+     "auto": 3.75,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1261,6 +1409,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 75.5,
    "PUNTAJE_POTENCIAL": 98.4,
    "NOTA_FINAL": 82.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.7,
+     "jefe": 2.85
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1340,6 +1498,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 77.5,
    "PUNTAJE_POTENCIAL": 87.8,
    "NOTA_FINAL": 80.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.7,
+     "jefe": 2.95
+    },
+    "Valores": {
+     "auto": 3.812,
+     "jefe": 3.438
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1419,6 +1587,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 82.0,
    "PUNTAJE_POTENCIAL": 85.0,
    "NOTA_FINAL": 82.9,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.8,
+     "jefe": 3.15
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.25
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1498,6 +1676,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 80.2,
    "PUNTAJE_POTENCIAL": 80.9,
    "NOTA_FINAL": 80.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.45,
+     "jefe": 3.15
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 3.125
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1577,6 +1765,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 86.0,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 90.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.6,
+     "jefe": 3.4
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1655,6 +1853,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 75.0,
    "PUNTAJE_POTENCIAL": 75.0,
    "NOTA_FINAL": 75.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 3.0
+    },
+    "Valores": {
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1735,6 +1941,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 92.5,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 94.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.5,
+     "jefe": 3.75
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1814,6 +2030,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 76.0,
    "PUNTAJE_POTENCIAL": 76.6,
    "NOTA_FINAL": 76.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.2,
+     "jefe": 3.0
+    },
+    "Valores": {
+     "auto": 3.312,
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1893,6 +2119,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 95.5,
    "PUNTAJE_POTENCIAL": 98.8,
    "NOTA_FINAL": 96.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.3,
+     "jefe": 3.95
+    },
+    "Valores": {
+     "auto": 3.75,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -1972,6 +2208,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 84.5,
    "PUNTAJE_POTENCIAL": 96.2,
    "NOTA_FINAL": 88.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 3.25
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.812
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2051,6 +2297,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 96.8,
    "PUNTAJE_POTENCIAL": 98.8,
    "NOTA_FINAL": 97.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.35,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.75,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2130,6 +2386,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 98.0,
    "PUNTAJE_POTENCIAL": 98.4,
    "NOTA_FINAL": 98.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.6,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2209,6 +2475,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 79.5,
    "PUNTAJE_POTENCIAL": 99.7,
    "NOTA_FINAL": 85.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 3.0
+    },
+    "Valores": {
+     "auto": 3.938,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2288,6 +2564,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 93.0,
    "PUNTAJE_POTENCIAL": 99.1,
    "NOTA_FINAL": 94.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.6,
+     "jefe": 3.75
+    },
+    "Valores": {
+     "auto": 3.812,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2367,6 +2653,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 94.0,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 95.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "jefe": 3.7
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2446,6 +2742,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 95.5,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 96.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 3.8
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2525,6 +2831,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 95.5,
    "PUNTAJE_POTENCIAL": 95.3,
    "NOTA_FINAL": 95.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 3.8
+    },
+    "Valores": {
+     "auto": 3.812,
+     "jefe": 3.812
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2604,6 +2920,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 98.8,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 99.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.75,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2683,6 +3009,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 96.8,
    "PUNTAJE_POTENCIAL": 99.4,
    "NOTA_FINAL": 97.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.75,
+     "jefe": 3.9
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2761,6 +3097,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 85.0,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 89.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 3.4
+    },
+    "Valores": {
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2841,6 +3185,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 96.0,
    "PUNTAJE_POTENCIAL": 97.8,
    "NOTA_FINAL": 96.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.2,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.562,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2920,6 +3274,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 73.2,
    "PUNTAJE_POTENCIAL": 58.1,
    "NOTA_FINAL": 68.7,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 2.75
+    },
+    "Valores": {
+     "auto": 3.625,
+     "jefe": 2.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -2999,6 +3363,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 76.2,
    "PUNTAJE_POTENCIAL": 78.8,
    "NOTA_FINAL": 77.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.25,
+     "jefe": 3.0
+    },
+    "Valores": {
+     "auto": 3.75,
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3078,6 +3452,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 79.0,
    "PUNTAJE_POTENCIAL": 79.4,
    "NOTA_FINAL": 79.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "jefe": 2.95
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3157,6 +3541,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 69.4,
    "PUNTAJE_POTENCIAL": 80.0,
    "NOTA_FINAL": 72.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.688,
+     "jefe": 2.8
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3236,6 +3630,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 95.5,
    "PUNTAJE_POTENCIAL": 99.4,
    "NOTA_FINAL": 96.7,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 3.8
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3315,6 +3719,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 73.0,
    "PUNTAJE_POTENCIAL": 72.2,
    "NOTA_FINAL": 72.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.6,
+     "jefe": 2.75
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 2.688
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3394,6 +3808,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 82.0,
    "PUNTAJE_POTENCIAL": 85.6,
    "NOTA_FINAL": 83.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.6,
+     "jefe": 3.2
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.312
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3473,6 +3897,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 91.0,
    "PUNTAJE_POTENCIAL": 99.4,
    "NOTA_FINAL": 93.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.8,
+     "jefe": 3.6
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3552,6 +3986,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 97.0,
    "PUNTAJE_POTENCIAL": 95.6,
    "NOTA_FINAL": 96.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.913,
+     "colab": 3.826
+    },
+    "Valores": {
+     "auto": 4.0,
+     "colab": 3.562
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3632,6 +4076,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 98.2,
    "PUNTAJE_POTENCIAL": 99.1,
    "NOTA_FINAL": 98.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.812,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3711,6 +4165,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 100.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3790,6 +4254,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 91.8,
    "PUNTAJE_POTENCIAL": 97.5,
    "NOTA_FINAL": 93.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.35,
+     "jefe": 3.75
+    },
+    "Valores": {
+     "auto": 3.5,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3869,6 +4343,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 79.8,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 85.9,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.55,
+     "jefe": 3.1
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -3948,6 +4432,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 97.2,
    "PUNTAJE_POTENCIAL": 99.7,
    "NOTA_FINAL": 97.9,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.45,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.938,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4027,6 +4521,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 91.2,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 93.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.75,
+     "jefe": 3.625
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4106,6 +4610,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 83.0,
    "PUNTAJE_POTENCIAL": 98.4,
    "NOTA_FINAL": 87.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.8,
+     "jefe": 3.2
+    },
+    "Valores": {
+     "auto": 3.938,
+     "jefe": 3.938
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4184,6 +4698,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 57.5,
    "PUNTAJE_POTENCIAL": 64.1,
    "NOTA_FINAL": 59.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 2.3
+    },
+    "Valores": {
+     "jefe": 2.562
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4264,6 +4786,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 89.4,
    "NOTA_FINAL": 96.8,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.5
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4343,6 +4875,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 94.5,
    "PUNTAJE_POTENCIAL": 98.1,
    "NOTA_FINAL": 95.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.9,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.625,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4422,6 +4964,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 99.5,
    "PUNTAJE_POTENCIAL": 99.1,
    "NOTA_FINAL": 99.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.812,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4501,6 +5053,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 89.0,
    "PUNTAJE_POTENCIAL": 99.4,
    "NOTA_FINAL": 92.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.4,
+     "jefe": 3.6
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4580,6 +5142,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 84.0,
    "PUNTAJE_POTENCIAL": 99.7,
    "NOTA_FINAL": 88.7,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.2,
+     "jefe": 3.4
+    },
+    "Valores": {
+     "auto": 3.938,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4659,6 +5231,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 82.8,
    "PUNTAJE_POTENCIAL": 99.7,
    "NOTA_FINAL": 87.9,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.75,
+     "jefe": 3.2
+    },
+    "Valores": {
+     "auto": 3.938,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4738,6 +5320,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 85.0,
    "PUNTAJE_POTENCIAL": 81.9,
    "NOTA_FINAL": 84.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.0,
+     "colab": 4.0
+    },
+    "Valores": {
+     "auto": 2.875,
+     "colab": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4818,6 +5410,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 96.0,
    "PUNTAJE_POTENCIAL": 98.1,
    "NOTA_FINAL": 96.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.7,
+     "jefe": 3.875
+    },
+    "Valores": {
+     "auto": 3.625,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4897,6 +5499,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 92.5,
    "PUNTAJE_POTENCIAL": 91.7,
    "NOTA_FINAL": 92.3,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.0,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.188,
+     "jefe": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -4976,6 +5588,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 96.0,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 97.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "jefe": 3.8
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5055,6 +5677,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 79.5,
    "PUNTAJE_POTENCIAL": 80.0,
    "NOTA_FINAL": 79.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.5,
+     "jefe": 3.1
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5134,6 +5766,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 90.5,
    "PUNTAJE_POTENCIAL": 99.4,
    "NOTA_FINAL": 93.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.7,
+     "jefe": 3.6
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5213,6 +5855,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 73.2,
    "PUNTAJE_POTENCIAL": 80.9,
    "NOTA_FINAL": 75.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.65,
+     "jefe": 3.0
+    },
+    "Valores": {
+     "auto": 2.938,
+     "jefe": 3.312
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5292,6 +5944,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 75.2,
    "PUNTAJE_POTENCIAL": 88.8,
    "NOTA_FINAL": 79.3,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.45,
+     "jefe": 2.9
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.438
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5370,6 +6032,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 66.2,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 76.3,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 2.65
+    },
+    "Valores": {
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5450,6 +6120,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 78.0,
    "PUNTAJE_POTENCIAL": 98.1,
    "NOTA_FINAL": 84.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.4,
+     "jefe": 3.05
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.938
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5529,6 +6209,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 81.8,
    "PUNTAJE_POTENCIAL": 84.4,
    "NOTA_FINAL": 82.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "colab": 2.7
+    },
+    "Valores": {
+     "auto": 3.875,
+     "colab": 2.625
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5609,6 +6299,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 98.2,
    "PUNTAJE_POTENCIAL": 98.4,
    "NOTA_FINAL": 98.3,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.938,
+     "jefe": 3.938
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5687,6 +6387,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 86.2,
    "PUNTAJE_POTENCIAL": 95.3,
    "NOTA_FINAL": 88.9,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 3.45
+    },
+    "Valores": {
+     "jefe": 3.812
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5766,6 +6474,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 98.8,
    "PUNTAJE_POTENCIAL": 96.9,
    "NOTA_FINAL": 98.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.95
+    },
+    "Valores": {
+     "auto": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5846,6 +6562,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 78.8,
    "PUNTAJE_POTENCIAL": 96.6,
    "NOTA_FINAL": 84.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.95,
+     "jefe": 3.2
+    },
+    "Valores": {
+     "auto": 3.312,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -5925,6 +6651,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 85.8,
    "PUNTAJE_POTENCIAL": 97.2,
    "NOTA_FINAL": 89.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.15,
+     "jefe": 3.5
+    },
+    "Valores": {
+     "auto": 3.438,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6004,6 +6740,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 78.5,
    "PUNTAJE_POTENCIAL": 91.9,
    "NOTA_FINAL": 82.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 2.95
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.625
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6083,6 +6829,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 90.2,
    "PUNTAJE_POTENCIAL": 93.1,
    "NOTA_FINAL": 91.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 3.6
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.688
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6162,6 +6918,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 78.1,
    "PUNTAJE_POTENCIAL": 83.1,
    "NOTA_FINAL": 79.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.987,
+     "jefe": 3.156
+    },
+    "Valores": {
+     "auto": 3.375,
+     "jefe": 3.312
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6242,6 +7008,17 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 60.5,
    "PUNTAJE_POTENCIAL": 88.8,
    "NOTA_FINAL": 69.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.35,
+     "jefe": 1.5,
+     "colab": 3.325
+    },
+    "Valores": {
+     "auto": 3.75,
+     "colab": 3.25
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6321,6 +7098,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 71.2,
    "PUNTAJE_POTENCIAL": 84.4,
    "NOTA_FINAL": 75.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 2.85
+    },
+    "Valores": {
+     "jefe": 3.375
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6401,6 +7186,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 79.4,
    "PUNTAJE_POTENCIAL": 78.1,
    "NOTA_FINAL": 79.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.468,
+     "jefe": 3.104
+    },
+    "Valores": {
+     "auto": 3.625,
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6480,6 +7275,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 75.8,
    "PUNTAJE_POTENCIAL": 77.2,
    "NOTA_FINAL": 76.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.55,
+     "jefe": 2.9
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 2.938
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6559,6 +7364,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 82.1,
    "PUNTAJE_POTENCIAL": 83.1,
    "NOTA_FINAL": 82.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.792,
+     "jefe": 3.156
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 3.188
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6637,6 +7452,14 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 71.2,
    "PUNTAJE_POTENCIAL": 75.0,
    "NOTA_FINAL": 72.3,
+   "ROLES_DIM": {
+    "Competencias": {
+     "jefe": 2.85
+    },
+    "Valores": {
+     "jefe": 3.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6717,6 +7540,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 96.0,
    "PUNTAJE_POTENCIAL": 96.2,
    "NOTA_FINAL": 96.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.75,
+     "colab": 3.975
+    },
+    "Valores": {
+     "auto": 3.75,
+     "colab": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6797,6 +7630,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 73.2,
    "PUNTAJE_POTENCIAL": 85.9,
    "NOTA_FINAL": 77.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 2.75
+    },
+    "Valores": {
+     "auto": 3.688,
+     "jefe": 3.375
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6876,6 +7719,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 96.0,
    "PUNTAJE_POTENCIAL": 97.5,
    "NOTA_FINAL": 96.4,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "jefe": 3.8
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -6955,6 +7808,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 99.5,
    "PUNTAJE_POTENCIAL": 99.4,
    "NOTA_FINAL": 99.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.9,
+     "jefe": 4.0
+    },
+    "Valores": {
+     "auto": 3.875,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7034,6 +7897,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 85.0,
    "PUNTAJE_POTENCIAL": 93.4,
    "NOTA_FINAL": 87.5,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.6,
+     "jefe": 3.35
+    },
+    "Valores": {
+     "auto": 3.938,
+     "jefe": 3.688
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7113,6 +7986,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 71.2,
    "PUNTAJE_POTENCIAL": 77.2,
    "NOTA_FINAL": 73.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.85,
+     "jefe": 2.85
+    },
+    "Valores": {
+     "auto": 3.188,
+     "jefe": 3.062
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7192,6 +8075,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 91.5,
    "PUNTAJE_POTENCIAL": 97.5,
    "NOTA_FINAL": 93.3,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.7,
+     "jefe": 3.65
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7271,6 +8164,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 94.5,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 96.1,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.7,
+     "colab": 3.9
+    },
+    "Valores": {
+     "auto": 4.0,
+     "colab": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7348,6 +8251,10 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": null,
    "PUNTAJE_POTENCIAL": null,
    "NOTA_FINAL": null,
+   "ROLES_DIM": {
+    "Competencias": {},
+    "Valores": {}
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [],
    "FOTO": "",
@@ -7377,6 +8284,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 72.8,
    "PUNTAJE_POTENCIAL": 97.5,
    "NOTA_FINAL": 80.2,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 2.55,
+     "jefe": 3.0
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.875
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7456,6 +8373,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 87.0,
    "PUNTAJE_POTENCIAL": 95.6,
    "NOTA_FINAL": 89.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.0,
+     "jefe": 3.6
+    },
+    "Valores": {
+     "auto": 3.125,
+     "jefe": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7535,6 +8462,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 73.2,
    "PUNTAJE_POTENCIAL": 81.2,
    "NOTA_FINAL": 75.6,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.65,
+     "jefe": 2.75
+    },
+    "Valores": {
+     "auto": 4.0,
+     "jefe": 3.062
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7614,6 +8551,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 84.0,
    "PUNTAJE_POTENCIAL": 94.1,
    "NOTA_FINAL": 87.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 3.4,
+     "jefe": 3.35
+    },
+    "Valores": {
+     "auto": 3.812,
+     "jefe": 3.75
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {
@@ -7693,6 +8640,16 @@ window.EVAL_PT = {
    "PUNTAJE_DESEMPENO": 100.0,
    "PUNTAJE_POTENCIAL": 100.0,
    "NOTA_FINAL": 100.0,
+   "ROLES_DIM": {
+    "Competencias": {
+     "auto": 4.0,
+     "colab": 4.0
+    },
+    "Valores": {
+     "auto": 4.0,
+     "colab": 4.0
+    }
+   },
    "INDICADORES": [],
    "COMPETENCIAS": [
     {

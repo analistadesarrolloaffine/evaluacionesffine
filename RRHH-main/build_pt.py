@@ -129,7 +129,9 @@ for cc, g in d.groupby("EVALUADO"):
         if prom:
             comps.append({"nombre": tc(nc) if nc.isupper() else nc, "grupo": dim, "puntaje": round(mezcla(prom, pesos)[0], 2)})
     (cv, cw), cprom = res["Competencias"]
-    (vv, vw), _ = res["Valores"]
+    (vv, vw), vprom = res["Valores"]
+    # Promedio de cada rol por dimensión (escala 1 a 4), para el Excel del informe
+    roles_dim = {dm: {r: round(v, 3) for r, v in pr.items()} for dm, pr in (("Competencias", cprom), ("Valores", vprom))}
     allp = {r: s.mean() for r, s in ((r, g[g.r == r].cal.dropna()) for r in ["auto", "jefe", "colab"]) if len(s)}
     cp = None if cv is None else round(cv / 4 * 100, 1)
     vp = None if vv is None else round(vv / 4 * 100, 1)
@@ -144,6 +146,7 @@ for cc, g in d.groupby("EVALUADO"):
              COMP_ESCALA=None if cv is None else round(cv, 2), VAL_ESCALA=None if vv is None else round(vv, 2),
              PUNTAJE_DESEMPENO=cp, PUNTAJE_POTENCIAL=vp,
              NOTA_FINAL=None if cp is None or vp is None else round(cp * .7 + vp * .3, 1),
+             ROLES_DIM=roles_dim,
              INDICADORES=[], COMPETENCIAS=sorted(comps, key=lambda c: -c["puntaje"]), FOTO="", FEEDBACK=[])
     e["REPORTA_A"] = e["JEFE"]
     # Completa solo si calificaron todos los roles que le tocan: autoevaluación y jefe (evaluador) siempre,

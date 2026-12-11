@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Dashboard — Affine · Gestión Humana</title>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -57,7 +57,7 @@ header {
 .brand-logo { height: 26px; width: auto; display: block; }
 .brand-sep { width: 1px; height: 28px; background: var(--border2); }
 .header-left h1 { font-size: 1rem; font-weight: 700; color: var(--text); letter-spacing: -0.02em; }
-.header-left p  { font-size: 0.6rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.06em; text-transform: uppercase; margin-top: 1px; }
+.header-left p  { font-size: 0.6rem; color: var(--muted); font-family: 'Inter', sans-serif; letter-spacing: 0.06em; text-transform: uppercase; margin-top: 1px; }
 
 .header-right { display: flex; align-items: center; gap: 10px; }
 
@@ -83,7 +83,7 @@ header {
   justify-content: center; font-size: 0.55rem; font-weight: 700; color: #fff;
 }
 .user-chip-name { font-size: 0.68rem; font-weight: 500; }
-.user-chip-rol  { font-size: 0.58rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; }
+.user-chip-rol  { font-size: 0.58rem; color: var(--muted); font-family: 'Inter', sans-serif; }
 
 .btn-logout {
   display: flex; align-items: center; gap: 6px;
@@ -98,7 +98,7 @@ header {
 .medicion-badge {
   background: color-mix(in srgb, var(--accent) 8%, #fff); border: 1px solid color-mix(in srgb, var(--accent) 30%, #fff);
   color: var(--accent); padding: 4px 10px; border-radius: 20px;
-  font-size: 0.68rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem; font-family: 'Inter', sans-serif;
 }
 
 /* ── MAIN ── */
@@ -112,7 +112,7 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 
 .page-title { display: flex; align-items: baseline; gap: 12px; flex-shrink: 0; }
 .page-title h2 { font-size: 1.5rem; font-weight: 700; color: var(--text); letter-spacing: -0.03em; }
-.page-title span { font-size: 0.7rem; font-family: 'JetBrains Mono', monospace; color: var(--muted); }
+.page-title span { font-size: 0.7rem; font-family: 'Inter', sans-serif; color: var(--muted); }
 
 .filter-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .filter-bar select {
@@ -122,14 +122,14 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
   transition: border-color 0.2s;
 }
 .filter-bar select:hover { border-color: var(--accent); }
-.filter-label { font-size: 0.68rem; color: var(--muted); font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; }
+.filter-label { font-size: 0.68rem; color: var(--muted); font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: 0.06em; }
 
 .row-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
 .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .span-2 { grid-column: span 2; }
-.kpi-likert-title { font-size: 0.6rem; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+.kpi-likert-title { font-size: 0.6rem; font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); }
 .lk-chip { color: #fff; font-family: 'Syne', sans-serif; font-size: 0.58rem; font-weight: 600; padding: 1px 7px; border-radius: 20px; margin-right: 8px; vertical-align: 1px; }
-.comp-group { font-size: 0.62rem; font-family: 'JetBrains Mono', monospace; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; padding: 10px 0 2px; border-bottom: 1px solid var(--border); margin-bottom: 4px; break-after: avoid; }
+.comp-group { font-size: 0.62rem; font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); font-weight: 700; padding: 10px 0 2px; border-bottom: 1px solid var(--border); margin-bottom: 4px; break-after: avoid; }
 .comp-group:first-child { padding-top: 0; }
 .comp-cols { columns: 2; column-gap: 28px; display: block !important; }
 .comp-cols .comp-row { margin-bottom: 10px; }
@@ -151,16 +151,16 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 }
 
 .kpi-value {
-  font-size: 2.6rem; font-weight: 700; font-family: 'JetBrains Mono', monospace;
+  font-size: 2.6rem; font-weight: 700; font-family: 'Inter', sans-serif;
   color: var(--text); line-height: 1; letter-spacing: -0.04em;
 }
 .kpi-sub { font-size: 0.65rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 4px; }
 .kpi-bars { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
 .kpi-bar-row { display: flex; align-items: center; gap: 8px; }
-.kpi-bar-label { font-size: 0.62rem; color: var(--muted); width: 112px; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; font-family: 'JetBrains Mono', monospace; }
+.kpi-bar-label { font-size: 0.62rem; color: var(--muted); width: 112px; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; font-family: 'Inter', sans-serif; }
 .kpi-bar-track { flex: 1; height: 6px; background: #e8edf3; border-radius: 4px; overflow: hidden; }
 .kpi-bar-fill  { height: 100%; border-radius: 4px; transition: width 0.8s ease; }
-.kpi-bar-val { font-size: 0.6rem; font-family: 'JetBrains Mono', monospace; color: var(--muted); width: 32px; text-align: right; }
+.kpi-bar-val { font-size: 0.6rem; font-family: 'Inter', sans-serif; color: var(--muted); width: 32px; text-align: right; }
 
 .ninebox-mini {
   display: grid; grid-template-columns: repeat(3, 1fr);
@@ -176,12 +176,12 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
   background: var(--cell-color, #fff); opacity: 0.08;
 }
 .nb-name { font-size: 0.55rem; color: var(--muted); font-weight: 600; line-height: 1.2; z-index:1; position:relative; flex:1; }
-.nb-count { font-size: 0.95rem; font-weight: 700; font-family: 'JetBrains Mono', monospace; color: var(--cell-color, var(--text)); z-index:1; position:relative; line-height:1; flex-shrink:0; }
+.nb-count { font-size: 0.95rem; font-weight: 700; font-family: 'Inter', sans-serif; color: var(--cell-color, var(--text)); z-index:1; position:relative; line-height:1; flex-shrink:0; }
 
 .comp-list { display: flex; flex-direction: column; gap: 10px; }
 .comp-header { display: flex; justify-content: space-between; margin-bottom: 4px; }
 .comp-name { font-size: 0.72rem; font-weight: 700; color: var(--text); }
-.comp-val  { font-size: 0.72rem; font-family: 'JetBrains Mono', monospace; color: var(--text); font-weight: 600; }
+.comp-val  { font-size: 0.72rem; font-family: 'Inter', sans-serif; color: var(--text); font-weight: 600; }
 .comp-track { height: 6px; background: #e8edf3; border-radius: 4px; overflow: hidden; }
 .comp-fill  { height: 100%; border-radius: 4px; transition: width 0.9s ease; }
 
@@ -193,7 +193,7 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 }
 .area-name { font-size: 0.72rem; font-weight: 500; }
 .area-pct  {
-  font-size: 0.68rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem; font-family: 'Inter', sans-serif;
   font-weight: 700; padding: 2px 8px; border-radius: 12px;
 }
 .area-pct.high { background: #fdecec; color: #b42323; }
@@ -209,7 +209,7 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 .fadein { animation: fadeIn 0.35s ease forwards; }
 
 .section-label {
-  font-size: 0.6rem; font-family: 'JetBrains Mono', monospace;
+  font-size: 0.6rem; font-family: 'Inter', sans-serif;
   color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em;
   display: flex; align-items: center; gap: 10px;
 }
@@ -244,11 +244,11 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 .pdf-group-label {
   font-size: 0.68rem; font-weight: 600; color: var(--muted);
   text-transform: uppercase; letter-spacing: 0.08em;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Inter', sans-serif;
 }
 .pdf-group-sub {
   font-size: 0.65rem; color: var(--muted);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Inter', sans-serif;
 }
 .pdf-select {
   background: var(--surface); border: 1px solid var(--border);
@@ -279,9 +279,12 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 
 /* Barra de progreso */
 .pdf-progress-wrap { display:flex; flex-direction:column; gap:6px; }
-.pdf-progress-label { font-size:0.7rem; color:var(--muted); font-family:'JetBrains Mono',monospace; }
+.pdf-progress-label { font-size:0.7rem; color:var(--muted); font-family:'Inter', sans-serif; }
 .pdf-progress-bar-track { height:6px; background:#e8edf3; border-radius:4px; overflow:hidden; }
 .pdf-progress-bar-fill  { height:100%; background:var(--accent); border-radius:4px; transition:width 0.3s ease; width:0%; }
+
+/* Números legibles: sin cero punteado y con ancho fijo para que las cifras alineen */
+body, body * { font-variant-numeric: tabular-nums; }
 </style>
 </head>
 <body>
@@ -348,7 +351,7 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
   <div class="card fadein" id="card-gauss">
     <div class="card-title"><div class="dot-accent"></div>Distribución normal de competencias individuales</div>
     <div class="chart-wrap" style="height:210px"><canvas id="chart-gauss"></canvas></div>
-    <div id="gauss-stats" style="font-size:0.68rem;color:var(--muted);font-family:'JetBrains Mono',monospace;text-align:center"></div>
+    <div id="gauss-stats" style="font-size:0.68rem;color:var(--muted);font-family:'Inter', sans-serif;text-align:center"></div>
   </div>
 
   <div class="section-label">Reportes PDF</div>
@@ -373,6 +376,10 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
         <button class="btn-pdf-global" id="btn-pdf-global" onclick="descargarGlobal()">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           Descargar informe global
+        </button>
+        <button class="btn-pdf-global" id="btn-xlsx-global" onclick="descargarExcel()" style="margin-top:8px;background:#1d6f42">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg>
+          Descargar Excel del informe
         </button>
       </div>
       <div class="pdf-divider"></div>
@@ -422,6 +429,8 @@ main::-webkit-scrollbar-thumb { background: var(--border); border-radius: 6px; }
 <!-- Análisis consolidado de cada cliente (texto del informe) -->
 <script src="analisis_data.js"></script>
 <script src="reporte_global.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="reporte_excel.js"></script>
 <script>
 /* ══════════════════════════════════════════
    CONFIG
@@ -675,7 +684,7 @@ function renderCharts(list) {
   `;
 
   const areaList = [...new Set(list.map(e=>e.AREA).filter(Boolean))].sort();
-  Chart.defaults.font  = { family:"'JetBrains Mono', monospace", size:10 };
+  Chart.defaults.font  = { family:"'Inter', sans-serif", size:10 };
   Chart.defaults.color = "#6a7587";
 
   const desAvgs = areaList.map(a => avg(list.filter(e=>e.AREA===a).map(e=>e.PUNTAJE_DESEMPENO)));
@@ -788,7 +797,7 @@ function renderGauss(list) {
       zonas.forEach(([d, h, col, lbl]) => {
         const x1 = x.getPixelForValue(d), x2 = x.getPixelForValue(h);
         ctx.fillStyle = col; ctx.fillRect(x1, a.top, x2 - x1, a.bottom - a.top);
-        ctx.fillStyle = "#6a7587"; ctx.font = "600 10px 'JetBrains Mono', monospace"; ctx.textAlign = "center";
+        ctx.fillStyle = "#6a7587"; ctx.font = "600 10px 'Inter', sans-serif"; ctx.textAlign = "center";
         ctx.fillText(lbl, (x1 + x2) / 2, a.top + 12);
       });
       ctx.strokeStyle = "#b8c3d1"; ctx.setLineDash([4, 4]);
@@ -800,7 +809,7 @@ function renderGauss(list) {
     }
   };
 
-  Chart.defaults.font  = { family:"'JetBrains Mono', monospace", size:10 };
+  Chart.defaults.font  = { family:"'Inter', sans-serif", size:10 };
   Chart.defaults.color = "#6a7587";
 
   chartGauss = new Chart(canvas, {
@@ -1023,6 +1032,17 @@ function descargarIndividual() {
 }
 
 /* Informe global de la compañía (respeta los filtros de área y cargo) */
+/* Excel del informe general: mismas personas del filtro + incompletas con sus resultados parciales */
+function descargarExcel() {
+  const lista = filtrados();
+  const area  = document.getElementById("filtro-area").value;
+  const cargo = document.getElementById("filtro-cargo").value;
+  const pend = (window.PENDIENTES || []).filter(e => (!area || e.AREA === area) && (!cargo || e.CARGO === cargo));
+  const filtro = [area, cargo].filter(Boolean).join(" · ");
+  const session = getSession();
+  ReporteExcel.generar(lista, { pendientes: pend, empresa: session?.empresa || "Empresa", medicion: session?.medicion || "", filtro });
+}
+
 function descargarGlobal() {
   const lista = filtrados();
   if (!lista.length) { alert("No hay empleados en el filtro actual."); return; }
