@@ -93,6 +93,21 @@ const CLIENTS = [
     ]
   },
 
+  /* ─── ARROW EXPLORATION (datos locales de arrow_data.js) ─── */
+  {
+    id:        "arrow",
+    nombre:    "ARROW EXPLORATION",
+    logo:      "assets/arrow-logo.png",
+    color:     "#0f4a5e",            // azul petróleo del logo de Arrow
+    apiUrl:    "",
+    dataLocal: "EVAL_ARROW",
+    medicion:  "Evaluación de Desempeño 2026",
+
+    usuarios: [
+      { username: "arrow", password: "arrow2026", nombre: "Gestión Humana Arrow", rol: "admin" }
+    ]
+  },
+
   /* ─── CLIENTE NUEVO (copiar este bloque) ─── */
   /*
   {

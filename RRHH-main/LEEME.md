@@ -174,6 +174,10 @@ Datos en `frontend/ccp_data.js` (window.EVAL_CCP), generados con `build_ccp.py` 
   clima-laboral-ccp-2026). En el dashboard de la CCP aparece el botón "Clima laboral 2026" (campo `extras`
   del cliente en `clients.js`); la página pide la sesión de la CCP (si no, va al login) y tiene un botón
   "← Dashboard" para volver. Sus datos se regeneran con el script de análisis de esa encuesta.
+  Sección "Análisis" (primera del menú) con el informe del consultor
+  (Informe_Clima_Organizacional_CCP_2026_v2_1.docx), insertada con `analisis_clima_ccp.py` entre los
+  marcadores ANALISIS-INICIO / ANALISIS-FIN. La lista de afirmaciones con mayor acuerdo, que el Word dejó
+  vacía, muestra las 5 fortalezas de los datos de la encuesta.
 - Informe global: análisis de "Informe_Cliente_CCP_Desempeno_2026.docx" (11-12-2026) en `analisis_data.js`
   clave `ccp`, convertido con `analisis_ccp.py`. El Word calculaba la nota final con 40% ind. + 60% comp.;
   el cliente confirmó 60% ind. + 40% comp., así que se corrigieron las cifras que dependen de ella:
@@ -220,3 +224,26 @@ y los árboles `ARBOL_DE_EVALUACION2025 - PT 4` y `- AFFINE 2`. Logos: `assets/p
   varias empresas, comparación por empresa) · Personas (estado, motivo, ejes, nota final, cuadrante, % por
   rol total y por dimensión, pesos efectivos) · Competencias por persona · Por competencia. Las personas con
   evaluación incompleta salen con sus resultados parciales.
+
+## ARROW EXPLORATION (usuario `arrow` / `arrow2026`)
+
+Datos en `frontend/arrow_data.js` (window.EVAL_ARROW), generados con `build_arrow.py` desde
+`evaluacion_arrow.xlsx` (42 evaluados), `BBDD_COLABORADORES_EV._COMPETENCIAS` (áreas), `aroowfeedback.xlsx`
+y `actionsfeedbackarrow.xlsx`. Logo `assets/arrow-logo.png`, color #0f4a5e.
+
+- Competencias organizacionales (5) y de liderazgo (2), escala 1 a 4. Pesos: Auto 30 · Jefe 70; con
+  colaboradores (3 personas) Auto 20 · Jefe 50 · Colaborador 30. Si falta un rol, se reparte su peso.
+- Objetivos (estratégicos, tácticos u operacionales): calificación del jefe 0 a 100.
+- Nota final = 50% objetivos + 50% competencias. 9-Box: Desempeño = Objetivos · Potencial = Competencias,
+  cortes 16 / 84.
+- Áreas de la base de colaboradores por identificación (42 de 42).
+- James Anthony Stuart (Country Manager): nadie lo evalúa, así que su evaluación es completa con solo la
+  autoevaluación; en objetivos lleva 100 simbólico para ubicarlo en el 9-Box (14-12-2026).
+- Incompleto: Ricardo Arango (Líder Operaciones Geología), sin calificación de objetivos ni del jefe.
+- Retroalimentación: 28 personas, 24 acciones del plan.
+- Holman Orjuela quedó registrado en la plataforma como su propio JEFE: esas respuestas cuentan como su
+  autoevaluación y su jefe es Ricardo Hurtado (objetivos 91,5 → 74,0; competencias 64,9 → 58,0; pasa de
+  Pilar a Core). Regla general: si EVALUADOR = EVALUADO, es autoevaluación.
+- Redondeo a un decimal "de calculadora" (0,05 sube), igual que ROUND de Oracle.
+- `resultado_por_persona_arrow.sql`: consulta Oracle que reproduce el resultado por persona (cambiar
+  <ORIGEN_EVALUACION> por la tabla o vista de la evaluación).

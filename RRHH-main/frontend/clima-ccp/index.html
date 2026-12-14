@@ -24,6 +24,17 @@
     text-decoration:none;white-space:nowrap;flex:0 0 auto;}
   .nav-back:hover{background:rgba(255,255,255,.2);}
   @media(max-width:1520px){ .nav-affine span{display:none;} nav.topnav ul a{padding:8px 6px;} }
+  .an{max-width:980px;font-size:15.5px;line-height:1.65;}
+  .an p{margin:0 0 14px;} .an .an-saludo{font-weight:600;color:var(--navy);margin-top:4px;}
+  .an-h{font-family:var(--display);font-size:24px;color:var(--navy);margin:30px 0 10px;padding-top:6px;border-top:1px solid var(--line);}
+  .an-h2{font-family:var(--display);font-size:19px;color:var(--steel);margin:22px 0 8px;}
+  .an-list{margin:0 0 16px;padding-left:20px;} .an-list li{margin:0 0 9px;}
+  .an-box{background:var(--mist);border-left:4px solid var(--amber);border-radius:8px;padding:14px 18px;margin:6px 0 20px;}
+  .an-box ul{margin:8px 0 0;padding-left:18px;} .an-box li{margin:0 0 6px;}
+  .an-top{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px 6px 38px;margin:0 0 16px;}
+  .an-acc td{vertical-align:top;font-size:14px;} .an-acc td:first-child{min-width:190px;}
+  @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .an-h, :root:not([data-theme="light"]) .an .an-saludo{color:var(--sky);} }
+  :root[data-theme="dark"] .an-h, :root[data-theme="dark"] .an .an-saludo{color:var(--sky);}
 </style>
 </head>
 <body>
@@ -32,6 +43,7 @@
   <a class="nav-back" href="../dashboard.html">← Dashboard</a>
   <div class="nav-brand"><span class="wordmark">Cámara de Comercio <b>de Pereira</b></span></div>
   <ul>
+    <li><a href="#analisis">Análisis</a></li>
     <li><a href="#comparativo">2025–2026</a></li>
     <li><a href="#dimensiones">Dimensiones</a></li>
     <li><a href="#items">Ítems</a></li>
@@ -58,6 +70,38 @@
 </header>
 
 <div class="error-box" id="errorBox">No se pudieron cargar las gráficas. Revisa tu conexión a internet y recarga la página.</div>
+
+<!-- ANALISIS-INICIO (generado por analisis_clima_ccp.py desde el Word del consultor) -->
+<section class="section" id="analisis">
+  <div class="section-title-bar">Análisis de resultados <small>Informe para el equipo directivo</small></div>
+  <article class="an">
+    <p class="an-saludo">Equipo directivo de la Cámara de Comercio de Pereira:</p>
+    <p>Lo primero que queremos decirles es una buena noticia: la Cámara tiene lo más difícil de construir. Sus personas se sienten orgullosas de pertenecer, entienden cómo su trabajo aporta a los resultados y quieren dar lo mejor. Esa base es la que sostiene a cualquier organización cuando vienen retos.</p>
+    <p>Lo segundo es una invitación. Lo que hoy conviene mejorar no requiere grandes inversiones; está en la gestión del día a día: avisar con tiempo de los cambios, cuidar el entorno físico, explicar con claridad cómo se define el salario y hacer visible el reconocimiento. Son mejoras que las personas notan rápido, y que protegen justo aquello que hoy es su mayor fortaleza.</p>
+    <div class="an-box"><b>Cómo leer este informe</b><ul><li>Los resultados se expresan como puntos sobre 100. Un 88 quiere decir que, en promedio, las personas están de acuerdo con las afirmaciones positivas sobre su trabajo en un 88% del máximo posible.</li><li>El semáforo es simple: verde (80 o más) es satisfactorio; amarillo (65 a 79) pide intervención; rojo (menos de 65) pide acción inmediata. Los términos técnicos están explicados en el anexo.</li></ul></div>
+    <p>Las personas de la Cámara tienen claro para qué trabajan. Las afirmaciones con mayor acuerdo hablan de orgullo, interés por el futuro y contribución:</p>
+    <ol class="rank an-top" id="anTop"></ol>
+    <p>Además, la motivación subió 2,5 puntos frente a 2025, la única dimensión que mejoró de forma clara. En los comentarios, las personas describen lo que hace especial a la Cámara con tres palabras: compañerismo, crecimiento y propósito.</p>
+    <h3 class="an-h">Lo que necesita atención</h3>
+    <p>Cuatro temas aparecen una y otra vez, tanto en los números como en los comentarios:</p>
+    <ul class="an-list"><li><b>Información sobre los cambios.</b> Es el tema más bajo de toda la encuesta: &quot;me entero con anticipación de los cambios&quot; obtiene 69,8 puntos de 100. Cuando las decisiones se comunican después de ejecutarse, la gente se siente sorprendida en lugar de acompañada. Es un asunto de hábito de gestión, no de presupuesto.</li><li><b>Percepción del salario.</b> Es la única dimensión en amarillo (77,2). Casi 1 de cada 6 personas tiene una opinión desfavorable sobre su salario. Los beneficios, en cambio, se valoran muy bien (90,2): la Cámara tiene un buen paquete, pero no siempre se explica cómo se define lo que cada persona recibe.</li><li><b>Condiciones de trabajo.</b> Bajó 4,3 puntos frente a 2025, la mayor caída del año. Hablamos de aspectos tangibles como espacios, ruido, temperatura y herramientas. Son mejoras visibles, y por eso mismo generan confianza rápido.</li><li><b>Reconocimiento.</b> Las formas visibles de reconocer el buen desempeño obtienen 78,7 puntos de 100, entre los resultados más bajos. Sin reconocimiento, el compromiso se vuelve cansancio con el tiempo.</li></ul>
+    <h4 class="an-h2">Lo que más pesa para sentir que la Cámara es un excelente lugar</h4>
+    <p>Miramos qué afirmaciones se parecen más a pensar que la Cámara es un excelente lugar para trabajar. Los resultados son claros: pesa más lo emocional y cultural que lo logístico.</p>
+    <p>El orgullo, las ganas de quedarse, el equilibrio entre vida personal y trabajo, sentirse incluido, compartir valores y aprender son lo que más pesa. En cambio, saber los resultados esperados, contar con herramientas o enterarse de los cambios casi no cambian la percepción general. ¿Qué significa esto? Que la información y el entorno funcionan como la &quot;higiene&quot; del clima: no crean compromiso por sí solos, pero si fallan desgastan el día a día y pueden erosionar lo que sí lo crea.</p>
+    <ul class="an-list"><li><b>Una cultura de pertenencia.</b> Orgullo, compañerismo y propósito. Es la identidad de la Cámara y sostiene el compromiso incluso cuando otras condiciones fallan.</li><li><b>Una cultura de cumplimiento con comunicación tardía.</b> Se cumple y se entiende lo que se espera, pero la conversación llega después de las decisiones. Falta pasar de informar a conversar.</li><li><b>Una cultura que valora, pero explica poco.</b> Las personas reciben buenos beneficios, pero no siempre entienden cómo se define su salario. La transparencia es una oportunidad.</li><li><b>Una colaboración que depende del área.</b> Las áreas colaboran muy bien en algunos casos y menos en otros. Falta un estándar común de apoyo entre áreas.</li></ul>
+    <h3 class="an-h">Recomendaciones</h3>
+    <p>Son nueve acciones, tres por cada horizonte. Están pensadas para una organización pequeña-mediana: se pueden hacer con recursos propios, con liderazgo de Gestión Humana y los jefes, y no requieren grandes inversiones.</p>
+    <h4 class="an-h2">Corto plazo (0 a 3 meses): ganar confianza rápido</h4>
+    <div class="table-wrap"><table class="data an-acc"><thead><tr><th>Qué hacer</th><th>Para qué</th><th>Cómo empezar</th><th>Cómo sabremos que funcionó</th></tr></thead><tbody><tr><td><b>1. Comunicar antes de que pase.</b></td><td>Es el ítem más bajo de la encuesta (69,8 puntos).</td><td>Reunión mensual de 15 minutos por área y una hoja de una página: qué cambia, por qué, quién y desde cuándo.</td><td>80 o más puntos en &quot;me entero con anticipación&quot;.</td></tr><tr><td><b>2. Mejorar el entorno de trabajo.</b></td><td>Es la dimensión que más cayó (−4,3).</td><td>Recorrido de 30 minutos por área para elegir 10 mejoras de bajo costo, con responsable y fecha.</td><td>10 mejoras hechas y comentadas con los equipos.</td></tr><tr><td><b>3. Devolver los resultados y acordar tres compromisos por área.</b></td><td>Las personas esperan que su respuesta se traduzca en acción.</td><td>Conversación de una hora por área; empezar por Administrativo.</td><td>Cada área con tres compromisos visibles.</td></tr></tbody></table></div>
+    <h4 class="an-h2">Mediano plazo (3 a 12 meses): construir hábitos</h4>
+    <div class="table-wrap"><table class="data an-acc"><thead><tr><th>Qué hacer</th><th>Para qué</th><th>Cómo empezar</th><th>Cómo sabremos que funcionó</th></tr></thead><tbody><tr><td><b>4. Explicar cómo se define el salario.</b></td><td>La percepción salarial es la única dimensión en amarillo.</td><td>Una página con niveles, rangos y criterios, y una conversación anual con cada persona.</td><td>Percepción salarial de 82 o más.</td></tr><tr><td><b>5. Hacer visible el reconocimiento.</b></td><td>El reconocimiento visible obtiene 78,7 puntos.</td><td>Reconocimiento mensual por equipo, agradecimientos en las reuniones y una conversación positiva por persona cada trimestre.</td><td>Más acuerdo en &quot;hay formas visibles de reconocer&quot;.</td></tr><tr><td><b>6. Medir el pulso cada trimestre.</b></td><td>Permite ver si las acciones funcionan y detectar a tiempo áreas con desgaste.</td><td>Encuesta corta de 8 a 10 afirmaciones, con frases positivas y negativas, y revisión por área.</td><td>Participación de 90% o más y seguimiento en comité.</td></tr></tbody></table></div>
+    <h4 class="an-h2">Largo plazo (12 a 24 meses): consolidar la cultura</h4>
+    <div class="table-wrap"><table class="data an-acc"><thead><tr><th>Qué hacer</th><th>Para qué</th><th>Cómo empezar</th><th>Cómo sabremos que funcionó</th></tr></thead><tbody><tr><td><b>7. Fortalecer el liderazgo conversacional.</b></td><td>Los jefes son quienes hacen real la información, el reconocimiento y el apoyo.</td><td>Ruta de pocas sesiones al año sobre retroalimentación, comunicar cambios y reconocer, con práctica en el trabajo.</td><td>Estilo de dirección de 90 o más.</td></tr><tr><td><b>8. Una propuesta de valor y rutas de carrera.</b></td><td>Los beneficios y el aprendizaje son fortalezas que se pueden potenciar.</td><td>Definir rutas por familia de cargos y comunicar el paquete total de compensación y beneficios.</td><td>Mayor intención de permanecer.</td></tr><tr><td><b>9. Gobierno de la cultura.</b></td><td>Cerrar el ciclo medir, actuar y revisar convierte los resultados en cambios.</td><td>Comité de cultura con representantes de áreas y metas anuales (por ejemplo, índice de 90 o más).</td><td>Medición 2027 con tendencia al alza.</td></tr></tbody></table></div>
+    <h3 class="an-h">Conclusiones</h3>
+    <ul class="an-list"><li>La Cámara tiene un clima satisfactorio y estable, apoyado en una cultura de orgullo, propósito y compromiso. Esa es su mayor ventaja.</li><li>Los frentes por trabajar son concretos y manejables: avisar con tiempo de los cambios, cuidar el entorno, explicar el salario y hacer visible el reconocimiento.</li><li>Lo que más pesa en considerar a la Cámara un excelente lugar es emocional y cultural. Las mejoras prácticas deben ir de la mano con el reconocimiento y el desarrollo.</li><li>Conviene leer el resultado con prudencia: es alto, pero con un componente de optimismo. Lo más valioso es lo que cada área puede conversar y mejorar.</li><li>Con acciones sencillas y constantes, la Cámara puede pasar de un clima satisfactorio a uno excepcional. Affine acompañará ese camino.</li></ul>
+  </article>
+</section>
+<!-- ANALISIS-FIN -->
 
 <section class="section" id="comparativo">
   <div class="section-title-bar">Comparativo 2025–2026 <small>Solo dimensiones con núcleo comparable</small></div>
@@ -153,5 +197,10 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.js"></script>
 <script src="assets/js/datos.js"></script>
 <script src="assets/js/app.js"></script>
+<script>
+  /* Análisis: la lista de afirmaciones con más acuerdo sale de los mismos datos del ranking de ítems */
+  (function () { const a = document.getElementById("anTop"), r = document.getElementById("rankTop");
+    if (a && r) a.innerHTML = r.innerHTML; })();
+</script>
 </body>
 </html>
