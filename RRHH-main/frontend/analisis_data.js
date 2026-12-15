@@ -1171,5 +1171,511 @@ window.ANALISIS_CLIENTES = {
     ]
    }
   ]
+ },
+ "arrow": {
+  "titulo": "Informe de evaluación de desempeño 2026 · ARROW Exploration",
+  "intro": [],
+  "secciones": [
+   {
+    "titulo": "Antes de empezar",
+    "bloques": [
+     {
+      "tipo": "p",
+      "texto": "Equipo de Gerencia y Talento Humano de ARROW Exploration:"
+     },
+     {
+      "tipo": "p",
+      "texto": "El objetivo de realizar una evaluación de desempeño en una Plataforma es pasar de resultados dispersos en archivos a una mirada única, comparable y trazable de las personas que hacen posible la operación. Este informe cuenta qué encontramos, qué significa y qué se puede hacer con ello."
+     },
+     {
+      "tipo": "p",
+      "texto": "Lo primero que queremos decir es que los resultados hablan bien de la evaluación. Distinguen entre personas, áreas y niveles, sin que todos queden arriba. Se confirman entre sí: quienes cumplen mejor sus objetivos también muestran mejores competencias. Y señalan con claridad dónde enfocar el esfuerzo. Eso es lo que se espera de una buena evaluación: que sirva para decidir."
+     },
+     {
+      "tipo": "p",
+      "texto": "Lo segundo es una invitación a los líderes de la compañía. Los gerentes de ARROW obtienen los mejores resultados de toda la evaluación, lo que da legitimidad al ejercicio y los pone en el mejor lugar para liderar lo que sigue. La evaluación les entrega, por primera vez, un mapa de sus equipos para conversar, reconocer y desarrollar."
+     },
+     {
+      "tipo": "p",
+      "texto": "Les proponemos leer estos resultados como una herramienta de gestión y no como un juicio. Al final encontrarán nueve acciones, organizadas en el tiempo, para que cada una prepare a la siguiente."
+     }
+    ]
+   },
+   {
+    "titulo": "Cómo leer este informe",
+    "bloques": [
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Los resultados se expresan en porcentaje (de 0 a 100) y combinan objetivos (50%) y competencias (50%). Los objetivos se basan en incidentes críticos comunes para toda la compañía."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "El mapa de talento (9 casillas) cruza desempeño (objetivos) y potencial (competencias). Se considera alto un puntaje desde 84,1%."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Los términos técnicos están explicados en el anexo. Por confidencialidad, no se presentan resultados de áreas con menos de 5 personas como conclusiones."
+     }
+    ]
+   },
+   {
+    "titulo": "Cinco mensajes para recordar",
+    "bloques": [
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La evaluación cubrió a 41 de 42 personas (98%) y arroja una nota final de 81,9%: 85,8% en objetivos y 78,0% en competencias."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Los resultados diferencian",
+      "texto": "van de 66% a 96% y las personas se reparten en tres casillas del mapa de talento (29% Estrella, 29% Pilar y 41% Core). No hay un techo que impida distinguir."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Los datos se confirman entre sí: quien cumple más objetivos muestra más competencias (relación de 0,87 en una escala de 0 a 1)."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Los gerentes obtienen los mejores resultados (91,7%), y hay talento destacado en todos los niveles: tres de las doce personas Estrella son técnicos o de apoyo."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Las prioridades son claras",
+      "texto": "Desarrollo de personas y equipos (69,1%, la competencia más baja) y el área HSEQ, que concentra 11 de las 17 personas en Core."
+     }
+    ]
+   },
+   {
+    "titulo": "Lo que hace diferente a esta evaluación",
+    "bloques": [
+     {
+      "tipo": "p",
+      "texto": "Más allá de los números, esta evaluación cambia la manera de gestionar el talento en ARROW. Estos son los rasgos que la distinguen:"
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Un lenguaje común",
+      "texto": "Todas las personas fueron evaluadas con los mismos incidentes críticos como base de sus objetivos, y con competencias organizacionales y de liderazgo. Eso permite comparar áreas y niveles con la misma vara."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Trazabilidad",
+      "texto": "Las calificaciones quedan registradas, ordenadas y disponibles por persona, por área y por nivel. Cualquier lectura puede volver a revisarse."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Un mapa de talento inmediato",
+      "texto": "El cruce de desempeño y potencial se calcula de forma automática, y muestra de un vistazo quién sobresale, quién cumple pero necesita desarrollar conductas y dónde hay retos de ambas cosas."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Información para líderes",
+      "texto": "Cada gerente puede recibir el panorama de su equipo y priorizar sus conversaciones. Es una herramienta pensada para liderar, no solo para reportar."
+     },
+     {
+      "tipo": "sub",
+      "texto": "Indicadores"
+     },
+     {
+      "tipo": "p",
+      "texto": "El mapa de talento tiene movimiento: tres de las casillas están pobladas y ninguna concentra a la mayoría de las personas. Eso permite priorizar. La distribución de la nota final es amplia (rango de 66,0% a 95,7%) y 8 personas superan el 90%, mientras 5 están por debajo de 70%."
+     },
+     {
+      "tipo": "p",
+      "texto": "Las diferencias de indicadores entre áreas son claras y no son producto del azar: entre las cuatro áreas con más de 5 personas (Country, Producción, Finanzas y HSEQ) los resultados cambian de forma significativa. Country y Producción están por encima de 87%; HSEQ queda en 71,1%, 14,8 puntos por debajo del resto de la compañía."
+     },
+     {
+      "tipo": "sub",
+      "texto": "Competencias"
+     },
+     {
+      "tipo": "p",
+      "texto": "Las competencias organizacionales están muy parejas (entre 77,9% y 80,5%), con trabajo en equipo y planeación y organización a la cabeza. Las competencias de liderazgo muestran un contraste: visión del negocio está en 78,5%, pero desarrollo de personas y equipos baja a 69,1%, unos 10 puntos por debajo del promedio de las demás. Es la brecha más clara de la compañía y la de mayor retorno si se atiende."
+     },
+     {
+      "tipo": "sub",
+      "texto": "Resultados por nivel del cargo"
+     },
+     {
+      "tipo": "p",
+      "texto": "Los gerentes obtienen la nota más alta (91,7% frente a 80,5% del resto, diferencia significativa). El talento destacado aparece en todos los niveles: tres Estrella son gerentes, tres supervisores, tres técnicos o de apoyo, dos profesionales y una persona de coordinación. Esto indica que la evaluación reconoce el desempeño por mérito y no por jerarquía."
+     },
+     {
+      "tipo": "p",
+      "texto": "Al comparar cargos de un mismo nivel, la brecha de HSEQ se mantiene: los supervisores de HSEQ promedian 73,1% frente a 88,0% de los supervisores de Producción, y los profesionales de HSEQ 67,1% frente a 83,8% en Producción y 82,6% en Finanzas. No se explica, por tanto, por tener más o menos cargos de un nivel."
+     },
+     {
+      "tipo": "p",
+      "texto": "A continuación se presentan las interpretaciones de los patrones para entender qué hay detrás de los números."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Áreas ejemplares",
+      "texto": "Country, Producción y Corporativo muestran un círculo virtuoso: objetivos altos (91% a 100%) y competencias de buen nivel. Son el referente interno de cómo luce un equipo que cumple y se comporta como se espera."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Pilar: cumplir bien, crecer en conducta",
+      "texto": "Cumplen muy bien sus objetivos pero tienen competencias en desarrollo (79% de promedio). Seis de las doce personas Pilar son de Producción. Para ellas, la formación en conductas, más que los objetivos, es la palanca: con apoyo pueden pasar a Estrella."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Core: concentrado en HSEQ y Seguridad",
+      "texto": "Es la casilla con más oportunidad (promedio de 76,1% en objetivos y 68,6% en competencias). Trece de las diecisiete personas Core son de HSEQ y Seguridad, áreas donde la seguridad y el cuidado integral son parte del negocio. Hay tres lecturas posibles que conviene validar juntas: objetivos más exigentes en estas áreas, criterios de calificación más rigurosos o brechas reales por cerrar. La plataforma permite abrir esa conversación con datos."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Liderazgo: la brecha más clara",
+      "texto": "Desarrollo de personas y equipos (69,1%) es la competencia más baja. Es común que, en compañías técnicas, los mejores especialistas lleguen a liderar equipos antes de desarrollar habilidades de conducción. Esta brecha es una oportunidad para fortalecer el liderazgo en toda la línea de coordinación y supervisión."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Finanzas: diversidad de resultados",
+      "texto": "Las personas en Finanzas (83,2%) se reparten entre las tres casillas, lo que muestra heterogeneidad dentro del área y espacio para conversaciones individuales."
+     },
+     {
+      "tipo": "vineta",
+      "lead": "Una evaluación por cerrar",
+      "texto": "Hay una evaluación pendiente (competencias de 95,2%, sin calificación de objetivos). Completarla pondrá al 100% de las personas en el mapa."
+     },
+     {
+      "tipo": "sub",
+      "texto": "El valor que ya entrega el proyecto"
+     },
+     {
+      "tipo": "p",
+      "texto": "La evaluación no solo midió: ya produce información que antes no estaba disponible. Este es el balance de lo que logra:"
+     },
+     {
+      "tipo": "tabla",
+      "encabezado": [
+       "Lo que ya logra la evaluación",
+       "La evidencia"
+      ],
+      "filas": [
+       [
+        "Distingue entre personas, áreas y niveles.",
+        "Nota final entre 66,0% y 95,7%; 3 casillas pobladas; diferencias claras entre áreas."
+       ],
+       [
+        "Es coherente: dos mediciones cuentan la misma historia.",
+        "Relación de 0,87 entre objetivos y competencias."
+       ],
+       [
+        "Reconoce el mérito en todos los niveles.",
+        "Tres Estrella son técnicos o de apoyo; tres son supervisores; tres, gerentes."
+       ],
+       [
+        "Valida el liderazgo de la gerencia.",
+        "Gerencia 91,7% frente a 80,5% del resto."
+       ],
+       [
+        "Señala con precisión dónde actuar.",
+        "Desarrollo de personas y equipos (69,1%) y HSEQ y Seguridad (13 de las 17 personas Core)."
+       ],
+       [
+        "Identifica a quién desarrollar y a quién proyectar.",
+        "24 personas en talento clave (59%), 12 en Pilar con competencias por fortalecer."
+       ],
+       [
+        "Da un punto de partida para medir el progreso.",
+        "Línea base 2026 por persona, área, nivel y competencia."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Recomendaciones",
+    "bloques": [
+     {
+      "tipo": "p",
+      "texto": "Proponemos nueve acciones, tres por horizonte, pensadas para una organización de tamaño pequeño-mediano: usan recursos propios, se lideran desde Talento Humano con apoyo de los gerentes y cada una prepara la siguiente."
+     },
+     {
+      "tipo": "sub",
+      "texto": "Corto plazo (0 a 3 meses): convertir los resultados en conversación"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 1",
+      "accion": "Sesión de devolución con gerentes y directores.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Sesión de devolución con gerentes y directores."
+       ],
+       [
+        "Para qué",
+        "Que quienes lideran vean el panorama de su equipo y se apropien de los resultados."
+       ],
+       [
+        "Cómo empezar",
+        "Reunión de 90 minutos: resultados globales, mapa por área y dos acciones por gerente."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Cada gerente con dos compromisos escritos."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 2",
+      "accion": "Retroalimentación individual a las 41 personas.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Retroalimentación individual a las 41 personas."
+       ],
+       [
+        "Para qué",
+        "La evaluación genera valor cuando cada persona sabe qué hizo bien y qué desarrollar."
+       ],
+       [
+        "Cómo empezar",
+        "Conversaciones de 30 a 45 minutos con una guía de tres preguntas; empezar por las personas en Core y Pilar."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "100% de las personas con retroalimentación; plan de acción a 90 días."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Corto plazo",
+      "tiempo": "0 a 3 meses",
+      "titulo": "Acción 3",
+      "accion": "Calibración con HSEQ y Seguridad, y cierre de la evaluación pendiente.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Calibración con HSEQ y Seguridad, y cierre de la evaluación pendiente."
+       ],
+       [
+        "Para qué",
+        "Entender si la diferencia de 14,8 puntos es de exigencia de objetivos, de criterio de calificación o de desempeño real."
+       ],
+       [
+        "Cómo empezar",
+        "Mesa de 2 horas con Talento Humano, gerencia y jefes de HSEQ y Seguridad; revisar objetivos y ejemplos de calificación; cerrar la evaluación faltante."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Criterios acordados y 42 de 42 personas en el mapa."
+       ]
+      ]
+     },
+     {
+      "tipo": "sub",
+      "texto": "Mediano plazo (3 a 12 meses): desarrollar capacidades"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 4",
+      "accion": "Programa \"Líderes que desarrollan personas\".",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Programa \"Líderes que desarrollan personas\"."
+       ],
+       [
+        "Para qué",
+        "Cerrar la brecha más clara: desarrollo de personas y equipos (69,1%)."
+       ],
+       [
+        "Cómo empezar",
+        "Cuatro sesiones breves para coordinadores y supervisores, con casos reales y mentoría de los gerentes con mejores resultados."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Competencia en 75% o más en la próxima medición."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 5",
+      "accion": "Planes de desarrollo para Pilar y Core.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Planes de desarrollo para Pilar y Core."
+       ],
+       [
+        "Para qué",
+        "Convertir a 12 Pilar en Estrella y mejorar a los 17 Core."
+       ],
+       [
+        "Cómo empezar",
+        "Planes de una página con 2 competencias foco, mentoría Estrella-Pilar y microformación mensual con recursos propios."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Más personas pasan a Estrella; menos personas en Core."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Mediano plazo",
+      "tiempo": "3 a 12 meses",
+      "titulo": "Acción 6",
+      "accion": "Seguimiento trimestral de objetivos y una revisión de competencias a mitad de año.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Seguimiento trimestral de objetivos y una revisión de competencias a mitad de año."
+       ],
+       [
+        "Para qué",
+        "Mantener la conversación viva y detectar a tiempo desvíos."
+       ],
+       [
+        "Cómo empezar",
+        "Cargar avances en la plataforma y revisar los resultados por área en el comité de gerencia."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Tablero trimestral por área con reunión de seguimiento."
+       ]
+      ]
+     },
+     {
+      "tipo": "sub",
+      "texto": "Largo plazo (12 a 24 meses): consolidar la gestión del talento"
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 7",
+      "accion": "Segunda evaluación anual comparable.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Segunda evaluación anual comparable."
+       ],
+       [
+        "Para qué",
+        "Medir el avance frente a la línea base 2026."
+       ],
+       [
+        "Cómo empezar",
+        "Usar los mismos incidentes críticos y competencias, ajustando objetivos con lo aprendido."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Mejora en la nota global y en las brechas identificadas."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 8",
+      "accion": "Rutas de carrera y plan de sucesión para cargos críticos.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Rutas de carrera y plan de sucesión para cargos críticos."
+       ],
+       [
+        "Para qué",
+        "Retener y proyectar el talento clave (24 personas)."
+       ],
+       [
+        "Cómo empezar",
+        "Mapear 8 a 10 cargos críticos de Producción, Country, Finanzas y HSEQ, con 2 candidatos cada uno."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Cargos críticos con sucesores identificados."
+       ]
+      ]
+     },
+     {
+      "tipo": "accion",
+      "plazo": "Largo plazo",
+      "tiempo": "12 a 24 meses",
+      "titulo": "Acción 9",
+      "accion": "Ciclo anual de gestión del talento.",
+      "evidencia": "",
+      "campos": [
+       [
+        "Qué hacer",
+        "Ciclo anual de gestión del talento."
+       ],
+       [
+        "Para qué",
+        "Que la evaluación guíe formación, reconocimiento y promoción."
+       ],
+       [
+        "Cómo empezar",
+        "Comité anual de talento y calendario: evaluación, calibración, retroalimentación, plan y seguimiento."
+       ],
+       [
+        "Cómo sabremos que funcionó",
+        "Decisiones de talento sustentadas en datos."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Conclusiones",
+    "bloques": [
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La primera evaluación de ARROW en plataforma cumple su propósito: distingue, se confirma a sí misma y señala dónde actuar. Con 81,9% de nota final y resultados entre 66% y 96%, la compañía tiene un punto de partida claro."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "La gerencia lidera con el ejemplo: obtiene los mejores resultados (91,7%). Esto fortalece su papel para conducir los cambios que siguen y da credibilidad a la evaluación."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "El talento está en todos los niveles: hay Estrella entre gerentes, supervisores, profesionales y personal técnico y de apoyo. La evaluación reconoce el mérito."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Las prioridades están a la vista: desarrollar a las personas y los equipos (69,1%), entender y acompañar a HSEQ y Seguridad, y llevar a los 12 Pilar a Estrella con desarrollo de competencias."
+     },
+     {
+      "tipo": "vineta",
+      "lead": null,
+      "texto": "Lo que viene es una gestión: retroalimentar, calibrar, desarrollar y repetir la medición. Con acciones sencillas y constantes, ARROW puede convertir estos resultados en una ventaja. Affine acompañará esa ruta."
+     }
+    ]
+   }
+  ]
  }
 };

@@ -23,6 +23,8 @@
     font-family:var(--display);font-size:14.5px;font-weight:600;padding:7px 12px;border-radius:6px;
     text-decoration:none;white-space:nowrap;flex:0 0 auto;}
   .nav-back:hover{background:rgba(255,255,255,.2);}
+  .nav-pdf{cursor:pointer;background:var(--amber) !important;border-color:var(--amber) !important;color:#0A2443 !important;}
+  .nav-pdf:disabled{opacity:.6;cursor:wait;}
   @media(max-width:1520px){ .nav-affine span{display:none;} nav.topnav ul a{padding:8px 6px;} }
   .an{max-width:980px;font-size:15.5px;line-height:1.65;}
   .an p{margin:0 0 14px;} .an .an-saludo{font-weight:600;color:var(--navy);margin-top:4px;}
@@ -41,6 +43,7 @@
 
 <nav class="topnav" aria-label="Secciones del reporte">
   <a class="nav-back" href="../dashboard.html">← Dashboard</a>
+  <button class="nav-back nav-pdf" id="btnPdf" type="button" title="Descargar el reporte completo en PDF">⤓ PDF</button>
   <div class="nav-brand"><span class="wordmark">Cámara de Comercio <b>de Pereira</b></span></div>
   <ul>
     <li><a href="#analisis">Análisis</a></li>
@@ -178,9 +181,9 @@
       <h3 class="card-h" style="margin-top:16px">Calidad de cada control</h3><table class="data compact" id="ctrlTable"></table></div>
     <div class="card"><h3 class="card-h">Confiabilidad por dimensión</h3><table class="data compact" id="relTable"></table><p class="mini" id="relNote"></p></div>
   </div>
-  <h3 class="card-h" style="margin:22px 0 10px">Detalle por encuesta</h3>
-  <div class="filters"><label for="depFilter">Mostrar</label><select id="depFilter"><option value="all">Todas</option><option value="Excluida">Excluidas</option><option value="Válida (marcada)">Válidas con 1 alerta</option></select></div>
-  <div class="table-wrap" style="max-height:480px"><table class="data compact" id="depTable"></table></div>
+  <h3 class="card-h" style="margin:22px 0 10px" data-pdf="omitir">Detalle por encuesta</h3>
+  <div class="filters" data-pdf="omitir"><label for="depFilter">Mostrar</label><select id="depFilter"><option value="all">Todas</option><option value="Excluida">Excluidas</option><option value="Válida (marcada)">Válidas con 1 alerta</option></select></div>
+  <div class="table-wrap" style="max-height:480px" data-pdf="omitir"><table class="data compact" id="depTable"></table></div>
 </section>
 
 <div class="footer-band">
@@ -197,6 +200,9 @@
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.js"></script>
 <script src="assets/js/datos.js"></script>
 <script src="assets/js/app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="assets/js/pdf.js"></script>
 <script>
   /* Análisis: la lista de afirmaciones con más acuerdo sale de los mismos datos del ranking de ítems */
   (function () { const a = document.getElementById("anTop"), r = document.getElementById("rankTop");

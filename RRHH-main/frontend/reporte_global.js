@@ -455,21 +455,36 @@ const ReporteGlobal = (() => {
           otras.forEach(l => { if (salto(LH2)) { d.setFont("helvetica","normal"); d.setFontSize(7.6); tcol(d, C.text); } d.text(l, PX + ind, y); y += LH2; });
           y += 1.6;
         } else if (b.tipo === "tabla") {
-          /* Tabla de dos columnas: indicador | resultado */
-          const c1 = TW * 0.58, rh = 5.6;
-          salto(rh * (b.filas.length + 1) + 2);
-          fill(d, C.surf2); d.rect(PX, y - 1, TW, rh, "F");
-          d.setFont("helvetica","bold"); d.setFontSize(6.4); tcol(d, C.muted);
-          d.text((b.encabezado[0] || "").toUpperCase(), PX + 3, y + 2.8);
-          d.text((b.encabezado[1] || "").toUpperCase(), PX + TW - 3, y + 2.8, { align:"right" });
-          y += rh;
-          b.filas.forEach((f, i) => {
-            if (i % 2) { fill(d, C.surface); d.rect(PX, y - 1, TW, rh, "F"); }
-            d.setFont("helvetica","normal"); d.setFontSize(7.4); tcol(d, C.text);
-            d.text(fit(d, f[0], c1 - 6), PX + 3, y + 2.8);
-            d.setFont("helvetica","bold"); tcol(d, C.ink);
-            d.text(fit(d, f[1], TW - c1 - 6), PX + TW - 3, y + 2.8, { align:"right" });
+          /* Tabla de dos columnas: indicador | resultado. Si algún resultado es un texto largo, las dos
+             columnas se ajustan en varias líneas (la segunda alineada a la izquierda). */
+          d.setFontSize(7.4);
+          const largo = b.filas.some(f => d.getTextWidth(f[1] || "") > TW * 0.42 - 6);
+          const c1 = largo ? TW * 0.42 : TW * 0.58, rh = 5.6, lh = 3.3;
+          const filasL = b.filas.map(f => largo
+            ? [d.splitTextToSize(f[0] || "", c1 - 6), (d.setFont("helvetica","bold"), d.splitTextToSize(f[1] || "", TW - c1 - 6))]
+            : [[fit(d, f[0], c1 - 6)], [fit(d, f[1], TW - c1 - 6)]]);
+          d.setFont("helvetica","normal");
+          const altos = filasL.map(([a, c]) => Math.max(rh, Math.max(a.length, c.length) * lh + 2.4));
+          salto(rh + altos.slice(0, 3).reduce((t, h) => t + h, 0) + 2);
+          const cab = () => {
+            fill(d, C.surf2); d.rect(PX, y - 1, TW, rh, "F");
+            d.setFont("helvetica","bold"); d.setFontSize(6.4); tcol(d, C.muted);
+            d.text((b.encabezado[0] || "").toUpperCase(), PX + 3, y + 2.8);
+            if (largo) d.text((b.encabezado[1] || "").toUpperCase(), PX + c1 + 3, y + 2.8);
+            else d.text((b.encabezado[1] || "").toUpperCase(), PX + TW - 3, y + 2.8, { align:"right" });
             y += rh;
+          };
+          cab();
+          filasL.forEach(([a, c], i) => {
+            const h = altos[i];
+            if (salto(h)) cab();
+            if (i % 2) { fill(d, C.surface); d.rect(PX, y - 1, TW, h, "F"); }
+            d.setFont("helvetica","normal"); d.setFontSize(7.4); tcol(d, C.text);
+            a.forEach((l, k) => d.text(l, PX + 3, y + 2.8 + k * lh));
+            d.setFont("helvetica","bold"); tcol(d, C.ink);
+            if (largo) c.forEach((l, k) => d.text(l, PX + c1 + 3, y + 2.8 + k * lh));
+            else d.text(c[0], PX + TW - 3, y + 2.8, { align:"right" });
+            y += h;
           });
           d.setDrawColor(...C.border); d.setLineWidth(0.3); d.line(PX, y - 1, PX + TW, y - 1);
           y += 4;

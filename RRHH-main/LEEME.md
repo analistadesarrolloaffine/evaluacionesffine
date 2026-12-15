@@ -178,6 +178,10 @@ Datos en `frontend/ccp_data.js` (window.EVAL_CCP), generados con `build_ccp.py` 
   (Informe_Clima_Organizacional_CCP_2026_v2_1.docx), insertada con `analisis_clima_ccp.py` entre los
   marcadores ANALISIS-INICIO / ANALISIS-FIN. La lista de afirmaciones con mayor acuerdo, que el Word dejó
   vacía, muestra las 5 fortalezas de los datos de la encuesta.
+  Botón "⤓ PDF" en el menú (assets/js/pdf.js, html2canvas 1.4.1 + jsPDF 2.5.1 desde cdnjs): arma un PDF A4
+  con la portada, todas las secciones (en el estado de pestañas y filtros que esté en pantalla) y el pie,
+  sin partir párrafos ni tarjetas, siempre en tema claro. El "Detalle por encuesta" de Calidad de datos no
+  se incluye (data-pdf="omitir"). Pesa unos 7 MB y tarda unos 15 segundos.
 - Informe global: análisis de "Informe_Cliente_CCP_Desempeno_2026.docx" (11-12-2026) en `analisis_data.js`
   clave `ccp`, convertido con `analisis_ccp.py`. El Word calculaba la nota final con 40% ind. + 60% comp.;
   el cliente confirmó 60% ind. + 40% comp., así que se corrigieron las cifras que dependen de ella:
@@ -245,5 +249,12 @@ y `actionsfeedbackarrow.xlsx`. Logo `assets/arrow-logo.png`, color #0f4a5e.
   autoevaluación y su jefe es Ricardo Hurtado (objetivos 91,5 → 74,0; competencias 64,9 → 58,0; pasa de
   Pilar a Core). Regla general: si EVALUADOR = EVALUADO, es autoevaluación.
 - Redondeo a un decimal "de calculadora" (0,05 sube), igual que ROUND de Oracle.
+- Informe global: análisis de "Informe_ARROW_Evaluacion_Desempeno_2026.docx" (15-12-2026) en
+  `analisis_data.js` clave `arrow`, con `analisis_arrow.py`. El Word se escribió antes de corregir a Holman
+  Orjuela; se actualizaron las cifras afectadas (25 cambios, lista en el script): nota 82,2 → 81,9%;
+  Pilar 13 → 12 y Core 16 → 17; HSEQ 72,2 → 71,1% (brecha 13,6 → 14,8 puntos); bajo 70%: 4 → 5; relación
+  0,81 → 0,87; Desarrollo de personas 69,3 → 69,1%; gerentes 91,6 / 80,9 → 91,7 / 80,5; profesionales
+  HSEQ 70,1 → 67,1%; talento clave 25 → 24, entre otras. Las tablas de 2 columnas del análisis ahora
+  ajustan el texto largo en varias líneas.
 - `resultado_por_persona_arrow.sql`: consulta Oracle que reproduce el resultado por persona (cambiar
   <ORIGEN_EVALUACION> por la tabla o vista de la evaluación).
