@@ -75,6 +75,13 @@ PERS = {}
 for ced, g in arb.groupby("ced"):
     w = g.groupby("r").pct.sum().to_dict()
     PERS[ced] = dict(ced=ced, emp=g.emp.iloc[0], area=area_limpia(g.area.iloc[0]), tipo=g.tipo.iloc[0], pesos=w, nn=g.nn.iloc[0])
+# Personas que no están en ningún árbol: datos dados por el cliente (16-12-2026)
+#  · Pamela Marcela Carreño Salazar, Consultor de Selección: CC 1118294713, la evalúa Evelin Velásquez (Directora de
+#    Gestión Humana de Proservis) → Proservis · Selección y Contratación, evaluación 180° (Auto 20 · Evaluador 80).
+MANUAL = {"1118294713": dict(ced="1118294713", emp="PROSERVIS", area="Selección y Contratación", tipo="180",
+                             pesos={"auto": 20, "jefe": 80}, nn=norm("PAMELA MARCELA CARRENO SALAZAR"))}
+for k_, v_ in MANUAL.items():
+    PERS.setdefault(k_, v_)
 POR_NOMBRE = {}
 for ced, p in PERS.items():
     POR_NOMBRE.setdefault(p["nn"], []).append(ced)

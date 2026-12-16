@@ -6885,13 +6885,13 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "348358",
+   "CC": "1118294713",
    "ID_PLATAFORMA": "348358",
    "NOMBRE": "Pamela Marcela Carreno Salazar",
    "CARGO": "CONSULTOR DE SELECCION",
-   "EMPRESA": "SIN EMPRESA",
-   "AREA": "Sin área en el árbol",
-   "TIPO_EVAL": "",
+   "EMPRESA": "PROSERVIS",
+   "AREA": "Selección y Contratación",
+   "TIPO_EVAL": "180°",
    "JEFE": "Evelin Juranny Velasquez Ardila",
    "COMP_AUTO": 3.75,
    "COMP_JEFE": 3.64,

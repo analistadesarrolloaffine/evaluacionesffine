@@ -215,8 +215,9 @@ y los árboles `ARBOL_DE_EVALUACION2025 - PT 4` y `- AFFINE 2`. Logos: `assets/p
   - AFFINE 2, con la cédula real) y, para quien no esté en ellos, los anteriores. Cuando la plataforma trae
   el número de contrato en lugar de la cédula (11 personas: 10 de Affine y Darly Balanta), se cruza por
   nombre y en el programa, los informes y el Excel se muestra la cédula del árbol (CC); el código de la
-  plataforma queda en ID_PLATAFORMA. Pamela Carreño (348358) sigue sin árbol.
-  Pamela Marcela Carreño Salazar no está en ningún árbol: queda "SIN EMPRESA" (solo se ve en "Ambas").
+  plataforma queda en ID_PLATAFORMA. Pamela Carreño (código 348358) no está en ningún árbol: el cliente dio su
+  cédula 1118294713 y se ubica en Proservis · Selección y Contratación (la evalúa la Directora de Gestión
+  Humana), 180° con Auto 20 · Evaluador 80 (diccionario MANUAL en build_pt.py).
 - Incompletos (fuera del 9-Box, con el motivo en "sin evaluación completa" y en el informe global): quien
   no tiene autoevaluación, evaluación del jefe o, si el árbol la pide, la del equipo, en Competencias o en
   Valores (campo MOTIVO_INCOMPLETO). Al 11-12-2026 son 18: 9 sin autoevaluación, 8 sin jefe y Alexandra
