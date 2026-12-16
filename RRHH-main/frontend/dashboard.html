@@ -336,6 +336,7 @@ body, body * { font-variant-numeric: tabular-nums; }
     <select id="filtro-cargo" onchange="renderDashboard()">
       <option value="">Todos los cargos</option>
     </select>
+    <input id="filtro-buscar" type="search" placeholder="Buscar nombre o cédula" autocomplete="off" oninput="renderDashboard(); actualizarContadorPDF()" style="padding:6px 10px;border:1px solid var(--border, #dfe5ec);border-radius:6px;font:inherit;font-size:12px;min-width:180px;background:var(--surface, #fff);color:inherit">
   </div>
 
   <div class="section-label">Resumen general</div>
@@ -385,6 +386,10 @@ body, body * { font-variant-numeric: tabular-nums; }
       <div class="pdf-divider"></div>
       <div class="pdf-btn-group">
         <span class="pdf-group-label">Reporte individual</span>
+        <input id="pdf-buscar" type="search" class="pdf-select" placeholder="Buscar nombre o cédula…" autocomplete="off" style="margin-bottom:6px"
+               oninput="const q=coincideBusqueda(this.value), sel=document.getElementById('pdf-select-emp');
+                        [...sel.options].forEach(o=>{ if(o.value){ const e=todosEmpleados.find(x=>x.CC===o.value); o.hidden=!(e&&q(e)); } });
+                        const v=[...sel.options].filter(o=>o.value&&!o.hidden); if(v.length===1) sel.value=v[0].value;">
         <select id="pdf-select-emp" class="pdf-select"><option value="">— Seleccionar empleado —</option></select>
         <button class="btn-pdf-individual" id="btn-pdf-ind" onclick="descargarIndividual()">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="13" height="13"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -495,7 +500,8 @@ function avg(arr) { return arr.length ? arr.reduce((a,b)=>a+b,0)/arr.length : 0;
 function filtrados() {
   const area  = document.getElementById("filtro-area").value;
   const cargo = document.getElementById("filtro-cargo").value;
-  return todosEmpleados.filter(e => (!area || e.AREA===area) && (!cargo || e.CARGO===cargo));
+  const q = coincideBusqueda(document.getElementById("filtro-buscar").value);
+  return todosEmpleados.filter(e => (!area || e.AREA===area) && (!cargo || e.CARGO===cargo) && q(e));
 }
 function areas() {
   return [...new Set(todosEmpleados.map(e=>e.AREA).filter(Boolean))].sort();
@@ -997,7 +1003,7 @@ function poblarSelectPDF() {
   todosEmpleados.forEach(e => {
     const o = document.createElement("option");
     o.value = e.CC;
-    o.textContent = `${e.NOMBRE} · ${e.CARGO}`;
+    o.textContent = `${e.NOMBRE} · CC ${e.CC} · ${e.CARGO}`;
     sel.appendChild(o);
   });
 }
@@ -1038,7 +1044,8 @@ function descargarExcel() {
   const lista = filtrados();
   const area  = document.getElementById("filtro-area").value;
   const cargo = document.getElementById("filtro-cargo").value;
-  const pend = (window.PENDIENTES || []).filter(e => (!area || e.AREA === area) && (!cargo || e.CARGO === cargo));
+  const qb = coincideBusqueda(document.getElementById("filtro-buscar").value);
+  const pend = (window.PENDIENTES || []).filter(e => (!area || e.AREA === area) && (!cargo || e.CARGO === cargo) && qb(e));
   const filtro = [area, cargo].filter(Boolean).join(" · ");
   const session = getSession();
   ReporteExcel.generar(lista, { pendientes: pend, empresa: session?.empresa || "Empresa", medicion: session?.medicion || "", filtro });
@@ -1050,7 +1057,8 @@ function descargarGlobal() {
   const area  = document.getElementById("filtro-area").value;
   const cargo = document.getElementById("filtro-cargo").value;
   const filtro = [area && `Área ${area}`, cargo && `Cargo ${cargo}`].filter(Boolean).join(" · ");
-  const pend = (window.PENDIENTES || []).filter(e => (!area || e.AREA === area) && (!cargo || e.CARGO === cargo));
+  const qb = coincideBusqueda(document.getElementById("filtro-buscar").value);
+  const pend = (window.PENDIENTES || []).filter(e => (!area || e.AREA === area) && (!cargo || e.CARGO === cargo) && qb(e));
   const btn = document.getElementById("btn-pdf-global");
   btn.disabled = true;
   setTimeout(() => {

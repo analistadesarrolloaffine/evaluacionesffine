@@ -278,6 +278,7 @@ body, body * { font-variant-numeric: tabular-nums; }
       <span id="empresa-switch" style="display:contents"></span>
       <select id="filtro-area" onchange="filtrar()"><option value="">Todas las áreas</option></select>
       <select id="filtro-cargo" onchange="filtrar()"><option value="">Todos los cargos</option></select>
+      <input id="filtro-buscar" type="search" placeholder="Buscar nombre o cédula" autocomplete="off" oninput="filtrar()" style="padding:6px 10px;border:1px solid var(--border, #dfe5ec);border-radius:6px;font:inherit;font-size:12px;min-width:180px;background:var(--surface, #fff);color:inherit">
     </div>
     <button class="btn-pend" id="btn-pend" style="display:none" onclick="event.stopPropagation();togglePendientes()"></button>
     <a href="dashboard.html" class="btn-dashboard">
@@ -908,7 +909,8 @@ function refreshHL() {
 function filtrar() {
   const area=document.getElementById("filtro-area").value;
   const cargo=document.getElementById("filtro-cargo").value;
-  empleadosFiltrados=todosEmpleados.filter(e=>(!area||e.AREA===area)&&(!cargo||e.CARGO===cargo));
+  const q=coincideBusqueda(document.getElementById("filtro-buscar").value);
+  empleadosFiltrados=todosEmpleados.filter(e=>(!area||e.AREA===area)&&(!cargo||e.CARGO===cargo)&&q(e));
   activeCC=null; activeStackKey=null; activeQuadrant=null;
   tooltipFijo=false; tooltipEl._cc=null; hideTooltip();
   stackFijo=false; hideStack();

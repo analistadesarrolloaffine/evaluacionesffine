@@ -9,7 +9,8 @@ Reglas (cliente, 11-12-2026):
   Si un rol no tiene calificaciones, su peso se reparte proporcionalmente entre los que sí tienen.
 - Incompleto (fuera del 9-Box) si falta la autoevaluación, la evaluación del jefe o, cuando el árbol lo
   pide, la del equipo, en Competencias o en Valores.
-- Empresa y área: del árbol de cada empresa (Affine se cruza por nombre porque la plataforma usa códigos).
+- Empresa y área: del árbol de cada empresa, cruzando por cédula y, si la plataforma trae el número de
+  contrato en lugar de la cédula, por nombre. El documento que se muestra (CC) es siempre la cédula del árbol.
 """
 import json, re, unicodedata, warnings
 import pandas as pd
@@ -37,17 +38,22 @@ ROLMAP = {"AUTOEVALUACION": "auto", "AUTOEVALUADOR": "auto", "EVALUADOR": "jefe"
 # ── Árboles ──
 cols = ["ced", "nombre", "cargo", "area", "ced_ev", "nom_ev", "nivel", "rol", "pct"]
 arb = []
-for emp, f in [("PROSERVIS", "arbol_pt.xlsx"), ("AFFINE", "arbol_affine.xlsx")]:
+# Árboles: versión 2 (16-12-2026, traen la cédula real de cada persona) y, para quien no esté en ella,
+# la versión anterior (PT 4 / AFFINE 2 del 11-12-2026), que tiene a más personas de Proservis.
+for ver, emp, f in [(2, "PROSERVIS", "v2/arbol_pt.xlsx"), (2, "AFFINE", "v2/arbol_affine.xlsx"),
+                    (1, "PROSERVIS", "arbol_pt.xlsx"), (1, "AFFINE", "arbol_affine.xlsx")]:
     for sh in ["EVALUACION 180", "EVALUACION 360"]:
         x = pd.read_excel(SRC + f, sheet_name=sh, header=None, dtype=str)
         if x.shape[1] == 10:            # la hoja 360 de Proservis trae además el correo
             x = x.drop(columns=[2])
         x.columns = cols
         x = x[x.ced.str.match(r"^\d", na=False)].copy()   # la 1.ª fila de datos de PT quedó en el encabezado
-        x["emp"], x["tipo"] = emp, sh[-3:]
+        x["emp"], x["tipo"], x["ver"] = emp, sh[-3:], ver
         arb.append(x)
 arb = pd.concat(arb, ignore_index=True)
 arb["ced"] = arb.ced.str.replace(".0", "", regex=False).str.strip()
+# cada persona con las filas de la versión más nueva donde aparece
+arb = arb[arb.ver == arb.groupby("ced").ver.transform("max")]
 arb["r"] = arb.rol.str.strip().str.upper().map(ROLMAP)
 arb["pct"] = pd.to_numeric(arb.pct, errors="coerce")
 arb["nn"] = arb.nombre.map(norm)
@@ -68,7 +74,7 @@ def area_limpia(a):
 PERS = {}
 for ced, g in arb.groupby("ced"):
     w = g.groupby("r").pct.sum().to_dict()
-    PERS[ced] = dict(emp=g.emp.iloc[0], area=area_limpia(g.area.iloc[0]), tipo=g.tipo.iloc[0], pesos=w, nn=g.nn.iloc[0])
+    PERS[ced] = dict(ced=ced, emp=g.emp.iloc[0], area=area_limpia(g.area.iloc[0]), tipo=g.tipo.iloc[0], pesos=w, nn=g.nn.iloc[0])
 POR_NOMBRE = {}
 for ced, p in PERS.items():
     POR_NOMBRE.setdefault(p["nn"], []).append(ced)
@@ -135,7 +141,8 @@ for cc, g in d.groupby("EVALUADO"):
     allp = {r: s.mean() for r, s in ((r, g[g.r == r].cal.dropna()) for r in ["auto", "jefe", "colab"]) if len(s)}
     cp = None if cv is None else round(cv / 4 * 100, 1)
     vp = None if vv is None else round(vv / 4 * 100, 1)
-    e = dict(CC=cc, NOMBRE=tc(r0.NOMBRE_EVALUADO), CARGO=limpio(r0.CARGO_EVALUADO).upper(),
+    # Documento: la cédula del árbol (la plataforma a veces trae el número de contrato en lugar de la cédula)
+    e = dict(CC=p["ced"] if p else cc, ID_PLATAFORMA=cc, NOMBRE=tc(r0.NOMBRE_EVALUADO), CARGO=limpio(r0.CARGO_EVALUADO).upper(),
              EMPRESA=p["emp"] if p else "SIN EMPRESA", AREA=p["area"] if p else "Sin área en el árbol",
              TIPO_EVAL=(p["tipo"] + "°") if p else "",
              JEFE=", ".join(sorted(tc(x) for x in g[g.r == "jefe"].NOMBRE_EVALUADOR.dropna().unique())),

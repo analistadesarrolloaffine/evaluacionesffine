@@ -197,6 +197,19 @@ function logoKeyEmpresa(id) {
   return null;
 }
 
+/* Búsqueda por nombre o cédula (sin tildes ni mayúsculas). Devuelve una función que dice si el empleado coincide. */
+function coincideBusqueda(texto) {
+  const n = s => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+  const q = n(texto);
+  if (!q) return () => true;
+  const partes = q.split(/\s+/);
+  return e => {
+    const doc = n(e.CC) + " " + n(e.ID_PLATAFORMA);
+    const nom = n(e.NOMBRE);
+    return partes.every(p => nom.includes(p) || doc.includes(p.replace(/[.,]/g, "")));
+  };
+}
+
 /* Deja solo los empleados de la empresa elegida (si eligió "Ambas", devuelve todos) */
 function filtrarPorEmpresa(lista, session) {
   if (!session || !session.empresaSel) return lista;

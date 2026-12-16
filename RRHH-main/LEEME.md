@@ -211,7 +211,11 @@ y los árboles `ARBOL_DE_EVALUACION2025 - PT 4` y `- AFFINE 2`. Logos: `assets/p
   autoevaluación 30 · evaluador 50 · equipo 20 (con las variaciones que trae el árbol). Si a un rol le
   faltan calificaciones, su peso se reparte entre los que sí calificaron; si el árbol no trae el rol pero
   hay calificaciones, se usa el peso estándar del tipo.
-- Empresa y área del árbol. Affine se cruza por nombre (la plataforma usa códigos internos, no cédula).
+- Empresa y área del árbol. Desde el 16-12-2026 se usan los árboles v2 (ARBOL_DE_EVALUACION2025 - PT 2 y
+  - AFFINE 2, con la cédula real) y, para quien no esté en ellos, los anteriores. Cuando la plataforma trae
+  el número de contrato en lugar de la cédula (11 personas: 10 de Affine y Darly Balanta), se cruza por
+  nombre y en el programa, los informes y el Excel se muestra la cédula del árbol (CC); el código de la
+  plataforma queda en ID_PLATAFORMA. Pamela Carreño (348358) sigue sin árbol.
   Pamela Marcela Carreño Salazar no está en ningún árbol: queda "SIN EMPRESA" (solo se ve en "Ambas").
 - Incompletos (fuera del 9-Box, con el motivo en "sin evaluación completa" y en el informe global): quien
   no tiene autoevaluación, evaluación del jefe o, si el árbol la pide, la del equipo, en Competencias o en
@@ -258,3 +262,9 @@ y `actionsfeedbackarrow.xlsx`. Logo `assets/arrow-logo.png`, color #0f4a5e.
   ajustan el texto largo en varias líneas.
 - `resultado_por_persona_arrow.sql`: consulta Oracle que reproduce el resultado por persona (cambiar
   <ORIGEN_EVALUACION> por la tabla o vista de la evaluación).
+
+### Búsqueda por nombre o cédula (16-12-2026, todos los clientes)
+- Campo "Buscar nombre o cédula" junto a los filtros del 9-Box y del dashboard (función `coincideBusqueda`
+  en `clients.js`: sin tildes ni mayúsculas, por partes del nombre o por cédula). Afecta el 9-Box, el
+  dashboard, el informe global y el Excel. En "Reporte individual" hay otro buscador que filtra la lista;
+  cada opción muestra la cédula.

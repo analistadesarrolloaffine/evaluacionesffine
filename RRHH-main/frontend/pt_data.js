@@ -56,6 +56,7 @@ window.EVAL_PT = {
  "empleados": [
   {
    "CC": "1001065545",
+   "ID_PLATAFORMA": "1001065545",
    "NOMBRE": "Leslie Juliette Vasquez Piñeros",
    "CARGO": "AUXILIAR DE ATRACCION DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -143,6 +144,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1001298544",
+   "ID_PLATAFORMA": "1001298544",
    "NOMBRE": "Montaño Diaz Natalia",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -232,6 +234,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1002923609",
+   "ID_PLATAFORMA": "1002923609",
    "NOMBRE": "Sanchez Andres Ovidio",
    "CARGO": "AUXILIAR DE ATRACCION DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -321,6 +324,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1003587773",
+   "ID_PLATAFORMA": "1003587773",
    "NOMBRE": "Prieto Rodriguez Laura Milena",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -410,6 +414,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1004370508",
+   "ID_PLATAFORMA": "1004370508",
    "NOMBRE": "Laura Marcela Toncel Jiménez",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -499,6 +504,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1005868575",
+   "ID_PLATAFORMA": "1005868575",
    "NOMBRE": "Yoiner Andres Carabali Gonzales",
    "CARGO": "ANALISTA DE NOMINA",
    "EMPRESA": "PROSERVIS",
@@ -588,6 +594,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1005895404",
+   "ID_PLATAFORMA": "1005895404",
    "NOMBRE": "Maria del Mar Sanchez Castillo",
    "CARGO": "AUXILIAR DE CONTRATACION",
    "EMPRESA": "PROSERVIS",
@@ -677,6 +684,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1006227252",
+   "ID_PLATAFORMA": "1006227252",
    "NOMBRE": "Johan Andrey Moncada Perez",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -766,6 +774,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1007357621",
+   "ID_PLATAFORMA": "1007357621",
    "NOMBRE": "Otto Julian Gonzalez Aya",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -855,6 +864,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1007603104",
+   "ID_PLATAFORMA": "1007603104",
    "NOMBRE": "Vanessa Leiva Nazarith",
    "CARGO": "AUXILIAR DE INCAPACIDADES",
    "EMPRESA": "PROSERVIS",
@@ -944,6 +954,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1007614453",
+   "ID_PLATAFORMA": "1007614453",
    "NOMBRE": "Chitiva Rodriguez Ana Maria",
    "CARGO": "GESTOR SERVICIOS DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -1033,6 +1044,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1010204463",
+   "ID_PLATAFORMA": "1010204463",
    "NOMBRE": "Giovanni Alfonso Castro Fonseca",
    "CARGO": "AUXILIAR DE ATRACCION DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -1122,6 +1134,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1010208375",
+   "ID_PLATAFORMA": "1010208375",
    "NOMBRE": "Peñuelo Barrero Angie Paola",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -1211,6 +1224,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1012350375",
+   "ID_PLATAFORMA": "1012350375",
    "NOMBRE": "Vargas Ramos Lorena Alexandra",
    "CARGO": "DIRECTORA DE OPERACIONES",
    "EMPRESA": "PROSERVIS",
@@ -1301,6 +1315,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1012433387",
+   "ID_PLATAFORMA": "1012433387",
    "NOMBRE": "Michel Steffanne Ruiz Marin",
    "CARGO": "AUXILIAR DE ATRACCION DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -1390,6 +1405,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1014179589",
+   "ID_PLATAFORMA": "1014179589",
    "NOMBRE": "Derly Angelica Velasquez Martinez",
    "CARGO": "ASESOR EN PREVENCION",
    "EMPRESA": "AFFINE",
@@ -1479,6 +1495,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1016006373",
+   "ID_PLATAFORMA": "1016006373",
    "NOMBRE": "Cristian Alexander Rodriguez Chacon",
    "CARGO": "SENIOR SALES EXECUTIVE",
    "EMPRESA": "PROSERVIS",
@@ -1568,6 +1585,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1019026688",
+   "ID_PLATAFORMA": "1019026688",
    "NOMBRE": "Gonzalez Caro Jhonatan Enrique",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -1657,6 +1675,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1023363242",
+   "ID_PLATAFORMA": "1023363242",
    "NOMBRE": "Laura Michell Ramos Briñez",
    "CARGO": "AUXILIAR ADMINISTRATIVO",
    "EMPRESA": "PROSERVIS",
@@ -1746,6 +1765,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1023952425",
+   "ID_PLATAFORMA": "1023952425",
    "NOMBRE": "Gutierrez Suarez Sindy Tatiana",
    "CARGO": "AUXILIAR DE CONTRATACION",
    "EMPRESA": "PROSERVIS",
@@ -1835,6 +1855,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1024578666",
+   "ID_PLATAFORMA": "1024578666",
    "NOMBRE": "Jhon Sebastian Gutierrez Salazar",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -1922,6 +1943,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1032388508",
+   "ID_PLATAFORMA": "1032388508",
    "NOMBRE": "Claudia Lorena Sanchez Daza",
    "CARGO": "LIDER OPERATIVA",
    "EMPRESA": "PROSERVIS",
@@ -2011,6 +2033,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1033814989",
+   "ID_PLATAFORMA": "1033814989",
    "NOMBRE": "Laura Rocio Valderrama Cepeda",
    "CARGO": "AUXILIAR DE ATRACCION DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -2100,6 +2123,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1043128655",
+   "ID_PLATAFORMA": "1043128655",
    "NOMBRE": "Laura Vanesa Cantillo Anaya",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -2189,6 +2213,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1047416358",
+   "ID_PLATAFORMA": "1047416358",
    "NOMBRE": "Francisco Javier Castro Montes",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -2278,6 +2303,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1052393652",
+   "ID_PLATAFORMA": "1052393652",
    "NOMBRE": "Miguel Angel Bonilla",
    "CARGO": "ANALISTA EN MEDICINA LABORAL",
    "EMPRESA": "PROSERVIS",
@@ -2367,6 +2393,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1061428479",
+   "ID_PLATAFORMA": "1061428479",
    "NOMBRE": "Marian Andrea Mina Larrahondo",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -2456,6 +2483,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1063143216",
+   "ID_PLATAFORMA": "1063143216",
    "NOMBRE": "Lorena Rosa Pinto Correa",
    "CARGO": "ANALISTA SST",
    "EMPRESA": "AFFINE",
@@ -2545,6 +2573,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1073173731",
+   "ID_PLATAFORMA": "1073173731",
    "NOMBRE": "Diana Liceth Ruiz Camargo",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -2634,6 +2663,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1075873983",
+   "ID_PLATAFORMA": "1075873983",
    "NOMBRE": "Claudia Milena Medina Salamanca",
    "CARGO": "EJECUTIVO DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -2723,6 +2753,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1098648394",
+   "ID_PLATAFORMA": "1098648394",
    "NOMBRE": "Marian Jurley Urueta Carillo",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -2812,6 +2843,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1105361400",
+   "ID_PLATAFORMA": "1105361400",
    "NOMBRE": "Johan Camilo Garcia Samboni",
    "CARGO": "ANALISTA DE IA Y OPTIMIZACION",
    "EMPRESA": "PROSERVIS",
@@ -2901,6 +2933,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1107070411",
+   "ID_PLATAFORMA": "1107070411",
    "NOMBRE": "Evelin Tatiana Sierra Carvajal",
    "CARGO": "EMBAJADOR DE MARCA",
    "EMPRESA": "PROSERVIS",
@@ -2990,6 +3023,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1107076483",
+   "ID_PLATAFORMA": "1107076483",
    "NOMBRE": "Lopez Ceron Evelyn Tatiana",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -3079,6 +3113,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1107093468",
+   "ID_PLATAFORMA": "1107093468",
    "NOMBRE": "Diana Carolina Zuluaga Gonzalez",
    "CARGO": "ANALISTA ADMINISTRATIVO Y DE COMPRAS",
    "EMPRESA": "PROSERVIS",
@@ -3166,6 +3201,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1108934604",
+   "ID_PLATAFORMA": "1108934604",
    "NOMBRE": "Guzman Londoño Manuel Adelmo",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -3255,6 +3291,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1110538569",
+   "ID_PLATAFORMA": "1110538569",
    "NOMBRE": "Diego Alejandro Henao Molina",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -3344,6 +3381,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1111481440",
+   "ID_PLATAFORMA": "1111481440",
    "NOMBRE": "Castaño Labrada Melany Alejandra",
    "CARGO": "GESTOR DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -3433,6 +3471,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1111738456",
+   "ID_PLATAFORMA": "1111738456",
    "NOMBRE": "Linda Nallely Diuza Garces",
    "CARGO": "ANALISTA JURIDICO",
    "EMPRESA": "PROSERVIS",
@@ -3522,6 +3561,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1113524880",
+   "ID_PLATAFORMA": "1113524880",
    "NOMBRE": "Juan David Ospina Macias",
    "CARGO": "AUXILIAR DE SEGURIDAD SOCIAL",
    "EMPRESA": "PROSERVIS",
@@ -3611,6 +3651,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1113630562",
+   "ID_PLATAFORMA": "1113630562",
    "NOMBRE": "Luis Hernando Acosta Escobar",
    "CARGO": "GESTOR DE SEGURIDAD",
    "EMPRESA": "PROSERVIS",
@@ -3700,6 +3741,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1113648717",
+   "ID_PLATAFORMA": "1113648717",
    "NOMBRE": "Ceballos Arce Laura Marcela",
    "CARGO": "ANALISTA DE SEGURIDAD SOCIAL",
    "EMPRESA": "PROSERVIS",
@@ -3789,6 +3831,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1113651007",
+   "ID_PLATAFORMA": "1113651007",
    "NOMBRE": "Katherine Michell Ceron Meneses",
    "CARGO": "AUXILIAR DE NOMINA",
    "EMPRESA": "PROSERVIS",
@@ -3878,6 +3921,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1114899378",
+   "ID_PLATAFORMA": "1114899378",
    "NOMBRE": "Fraisury Perea Bolaños",
    "CARGO": "ASESOR EN PREVENCION",
    "EMPRESA": "AFFINE",
@@ -3967,6 +4011,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1115080081",
+   "ID_PLATAFORMA": "1115080081",
    "NOMBRE": "Evelin Juranny Velasquez Ardila",
    "CARGO": "DIRECTOR DE GESTION HUMANA",
    "EMPRESA": "PROSERVIS",
@@ -4057,6 +4102,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1115091913",
+   "ID_PLATAFORMA": "1115091913",
    "NOMBRE": "Daniela Correa Villalobos",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -4146,6 +4192,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1121921986",
+   "ID_PLATAFORMA": "1121921986",
    "NOMBRE": "Juan Camilo Vargas Vaquiro",
    "CARGO": "AUXILIAR DE CONTRATACION",
    "EMPRESA": "PROSERVIS",
@@ -4235,6 +4282,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "11226022",
+   "ID_PLATAFORMA": "11226022",
    "NOMBRE": "Bocanegra Rodriguez Jose Elias",
    "CARGO": "GESTOR EN PREVENCION",
    "EMPRESA": "PROSERVIS",
@@ -4324,6 +4372,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1130641721",
+   "ID_PLATAFORMA": "1130641721",
    "NOMBRE": "Eliana Dorado Huertas",
    "CARGO": "ASESOR EN PREVENCION",
    "EMPRESA": "AFFINE",
@@ -4413,6 +4462,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1130672960",
+   "ID_PLATAFORMA": "1130672960",
    "NOMBRE": "Alejandra Loaiza Arevalo",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -4502,6 +4552,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1140890614",
+   "ID_PLATAFORMA": "1140890614",
    "NOMBRE": "Elvis Eduardo Leiva Viloria",
    "CARGO": "EJECUTIVO INTEGRAL",
    "EMPRESA": "PROSERVIS",
@@ -4591,6 +4642,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1143838276",
+   "ID_PLATAFORMA": "1143838276",
    "NOMBRE": "Natalia Fajardo David",
    "CARGO": "CONSULTOR DE SELECCION",
    "EMPRESA": "AFFINE",
@@ -4680,6 +4732,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1143861191",
+   "ID_PLATAFORMA": "1143861191",
    "NOMBRE": "Yerlin Biviana Viafara Gomez",
    "CARGO": "CONTADOR JUNIOR",
    "EMPRESA": "AFFINE",
@@ -4767,6 +4820,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1143868952",
+   "ID_PLATAFORMA": "1143868952",
    "NOMBRE": "Lizeth Valencia Caicedo",
    "CARGO": "AUXILIAR DE ATRACCION DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -4856,6 +4910,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1143996476",
+   "ID_PLATAFORMA": "1143996476",
    "NOMBRE": "Paola Andrea Martinez Andrade",
    "CARGO": "ANALISTA DE EXPERIENCIA",
    "EMPRESA": "PROSERVIS",
@@ -4945,6 +5000,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1144063460",
+   "ID_PLATAFORMA": "1144063460",
    "NOMBRE": "Erika Andrea Restrepo Lerma",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -5034,6 +5090,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1144091589",
+   "ID_PLATAFORMA": "1144091589",
    "NOMBRE": "Daniel Villaquiran Rosales",
    "CARGO": "ANALISTA DE PREVENCION",
    "EMPRESA": "PROSERVIS",
@@ -5123,6 +5180,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1144093570",
+   "ID_PLATAFORMA": "1144093570",
    "NOMBRE": "Tania Melissa Palacios Montaño",
    "CARGO": "AUXILIAR DE CARTERA",
    "EMPRESA": "PROSERVIS",
@@ -5212,6 +5270,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1144144430",
+   "ID_PLATAFORMA": "1144144430",
    "NOMBRE": "Brigitte Johana Caicedo Colmenares",
    "CARGO": "AUXILIAR DE FACTURACION",
    "EMPRESA": "PROSERVIS",
@@ -5301,6 +5360,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1144151017",
+   "ID_PLATAFORMA": "1144151017",
    "NOMBRE": "Juliana Franco Restrepo",
    "CARGO": "COORDINADOR DE INNOVACION Y EXPERIENCIA",
    "EMPRESA": "PROSERVIS",
@@ -5391,6 +5451,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1144165889",
+   "ID_PLATAFORMA": "1144165889",
    "NOMBRE": "Juan David Varela Robayo",
    "CARGO": "EJECUTIVO INTEGRAL",
    "EMPRESA": "PROSERVIS",
@@ -5480,6 +5541,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1151945552",
+   "ID_PLATAFORMA": "1151945552",
    "NOMBRE": "Daniela Martinez Sanclemente",
    "CARGO": "DIRECTOR DE RELACIONES LABORALES",
    "EMPRESA": "PROSERVIS",
@@ -5569,6 +5631,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1151955609",
+   "ID_PLATAFORMA": "1151955609",
    "NOMBRE": "Daniel Steven Castillo Casanova",
    "CARGO": "FISIOTERAPEUTA",
    "EMPRESA": "PROSERVIS",
@@ -5658,6 +5721,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1192778867",
+   "ID_PLATAFORMA": "1192778867",
    "NOMBRE": "Stephy Paola Castillo Polo",
    "CARGO": "AUXILIAR DE ATRACCION DE TALENTO HUMANO",
    "EMPRESA": "PROSERVIS",
@@ -5747,6 +5811,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1193547151",
+   "ID_PLATAFORMA": "1193547151",
    "NOMBRE": "Mariana Katherine Camargo Cabezas",
    "CARGO": "AUXILIAR ADMINISTRATIVO",
    "EMPRESA": "PROSERVIS",
@@ -5836,6 +5901,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "1234193805",
+   "ID_PLATAFORMA": "1234193805",
    "NOMBRE": "Gineth Lucumi Ortiz",
    "CARGO": "CONTADOR DE IMPUESTOS",
    "EMPRESA": "PROSERVIS",
@@ -5925,6 +5991,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "16727619",
+   "ID_PLATAFORMA": "16727619",
    "NOMBRE": "Martin Ortiz Avila",
    "CARGO": "AUXILIAR DE RECEPCION",
    "EMPRESA": "PROSERVIS",
@@ -6014,6 +6081,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "16887962",
+   "ID_PLATAFORMA": "16887962",
    "NOMBRE": "Diego Dagua Lerma",
    "CARGO": "CONDUCTOR MENSAJERO",
    "EMPRESA": "PROSERVIS",
@@ -6101,6 +6169,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "27082937",
+   "ID_PLATAFORMA": "27082937",
    "NOMBRE": "Marcela Milena Obando Chamorro",
    "CARGO": "AUXILIAR OPERACIONES",
    "EMPRESA": "PROSERVIS",
@@ -6190,6 +6259,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "29122420",
+   "ID_PLATAFORMA": "29122420",
    "NOMBRE": "Angelica Maria Ramos Popo",
    "CARGO": "CONTADOR(A)",
    "EMPRESA": "PROSERVIS",
@@ -6280,6 +6350,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "29360837",
+   "ID_PLATAFORMA": "29360837",
    "NOMBRE": "Paula Andrea Vergara Rincon",
    "CARGO": "GESTOR DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -6369,6 +6440,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "30233140",
+   "ID_PLATAFORMA": "30233140",
    "NOMBRE": "Luz Marina Jimenez Valencia",
    "CARGO": "BUSINESS DEVELOPMENT SENIOR",
    "EMPRESA": "AFFINE",
@@ -6456,6 +6528,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "31324417",
+   "ID_PLATAFORMA": "31324417",
    "NOMBRE": "Catherine Pabon Guzman",
    "CARGO": "COORDINADOR DE AUDITORIA Y PROCESOS",
    "EMPRESA": "PROSERVIS",
@@ -6543,6 +6616,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "31477313",
+   "ID_PLATAFORMA": "31477313",
    "NOMBRE": "Ana Milena Moncayo Soscue",
    "CARGO": "AUXILIAR DE PAGOS",
    "EMPRESA": "PROSERVIS",
@@ -6632,6 +6706,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "32908161",
+   "ID_PLATAFORMA": "32908161",
    "NOMBRE": "Vivian Karina Caballero Reyes",
    "CARGO": "ANALISTA DE PREVENCION",
    "EMPRESA": "PROSERVIS",
@@ -6720,7 +6795,8 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "346173",
+   "CC": "1059982581",
+   "ID_PLATAFORMA": "346173",
    "NOMBRE": "Darly Ximena Balanta Carabali",
    "CARGO": "ANALISTA EN SEGURIDAD VIAL",
    "EMPRESA": "PROSERVIS",
@@ -6810,6 +6886,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "348358",
+   "ID_PLATAFORMA": "348358",
    "NOMBRE": "Pamela Marcela Carreno Salazar",
    "CARGO": "CONSULTOR DE SELECCION",
    "EMPRESA": "SIN EMPRESA",
@@ -6898,7 +6975,8 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "349184",
+   "CC": "66952900",
+   "ID_PLATAFORMA": "349184",
    "NOMBRE": "Giovanna Castrillon Lopez",
    "CARGO": "ANALISTA DE NOMINA",
    "EMPRESA": "AFFINE",
@@ -6987,7 +7065,8 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "349207",
+   "CC": "1130655671",
+   "ID_PLATAFORMA": "349207",
    "NOMBRE": "Jhon Fredy Romero Solis",
    "CARGO": "DIRECTOR DE NOMINA Y SEGURIDAD SOCIAL",
    "EMPRESA": "AFFINE",
@@ -7079,7 +7158,8 @@ window.EVAL_PT = {
    "MOTIVO_INCOMPLETO": "sin evaluación del jefe"
   },
   {
-   "CC": "349208",
+   "CC": "1192757313",
+   "ID_PLATAFORMA": "349208",
    "NOMBRE": "Jefferson Obando Vente",
    "CARGO": "ESPECIALISTA DE NOMINA Y SEGURIDAD SOCIAL",
    "EMPRESA": "AFFINE",
@@ -7166,7 +7246,8 @@ window.EVAL_PT = {
    "MOTIVO_INCOMPLETO": "sin autoevaluación"
   },
   {
-   "CC": "349209",
+   "CC": "1111786953",
+   "ID_PLATAFORMA": "349209",
    "NOMBRE": "Lina Marcela Jimenez Lopez",
    "CARGO": "ANALISTA DE NOMINA",
    "EMPRESA": "AFFINE",
@@ -7255,7 +7336,8 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "349210",
+   "CC": "52962478",
+   "ID_PLATAFORMA": "349210",
    "NOMBRE": "Dora Luz Reyes Grueso",
    "CARGO": "COORDINADOR DE NOMINA",
    "EMPRESA": "AFFINE",
@@ -7344,7 +7426,8 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "349211",
+   "CC": "1002457800",
+   "ID_PLATAFORMA": "349211",
    "NOMBRE": "Jose Nicolas Avellaneda Castaño",
    "CARGO": "ANALISTA DE NOMINA",
    "EMPRESA": "AFFINE",
@@ -7433,7 +7516,8 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "349212",
+   "CC": "29104472",
+   "ID_PLATAFORMA": "349212",
    "NOMBRE": "Isaura Edery Villada Ascarria",
    "CARGO": "COORDINADOR DE NOMINA",
    "EMPRESA": "AFFINE",
@@ -7520,7 +7604,8 @@ window.EVAL_PT = {
    "MOTIVO_INCOMPLETO": "sin autoevaluación"
   },
   {
-   "CC": "349213",
+   "CC": "1107097103",
+   "ID_PLATAFORMA": "349213",
    "NOMBRE": "Edwar Yesid Cortes Ocampo",
    "CARGO": "COORDINADOR DE DESARROLLO",
    "EMPRESA": "AFFINE",
@@ -7610,7 +7695,8 @@ window.EVAL_PT = {
    "MOTIVO_INCOMPLETO": "sin evaluación del jefe"
   },
   {
-   "CC": "349234",
+   "CC": "1000377101",
+   "ID_PLATAFORMA": "349234",
    "NOMBRE": "Ingrid Tatiana Landinez Mogollon",
    "CARGO": "ANALISTA DE COMUNICACIONES",
    "EMPRESA": "AFFINE",
@@ -7699,7 +7785,8 @@ window.EVAL_PT = {
    "COMPLETO": true
   },
   {
-   "CC": "349255",
+   "CC": "1109660091",
+   "ID_PLATAFORMA": "349255",
    "NOMBRE": "Juan Felipe Villamizar Garcia",
    "CARGO": "ANALISTA DE DESARROLLO DE SOFTWARE",
    "EMPRESA": "AFFINE",
@@ -7789,6 +7876,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "37862330",
+   "ID_PLATAFORMA": "37862330",
    "NOMBRE": "Adriana Grimaldos Aguilar",
    "CARGO": "PSICOLOGO DE ATRACCION Y TALENTO",
    "EMPRESA": "PROSERVIS",
@@ -7878,6 +7966,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "38550126",
+   "ID_PLATAFORMA": "38550126",
    "NOMBRE": "Gina Amanda Toro Henao",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -7967,6 +8056,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "38603449",
+   "ID_PLATAFORMA": "38603449",
    "NOMBRE": "Anyeline Marin Cardona",
    "CARGO": "AUXILIAR DE NOMINA",
    "EMPRESA": "PROSERVIS",
@@ -8056,6 +8146,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "52977288",
+   "ID_PLATAFORMA": "52977288",
    "NOMBRE": "Yerly Milena Gomez Moreno",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -8145,6 +8236,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "66863191",
+   "ID_PLATAFORMA": "66863191",
    "NOMBRE": "Cristina Truque Rojas",
    "CARGO": "DIRECTOR DE SEGURIDAD Y SALUD EN EL TRABAJO",
    "EMPRESA": "PROSERVIS",
@@ -8235,6 +8327,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "66905599",
+   "ID_PLATAFORMA": "66905599",
    "NOMBRE": "Alexandra Perea Camacho",
    "CARGO": "AUXILIAR DE ASEO Y CAFETERIA",
    "EMPRESA": "PROSERVIS",
@@ -8265,6 +8358,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "66996739",
+   "ID_PLATAFORMA": "66996739",
    "NOMBRE": "Marisol Muñoz Velasquez",
    "CARGO": "AUXILIAR DE ASEO Y CAFETERIA",
    "EMPRESA": "PROSERVIS",
@@ -8354,6 +8448,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "67006494",
+   "ID_PLATAFORMA": "67006494",
    "NOMBRE": "Maria Isabel Aguirre Gomez",
    "CARGO": "ASESOR EN PREVENCION",
    "EMPRESA": "PROSERVIS",
@@ -8443,6 +8538,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "94460197",
+   "ID_PLATAFORMA": "94460197",
    "NOMBRE": "Jorge Asmed Enciso Montealegre",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -8532,6 +8628,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "94506772",
+   "ID_PLATAFORMA": "94506772",
    "NOMBRE": "Jhon Jairo Cardenas Cardenas",
    "CARGO": "EJECUTIVO DE SERVICIO",
    "EMPRESA": "PROSERVIS",
@@ -8621,6 +8718,7 @@ window.EVAL_PT = {
   },
   {
    "CC": "94524994",
+   "ID_PLATAFORMA": "94524994",
    "NOMBRE": "Hassan Hernan Quinto Piamba",
    "CARGO": "COORDINADOR DE FACTURACION Y TESORERIA",
    "EMPRESA": "PROSERVIS",
